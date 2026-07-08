@@ -6,11 +6,20 @@ SPH4U Physics 12 Teaching Prep System
 
 **Current Phase:**
 
-Chapter 2 Dynamics Data and Manifest Loader
+External ACP Protocol Reference Metadata
 
 **Current Goal:**
 
-Add Chapter 2 Dynamics JSON data and make the app read multiple chapter files through a manifest while preserving the existing JSON auto-loading workflow.
+Record that this repository follows ACP as an external protocol source of truth while keeping only project-specific metadata locally.
+
+**Project Identity Note:**
+
+This repository follows ACP.
+
+Protocol repository:
+https://github.com/tong815/ACP
+
+The ACP protocol is referenced externally; this project only maintains project-specific `co-project` metadata.
 
 **Current Repository:**
 
@@ -30,4 +39,4 @@ https://github.com/tong815/G12-physics
 
 **Next Expected Task:**
 
-Review Chapter 2 content depth against the actual Nelson Dynamics PDFs, then continue adding chapter data files using the manifest-based loader.
+Use external ACP first, then local `co-project` metadata, then relevant source files. Review Chapter 2 content depth against the full Nelson Dynamics PDFs when available.

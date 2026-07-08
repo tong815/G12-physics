@@ -1,5 +1,13 @@
 # Change Log
 
+## 2026-07-08 - Recorded External ACP Protocol Reference
+
+- Added structured `protocol` metadata to `co-project/project-state.json`.
+- Recorded ACP as an external protocol reference: `https://github.com/tong815/ACP`.
+- Added `co-project/architecture.md` to clarify the local project metadata boundary.
+- Updated `co-project/context-header.md` with the project identity note.
+- Confirmed this repository does not need a local `co-ai` copy.
+- No app behavior, chapter data, or source code logic was changed.
 ## 2026-07-08 - Added Chapter 2 Dynamics Data and Manifest Loader
 
 - Added `data/chapters/chapter-2.json` for Chapter 2: Dynamics.
