@@ -1,7 +1,21 @@
 # Change Log
 
+## 2026-07-08 - Added Chapter 1 Projectile Motion Visualization
+
+- Added a Chapter 1 `projectile_2d` activity to `data/chapter-1-kinematics.json` with defaults, units, equations, display settings, and bilingual explanation text.
+- Updated `app.js` so Student Version discovers and renders projectile activities from JSON.
+- Added a canvas graph with trajectory curve, starting point, initial velocity vector, editable `x0`, `y0`, `vx0`, and `vy0` inputs, and ground-contact status.
+- Added CSS for the projectile controls, graph canvas, legend, and status panel.
+- Updated `scripts/validate-data.js` to validate projectile activity data.
 # Change Log
 
+## 2026-07-08 - Added Chapter 1 Projectile Motion Visualization
+
+- Added a Chapter 1 `projectile_2d` activity to `data/chapter-1-kinematics.json` with defaults, units, equations, display settings, and bilingual explanation text.
+- Updated `app.js` so Student Version discovers and renders projectile activities from JSON.
+- Added a canvas graph with trajectory curve, starting point, initial velocity vector, editable `x0`, `y0`, `vx0`, and `vy0` inputs, and ground-contact status.
+- Added CSS for the projectile controls, graph canvas, legend, and status panel.
+- Updated `scripts/validate-data.js` to validate projectile activity data.
 ## 2026-07-08 - Fixed Formula Subscript Rendering
 
 - Added reusable formula formatting in `app.js` so underscore variables render as HTML subscripts.

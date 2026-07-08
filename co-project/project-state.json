@@ -3,7 +3,7 @@
   "repository": "https://github.com/tong815/G12-physics",
   "localFolder": "C:\\Users\\chena\\Desktop\\G12物理讲义",
   "architectureVersion": "3.0",
-  "currentPhase": "Multilingual EN/ZH dashboard architecture",
+  "currentPhase": "Chapter 1 projectile motion visualization",
   "currentSourceOfTruth": "data/chapters.json plus multilingual chapter JSON files",
   "completedChapters": [
     "chapter-1-kinematics",
@@ -51,7 +51,10 @@
     "Multilingual EN/ZH JSON text objects",
     "Language mode selector: English only, Chinese only, Bilingual",
     "Bilingual mode is the default",
-    "Formula cards render underscore variables as HTML subscripts"
+    "Formula cards render underscore variables as HTML subscripts",
+    "Chapter 1 JSON-driven projectile_2d activity",
+    "Canvas projectile motion visualizer with editable x0, y0, vx0, and vy0 inputs",
+    "Projectile graph marks starting point, initial velocity vector, trajectory, and ground contact"
   ],
   "knownRisks": [
     "The dashboard should be opened through a local server or GitHub Pages because fetch() may not work from file://",
@@ -59,7 +62,7 @@
     "Chapter 2 is a useful first draft based on provided section descriptions and should be reviewed against the full Nelson PDFs before classroom use",
     "Some migrated Chinese text is a first-pass draft and should be reviewed before high-stakes classroom use."
   ],
-  "nextExpectedTask": "Review the first-pass Chinese translations in Chapter 1 and Chapter 2, then continue adding multilingual SPH4U chapter data through data/chapters.json.",
+  "nextExpectedTask": "Review the Chapter 1 projectile visualization in the browser with a student, then consider adding more JSON-driven activities for other SPH4U concepts.",
   "lastUpdated": "2026-07-08",
   "metadataFolders": {
     "universalProtocol": "external ACP repository: https://github.com/tong815/ACP",

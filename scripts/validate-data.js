@@ -1,4 +1,4 @@
-﻿const fs = require("fs");
+const fs = require("fs");
 const path = require("path");
 
 const root = process.cwd();
@@ -92,6 +92,25 @@ function validateChapter(chapter, filePath) {
     edges.forEach((edge) => {
       assert(nodeIds.has(edge.from), `${label} dependency edge has missing from node ${edge.from}`);
       assert(nodeIds.has(edge.to), `${label} dependency edge has missing to node ${edge.to}`);
+    });
+  }
+
+  if (chapter.activities !== undefined) {
+    assert(Array.isArray(chapter.activities), `${label} activities must be an array`);
+    chapter.activities.forEach((activity, index) => {
+      assert(activity.id, `${label} activity ${index + 1} missing id`);
+      assert(activity.type, `${label} activity ${activity.id} missing type`);
+      assertLocalized(activity.title, `${label} activity ${activity.id} title must be localized text`);
+      if (activity.type === "projectile_2d") {
+        ["x0", "y0", "vx0", "vy0", "g"].forEach((field) => {
+          assert(typeof activity.defaults?.[field] === "number", `${label} projectile activity ${activity.id} defaults.${field} must be a number`);
+        });
+        assert(activity.defaults.g === 10, `${label} projectile activity ${activity.id} should use g = 10 m/s^2`);
+        assert(activity.units?.x0 && activity.units?.y0 && activity.units?.vx0 && activity.units?.vy0 && activity.units?.g, `${label} projectile activity ${activity.id} missing units`);
+        assert(activity.equations?.x && activity.equations?.y, `${label} projectile activity ${activity.id} missing equations`);
+        assert(activity.display?.timeRange && typeof activity.display.dt === "number", `${label} projectile activity ${activity.id} missing display timeRange or dt`);
+        assertLocalized(activity.studentExplanation || activity.explanation, `${label} projectile activity ${activity.id} needs localized explanation text`);
+      }
     });
   }
 }

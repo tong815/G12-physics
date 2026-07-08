@@ -30,6 +30,7 @@ init();
 async function init() {
   bindTabs();
   bindDesignerInteractions();
+  bindActivityInteractions();
   bindHeaderControls();
 
   try {
@@ -112,6 +113,28 @@ function bindDesignerInteractions() {
   });
 }
 
+function bindActivityInteractions() {
+  elements.content.addEventListener("input", (event) => {
+    if (!event.target.matches("[data-projectile-input]")) return;
+    const activityId = event.target.closest("[data-activity-id]")?.dataset.activityId;
+    if (activityId) drawProjectileActivity(activityId);
+  });
+
+  elements.content.addEventListener("click", (event) => {
+    const resetButton = event.target.closest("[data-projectile-reset]");
+    if (!resetButton) return;
+    const activityId = resetButton.closest("[data-activity-id]")?.dataset.activityId;
+    const activity = getActivityById(activityId);
+    if (!activity) return;
+
+    Object.entries(activity.defaults || {}).forEach(([key, value]) => {
+      const input = elements.content.querySelector(`[data-activity-id="${cssEscape(activityId)}"] [data-projectile-input="${cssEscape(key)}"]`);
+      if (input) input.value = value;
+    });
+    drawProjectileActivity(activityId);
+  });
+}
+
 function renderShell() {
   const chapter = state.chapter;
   const conceptCount = chapter.concepts?.length || 0;
@@ -163,6 +186,7 @@ function renderActiveTab() {
   const sections = renderers[state.activeTab]();
   elements.content.innerHTML = sections.map((section) => section.html).join("");
   renderSectionNav(sections);
+  initializeActivities();
 }
 
 function renderSectionNav(sections) {
@@ -199,6 +223,7 @@ function renderTeacherVersion() {
 
 function renderStudentVersion() {
   const student = state.chapter.studentVersion;
+  const activitySections = renderActivitySections(state.chapter.activities || []);
 
   return [
     section("student-question", label("chapterBigQuestion"), `<div class="callout">${renderLocalized(student.chapterBigQuestion)}</div>`),
@@ -208,10 +233,276 @@ function renderStudentVersion() {
     section("student-ideas", label("coreIdeas"), numberedList(student.coreIdeas || [])),
     section("student-choose", label("howToChooseFormula"), numberedList(student.howToChooseFormula || [])),
     section("student-mistakes", label("commonMistakes"), numberedList(student.commonMistakes || [])),
-    section("student-practice", label("miniPracticeQuestions"), numberedList(student.miniPracticeQuestions || []))
+    section("student-practice", label("miniPracticeQuestions"), numberedList(student.miniPracticeQuestions || [])),
+    ...activitySections
   ];
 }
 
+function renderActivitySections(activities) {
+  return activities
+    .filter((activity) => activity.type === "projectile_2d")
+    .map((activity) => section(`activity-${activity.id}`, activity.title, renderProjectileActivity(activity)));
+}
+
+function renderProjectileActivity(activity) {
+  const defaults = activity.defaults || {};
+  const units = activity.units || {};
+  const formula = activity.equations || {};
+  const controls = [
+    { key: "x0", label: { en: "Initial x position", zh: "\u521d\u59cb x \u4f4d\u7f6e" } },
+    { key: "y0", label: { en: "Initial y position", zh: "\u521d\u59cb y \u4f4d\u7f6e" } },
+    { key: "vx0", label: { en: "Initial x velocity", zh: "\u521d\u59cb x \u901f\u5ea6" } },
+    { key: "vy0", label: { en: "Initial y velocity", zh: "\u521d\u59cb y \u901f\u5ea6" } }
+  ];
+
+  return `
+    <div class="projectile-activity" data-activity-id="${escapeHtml(activity.id)}">
+      <div class="activity-intro callout">
+        <p>${renderLocalized(activity.studentExplanation || activity.explanation)}</p>
+        <p><span class="formula">${formatFormula(formula.x || "x(t) = x0 + vx0 * t")}</span></p>
+        <p><span class="formula">${formatFormula(formula.y || "y(t) = y0 + vy0 * t - 0.5 * g * t^2")}</span></p>
+      </div>
+      <div class="projectile-layout">
+        <div class="projectile-controls card">
+          <h3>${renderLocalized({ en: "Inputs", zh: "\u8f93\u5165\u503c" }, { inline: true })}</h3>
+          <div class="projectile-input-grid">
+            ${controls.map((control) => `
+              <label>
+                <span>${renderLocalized(control.label, { inline: true })}</span>
+                <input type="number" step="0.5" value="${escapeHtml(defaults[control.key] ?? 0)}" data-projectile-input="${escapeHtml(control.key)}">
+                <small>${escapeHtml(units[control.key] || "")}</small>
+              </label>
+            `).join("")}
+            <label>
+              <span>${renderLocalized({ en: "Gravity", zh: "\u91cd\u529b\u52a0\u901f\u5ea6" }, { inline: true })}</span>
+              <input type="number" value="${escapeHtml(defaults.g ?? 10)}" data-projectile-input="g" readonly>
+              <small>${escapeHtml(units.g || "m/s^2")}</small>
+            </label>
+          </div>
+          <button class="secondary-button" type="button" data-projectile-reset>${renderLocalized({ en: "Reset defaults", zh: "\u6062\u590d\u9ed8\u8ba4\u503c" }, { inline: true })}</button>
+          <div class="projectile-status" data-projectile-status></div>
+        </div>
+        <div class="projectile-graph card">
+          <canvas width="840" height="480" data-projectile-canvas aria-label="${escapeHtml(displayText(activity.title))}"></canvas>
+          <div class="graph-legend">
+            <span><i class="legend-trajectory"></i>${renderLocalized({ en: "Trajectory", zh: "\u8f68\u8ff9" }, { inline: true })}</span>
+            <span><i class="legend-start"></i>${renderLocalized({ en: "Starting point", zh: "\u8d77\u70b9" }, { inline: true })}</span>
+            <span><i class="legend-vector"></i>${renderLocalized({ en: "Initial velocity", zh: "\u521d\u901f\u5ea6" }, { inline: true })}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function initializeActivities() {
+  (state.chapter.activities || [])
+    .filter((activity) => activity.type === "projectile_2d")
+    .forEach((activity) => drawProjectileActivity(activity.id));
+}
+
+function getActivityById(activityId) {
+  return (state.chapter.activities || []).find((activity) => activity.id === activityId);
+}
+
+function drawProjectileActivity(activityId) {
+  const activity = getActivityById(activityId);
+  const root = elements.content.querySelector(`[data-activity-id="${cssEscape(activityId)}"]`);
+  const canvas = root?.querySelector("[data-projectile-canvas]");
+  if (!activity || !root || !canvas) return;
+
+  const values = readProjectileInputs(root, activity.defaults || {});
+  const settings = activity.display || {};
+  const points = calculateProjectilePoints(values, settings);
+  const ctx = canvas.getContext("2d");
+  const width = canvas.width;
+  const height = canvas.height;
+  const padding = { left: 64, right: 24, top: 24, bottom: 54 };
+  const bounds = getProjectileBounds(points, values, settings);
+  const xScale = (width - padding.left - padding.right) / Math.max(bounds.xMax - bounds.xMin, 1);
+  const yScale = (height - padding.top - padding.bottom) / Math.max(bounds.yMax - bounds.yMin, 1);
+  const toCanvas = (point) => ({
+    x: padding.left + (point.x - bounds.xMin) * xScale,
+    y: height - padding.bottom - (point.y - bounds.yMin) * yScale
+  });
+
+  ctx.clearRect(0, 0, width, height);
+  drawProjectileGrid(ctx, width, height, padding, bounds, toCanvas, activity.display || {});
+  drawTrajectory(ctx, points, toCanvas);
+  drawStartAndVelocity(ctx, values, toCanvas, xScale, yScale);
+  updateProjectileStatus(root, points);
+}
+
+function readProjectileInputs(root, defaults) {
+  const result = { ...defaults };
+  root.querySelectorAll("[data-projectile-input]").forEach((input) => {
+    result[input.dataset.projectileInput] = Number(input.value);
+  });
+  return result;
+}
+
+function calculateProjectilePoints(values, settings) {
+  const g = Number(values.g ?? 10);
+  const dt = Number(settings.dt ?? 0.1);
+  const maxTime = Number(settings.timeRange?.max ?? 5);
+  const stopAtGround = settings.stopAtGround !== false;
+  const points = [];
+  let previous = null;
+
+  for (let t = 0; t <= maxTime + 1e-9; t += dt) {
+    const point = {
+      t,
+      x: values.x0 + values.vx0 * t,
+      y: values.y0 + values.vy0 * t - 0.5 * g * t * t
+    };
+
+    if (stopAtGround && previous && previous.y >= 0 && point.y < 0) {
+      const ratio = previous.y / (previous.y - point.y);
+      points.push({
+        t: previous.t + (point.t - previous.t) * ratio,
+        x: previous.x + (point.x - previous.x) * ratio,
+        y: 0,
+        groundContact: true
+      });
+      break;
+    }
+
+    points.push(point);
+    if (stopAtGround && point.y <= 0 && t > 0) break;
+    previous = point;
+  }
+
+  return points;
+}
+
+function getProjectileBounds(points, values, settings) {
+  const xValues = points.map((point) => point.x).concat([0, values.x0]);
+  const yValues = points.map((point) => point.y).concat([0, values.y0]);
+  const xMin = Math.min(settings.axis?.xMin ?? Infinity, ...xValues);
+  const xMax = Math.max(settings.axis?.xMax ?? -Infinity, ...xValues);
+  const yMin = Math.min(settings.axis?.yMin ?? Infinity, ...yValues);
+  const yMax = Math.max(settings.axis?.yMax ?? -Infinity, ...yValues);
+  const padX = Math.max((xMax - xMin) * 0.08, 2);
+  const padY = Math.max((yMax - yMin) * 0.12, 2);
+
+  return {
+    xMin: Math.min(xMin, 0) - padX,
+    xMax: Math.max(xMax, 1) + padX,
+    yMin: Math.min(yMin, 0),
+    yMax: Math.max(yMax, 1) + padY
+  };
+}
+
+function drawProjectileGrid(ctx, width, height, padding, bounds, toCanvas, display) {
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, width, height);
+  ctx.strokeStyle = "#e2ded3";
+  ctx.lineWidth = 1;
+
+  for (let i = 0; i <= 6; i += 1) {
+    const x = padding.left + i * (width - padding.left - padding.right) / 6;
+    ctx.beginPath();
+    ctx.moveTo(x, padding.top);
+    ctx.lineTo(x, height - padding.bottom);
+    ctx.stroke();
+  }
+
+  for (let i = 0; i <= 5; i += 1) {
+    const y = padding.top + i * (height - padding.top - padding.bottom) / 5;
+    ctx.beginPath();
+    ctx.moveTo(padding.left, y);
+    ctx.lineTo(width - padding.right, y);
+    ctx.stroke();
+  }
+
+  const origin = toCanvas({ x: 0, y: 0 });
+  ctx.strokeStyle = "#68717c";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(padding.left, origin.y);
+  ctx.lineTo(width - padding.right, origin.y);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(origin.x, padding.top);
+  ctx.lineTo(origin.x, height - padding.bottom);
+  ctx.stroke();
+
+  ctx.fillStyle = "#68717c";
+  ctx.font = "14px Segoe UI, Arial, sans-serif";
+  ctx.fillText(display.axisLabels?.x || "x (m)", width - padding.right - 54, height - 18);
+  ctx.save();
+  ctx.translate(18, padding.top + 68);
+  ctx.rotate(-Math.PI / 2);
+  ctx.fillText(display.axisLabels?.y || "y (m)", 0, 0);
+  ctx.restore();
+}
+
+function drawTrajectory(ctx, points, toCanvas) {
+  if (!points.length) return;
+  ctx.strokeStyle = "#1f6f78";
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  points.forEach((point, index) => {
+    const canvasPoint = toCanvas(point);
+    if (index === 0) ctx.moveTo(canvasPoint.x, canvasPoint.y);
+    else ctx.lineTo(canvasPoint.x, canvasPoint.y);
+  });
+  ctx.stroke();
+
+  const last = toCanvas(points[points.length - 1]);
+  ctx.fillStyle = points[points.length - 1].groundContact ? "#a7444f" : "#1f6f78";
+  ctx.beginPath();
+  ctx.arc(last.x, last.y, 5, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+function drawStartAndVelocity(ctx, values, toCanvas, xScale, yScale) {
+  const start = toCanvas({ x: values.x0, y: values.y0 });
+  ctx.fillStyle = "#c88419";
+  ctx.beginPath();
+  ctx.arc(start.x, start.y, 7, 0, Math.PI * 2);
+  ctx.fill();
+
+  const vectorScale = 0.18;
+  const end = {
+    x: start.x + values.vx0 * xScale * vectorScale,
+    y: start.y - values.vy0 * yScale * vectorScale
+  };
+  drawArrow(ctx, start.x, start.y, end.x, end.y, "#a7444f");
+}
+
+function drawArrow(ctx, x1, y1, x2, y2, color) {
+  const angle = Math.atan2(y2 - y1, x2 - x1);
+  const size = 10;
+  ctx.strokeStyle = color;
+  ctx.fillStyle = color;
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(x1, y1);
+  ctx.lineTo(x2, y2);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(x2, y2);
+  ctx.lineTo(x2 - size * Math.cos(angle - Math.PI / 6), y2 - size * Math.sin(angle - Math.PI / 6));
+  ctx.lineTo(x2 - size * Math.cos(angle + Math.PI / 6), y2 - size * Math.sin(angle + Math.PI / 6));
+  ctx.closePath();
+  ctx.fill();
+}
+
+function updateProjectileStatus(root, points) {
+  const status = root.querySelector("[data-projectile-status]");
+  if (!status || !points.length) return;
+  const last = points[points.length - 1];
+  const contact = last.groundContact || Math.abs(last.y) < 1e-9;
+  status.innerHTML = contact
+    ? `${renderLocalized({ en: "Ground contact", zh: "\u63a5\u89e6\u5730\u9762" }, { inline: true })}: t = ${last.t.toFixed(2)} s, x = ${last.x.toFixed(2)} m`
+    : `${renderLocalized({ en: "Last plotted point", zh: "\u6700\u540e\u7ed8\u5236\u70b9" }, { inline: true })}: t = ${last.t.toFixed(2)} s, y = ${last.y.toFixed(2)} m`;
+}
+
+function cssEscape(value) {
+  if (typeof window !== "undefined" && window.CSS?.escape) return window.CSS.escape(value);
+  return String(value).replace(/[^a-zA-Z0-9_-]/g, "\\$&");
+}
 function renderLessonScript() {
   const script = state.chapter.lessonScript;
 

@@ -54,3 +54,10 @@ node scripts\validate-data.js
 ```
 
 Open through a local server or GitHub Pages because browser `fetch()` is not reliable from `file://`.
+## JSON-Driven Activities
+
+Chapter JSON files may include an `activities` array. Activity renderers are selected by `type` in `app.js` so data remains the source of truth.
+
+Current activity type:
+
+- `projectile_2d`: canvas visualization for Chapter 1 projectile motion using `x0`, `y0`, `vx0`, `vy0`, fixed `g = 10 m/s^2`, display settings, units, equations, and localized explanation text.

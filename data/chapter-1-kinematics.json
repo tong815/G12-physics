@@ -2580,5 +2580,65 @@
       "en",
       "zh"
     ]
-  }
+  },
+  "activities": [
+    {
+      "id": "ch1-projectile-motion-2d",
+      "title": {
+        "en": "2D Projectile Motion Visualizer",
+        "zh": "二维抛体运动可视化"
+      },
+      "type": "projectile_2d",
+      "chapterSection": "1.5",
+      "conceptIds": [
+        "PHY-KIN-007",
+        "PHY-KIN-008",
+        "PHY-KIN-009",
+        "PHY-KIN-014"
+      ],
+      "defaults": {
+        "x0": 0,
+        "y0": 0,
+        "vx0": 10,
+        "vy0": 20,
+        "g": 10
+      },
+      "units": {
+        "x0": "m",
+        "y0": "m",
+        "vx0": "m/s",
+        "vy0": "m/s",
+        "g": "m/s^2",
+        "time": "s"
+      },
+      "equations": {
+        "x": "x(t) = x0 + vx0 * t",
+        "y": "y(t) = y0 + vy0 * t - 0.5 * g * t^2"
+      },
+      "display": {
+        "timeRange": {
+          "min": 0,
+          "max": 5
+        },
+        "dt": 0.05,
+        "stopAtGround": true,
+        "axisLabels": {
+          "x": "x (m)",
+          "y": "y (m)"
+        },
+        "axis": {
+          "xMin": 0,
+          "yMin": 0
+        }
+      },
+      "explanation": {
+        "en": "Change the initial position and velocity components to see how horizontal motion and vertical motion combine. Gravity is fixed at g = 10 m/s^2 downward, so the vertical graph bends downward while horizontal velocity stays constant.",
+        "zh": "改变初始位置和速度分量。重力固定向下。水平速度保持不变。竖直运动向下弯曲。"
+      },
+      "studentExplanation": {
+        "en": "Projectile motion is not a new formula topic. It is two-dimensional motion split into x and y components: x uses constant velocity, and y uses constant acceleration from gravity.",
+        "zh": "抛体运动不是新的公式专题。它是把二维运动分成x和y分量。"
+      }
+    }
+  ]
 }

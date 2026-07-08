@@ -41,6 +41,9 @@
         "Chapter 1 Summary",
         "Chapter 1 Review",
         "Chapter 1 Investigation"
+      ],
+      "activities": [
+        "ch1-projectile-motion-2d"
       ]
     },
     {
@@ -796,5 +799,27 @@
     ],
     "defaultMode": "Bilingual",
     "sourceOfTruth": "Chapter content and UI labels are stored in JSON. HTML only provides mounting points."
-  }
+  },
+  "activityTypes": [
+    {
+      "type": "projectile_2d",
+      "renderer": "Canvas-based projectile motion graph in app.js",
+      "source": "Chapter JSON activities array",
+      "requiredDefaults": [
+        "x0",
+        "y0",
+        "vx0",
+        "vy0",
+        "g"
+      ],
+      "requiredDisplay": [
+        "timeRange",
+        "dt",
+        "axisLabels"
+      ],
+      "currentActivities": [
+        "ch1-projectile-motion-2d"
+      ]
+    }
+  ]
 }
