@@ -455,7 +455,7 @@ function formulaGroups(groups, includeChinese) {
   return groups.map((group) => {
     const rows = group.items.map((item) => `
       <tr>
-        <td><span class="formula">${escapeHtml(item.formula)}</span></td>
+        <td><span class="formula">${formatFormula(item.formula)}</span></td>
         ${
           includeChinese
             ? `
@@ -600,6 +600,13 @@ function numberedList(items) {
   return `<ol class="number-list">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ol>`;
 }
 
+function formatFormula(formula) {
+  const safeFormula = escapeHtml(formula);
+  return safeFormula.replace(
+    /([A-Za-z\u0370-\u03ff\u2206][A-Za-z0-9\u0370-\u03ff\u2206]*?)_([A-Za-z0-9]+(?:_[A-Za-z0-9]+)*)/g,
+    (_match, base, subscript) => `${base}<sub>${subscript.replaceAll("_", "")}</sub>`
+  );
+}
 function renderLoadError(error) {
   elements.title.textContent = "Unable to load chapter";
   elements.bigQuestion.textContent = "The dashboard could not read the JSON data file.";

@@ -1,9 +1,9 @@
-﻿{
+{
     "project":  "SPH4U Physics 12 Teaching Prep System",
     "repository":  "https://github.com/tong815/G12-physics",
     "localFolder":  "C:\\Users\\chena\\Desktop\\G12物理讲义",
     "architectureVersion":  "2.2",
-    "currentPhase":  "Chapter 2 Dynamics data and manifest loader",
+    "currentPhase":  "Formula subscript rendering fix",
     "currentSourceOfTruth":  "data/chapters.json plus active chapter JSON files",
     "completedChapters":  [
                               "chapter-1-kinematics",
@@ -46,7 +46,8 @@
                           "Chapter selector",
                           "Chapter 2 Dynamics first-draft JSON",
                           "Data validation script",
-                          "External ACP workflow from https://github.com/tong815/ACP"
+                          "External ACP workflow from https://github.com/tong815/ACP",
+                          "Reusable formula subscript rendering helper"
                       ],
     "knownRisks":  [
                        "The dashboard should be opened through a local server or GitHub Pages because fetch() may not work from file://",
@@ -54,7 +55,7 @@
                        "Chapter 2 is a useful first draft based on provided section descriptions and should be reviewed against the full Nelson PDFs before classroom use",
                        "Chapter 1 still uses the original legacy path data/chapter-1-kinematics.json while Chapter 2 uses data/chapters/chapter-2.json"
                    ],
-    "nextExpectedTask":  "Review Chapter 2 content depth against the actual Nelson Dynamics PDFs, then add more SPH4U chapter JSON files through data/chapters.json.",
+    "nextExpectedTask":  "Review rendered formula formatting in future chapter data, then continue improving chapter content depth and selection workflows.",
     "lastUpdated":  "2026-07-08",
     "metadataFolders":  {
                             "universalProtocol":  "external ACP repository: https://github.com/tong815/ACP",
@@ -81,7 +82,7 @@
     "protocol":  {
                      "name":  "ACP",
                      "repository":  "https://github.com/tong815/ACP",
-                     "version":  "1.0",
+                     "version":  "1.0.1",
                      "mode":  "external-reference"
                  }
 }

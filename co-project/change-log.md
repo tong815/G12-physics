@@ -1,5 +1,12 @@
 # Change Log
 
+## 2026-07-08 - Fixed Formula Subscript Rendering
+
+- Added reusable formula formatting in `app.js` so underscore variables render as HTML subscripts.
+- Examples now render cleanly: `F_net` -> `F<sub>net</sub>`, `F_g` -> `F<sub>g</sub>`, `v_i` -> `v<sub>i</sub>`, and `Δd_x` -> `Δd<sub>x</sub>`.
+- Updated `.formula` CSS so subscripts align cleanly inside formula cards.
+- Preserved JSON as the teaching-content source of truth.
+- Did not change Chapter 1 or Chapter 2 teaching data.
 ## 2026-07-08 - Recorded External ACP Protocol Reference
 
 - Added structured `protocol` metadata to `co-project/project-state.json`.

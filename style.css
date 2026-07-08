@@ -316,6 +316,14 @@ tr:last-child td {
   color: var(--accent-dark);
   font-family: Consolas, "Courier New", monospace;
   font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.formula sub {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: -0.35em;
 }
 
 .pill-list,

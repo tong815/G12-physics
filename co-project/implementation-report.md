@@ -1,76 +1,91 @@
-﻿# Implementation Report
+# Implementation Report
 
 **Project:** SPH4U Physics 12 Teaching Prep System
-**Build or Version:** External ACP Protocol Reference Metadata
+**Build or Version:** Formula Subscript Rendering Fix
 **Date:** 2026-07-08
-**Phase:** Metadata-Only Update / Review
+**Phase:** Renderer Polish / Review
 
 ## Goal
 
-Upgrade `co-project` metadata to record that this repository follows ACP as an external protocol repository.
+Fix formula rendering in the teaching dashboard so formulas with underscore variables display in a clean physics/math style.
 
-ACP repository:
+Examples:
 
 ```text
-https://github.com/tong815/ACP
+F_net -> F<sub>net</sub>
+F_g -> F<sub>g</sub>
+v_i -> v<sub>i</sub>
+v_f -> v<sub>f</sub>
+Δd_x -> Δd<sub>x</sub>
 ```
 
 ## What Changed
 
-Added a structured `protocol` object to `co-project/project-state.json`:
+Added a reusable `formatFormula()` helper in `app.js`.
 
-```json
-{
-  "name": "ACP",
-  "repository": "https://github.com/tong815/ACP",
-  "version": "1.0",
-  "mode": "external-reference"
-}
-```
+The helper:
 
-Updated project metadata so it clearly states:
+- escapes formula text first
+- converts underscore-style variable suffixes into safe HTML `<sub>` elements
+- works globally for formula map rendering in Teacher and Student views
+- avoids hard-coding specific formulas such as `F_net` or `F_g`
 
-- G12-physics follows ACP.
-- ACP is referenced externally.
-- This repository only maintains project-specific `co-project` metadata.
-- `co-ai` is not copied into this repository.
+Updated `formulaGroups()` so formula cells use `formatFormula(item.formula)` instead of plain escaped text.
+
+## CSS Update
+
+Updated `.formula` styling in `style.css`:
+
+- keeps formula chips readable
+- prevents awkward wrapping inside formula labels
+- sizes and aligns `<sub>` text cleanly
 
 ## Files Updated
 
-- `co-project/project-state.json`
-- `co-project/context-header.md`
+- `app.js`
+- `style.css`
 - `co-project/change-log.md`
 - `co-project/implementation-report.md`
-
-## Files Added
-
-- `co-project/architecture.md`
+- `co-project/project-state.json`
 
 ## Files Not Changed
 
-No app or teaching data behavior was changed.
+Teaching content was not changed.
 
 Unchanged:
 
 - `data/chapter-1-kinematics.json`
-- `data/chapters/chapter-2.json`
 - `data/chapters.json`
+- `data/chapters/chapter-2.json`
 - `index.html`
-- `style.css`
-- `app.js`
-- `scripts/validate-data.js`
 
 ## Validation
 
 Validation completed:
 
-- `co-project/project-state.json` parsed as valid JSON.
-- `co-project/project-map.json` parsed as valid JSON.
-- Metadata references were checked for ACP/co-ai consistency.
-- `git diff --stat` confirmed only `co-project` metadata files changed.
+- Read ACP from `https://github.com/tong815/ACP` before project work.
+- Read local `co-project` metadata before source changes.
+- `node --check app.js` passed.
+- `node scripts/validate-data.js` passed.
+- Local HTTP server check passed:
+
+```text
+index=200 manifest=200 chapter2=200
+```
+
+- Formula helper output check passed:
+
+```text
+F_net = ma -> F<sub>net</sub> = ma
+F_g = mg -> F<sub>g</sub> = mg
+v_i -> v<sub>i</sub>
+v_f -> v<sub>f</sub>
+Δd_x -> Δd<sub>x</sub>
+F_s <= mu_s F_N -> F<sub>s</sub> <= mu<sub>s</sub> F<sub>N</sub>
+```
 
 ## Risks / Notes
 
-This was a metadata-only update.
+The dashboard still needs to be opened through a local server or GitHub Pages because it uses `fetch()` to load JSON.
 
-The project now records ACP as an external protocol source of truth. Future work should read ACP from `https://github.com/tong815/ACP`, then read local `co-project` metadata, then inspect relevant source files.
+This fix changes formula presentation only. It does not alter chapter data, concept IDs, dependency graphs, or dashboard navigation behavior.
