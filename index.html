@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPH4U Teaching Prep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">SPH4U Physics 12 Teaching Prep</p>
+        <h1 id="chapter-title">Loading chapter...</h1>
+        <p id="big-question" class="big-question"></p>
+      </div>
+      <div class="chapter-meta" id="chapter-meta"></div>
+    </header>
+
+    <section class="tree-panel" aria-labelledby="tree-title">
+      <div class="section-heading">
+        <p class="eyebrow">Knowledge Tree</p>
+        <h2 id="tree-title">Concept Flow</h2>
+      </div>
+      <div id="knowledge-tree" class="knowledge-tree"></div>
+    </section>
+
+    <nav class="tab-bar" aria-label="Version tabs">
+      <button class="tab-button active" type="button" data-tab="teacher">Teacher Version</button>
+      <button class="tab-button" type="button" data-tab="student">Student Version</button>
+      <button class="tab-button" type="button" data-tab="script">Lesson Script</button>
+    </nav>
+
+    <main class="content-layout">
+      <aside class="section-nav" aria-label="Section navigation">
+        <p class="nav-title">Sections</p>
+        <div id="section-nav-list"></div>
+      </aside>
+
+      <section id="content" class="content-panel" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

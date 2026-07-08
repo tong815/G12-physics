@@ -1,0 +1,791 @@
+{
+  "chapterId": "chapter-1",
+  "chapterTitle": "Kinematics",
+  "sourceScope": [
+    "1.1 Motion and Motion Graphs",
+    "1.2 Equations of Motion",
+    "1.3 Displacement in Two Dimensions",
+    "1.4 Velocity and Acceleration in Two Dimensions",
+    "1.5 Projectile Motion",
+    "1.6 Relative Motion",
+    "Chapter 1 Summary",
+    "Chapter 1 Review",
+    "Chapter 1 Investigation"
+  ],
+  "bigQuestion": "How can two-dimensional motion be analyzed?",
+  "teachingPhilosophy": [
+    "Physics is not formula memorization; formulas summarize relationships between ideas.",
+    "Use the sequence concept -> definition -> connection -> problem.",
+    "Emphasize components early because they return in forces, fields, momentum, and electromagnetism.",
+    "Use scale diagrams for visualization, but use component method as the main physics method.",
+    "Treat projectile motion as independent horizontal and vertical motion connected by the same time.",
+    "Treat relative motion as changing the frame of reference."
+  ],
+  "knowledgeTree": [
+    "Motion",
+    "Position",
+    "Displacement",
+    "Velocity",
+    "Acceleration",
+    "Equations of Motion",
+    "Vectors",
+    "Two-Dimensional Motion",
+    "Projectile Motion",
+    "Relative Motion"
+  ],
+  "teacherVersion": {
+    "chapterBigIdea": {
+      "english": "Chapter 1 teaches students how to describe motion with increasing precision. Begin with one-dimensional motion, where position, displacement, velocity, acceleration, graphs, and constant-acceleration equations form the foundation. Then extend the same ideas into two dimensions by using vectors and components. The chapter should feel like one connected knowledge tree, not a list of formulas.",
+      "chinese": "第 1 章帮助学生用越来越精确的方式描述运动。先从一维运动开始，用位置、位移、速度、加速度、图像和匀加速运动方程建立基础。然后通过矢量和分量，把同样的思想扩展到二维运动。本章应该被理解为一棵连贯的知识树，而不是一组需要背诵的公式。"
+    },
+    "coreConcepts": [
+      {
+        "title": "Motion Needs a Reference Frame",
+        "english": "Motion is always described relative to an origin, a positive direction, and often an observer. Before calculating, students should identify the coordinate system and the reference frame.",
+        "chinese": "运动总是相对于原点、正方向以及某个观察者来描述的。计算之前，学生应先确认坐标系统和参考系。"
+      },
+      {
+        "title": "Displacement Is Change in Position",
+        "english": "Distance measures total path length, while displacement measures start-to-end change with direction. This distinction prepares students for vector thinking.",
+        "chinese": "路程表示路径总长度，而位移表示从起点到终点的位置变化，并且包含方向。这个区别为矢量思维做准备。"
+      },
+      {
+        "title": "Velocity and Acceleration Are Vector Rates",
+        "english": "Velocity describes how displacement changes with time. Acceleration describes how velocity changes with time. Acceleration can change speed, direction, or both.",
+        "chinese": "速度描述位移随时间的变化；加速度描述速度随时间的变化。加速度可以改变速率、方向，或同时改变两者。"
+      },
+      {
+        "title": "Graphs Show Relationships",
+        "english": "Position-time, velocity-time, and acceleration-time graphs are not separate skills. They show slope and area relationships among position, velocity, and acceleration.",
+        "chinese": "位置-时间图、速度-时间图和加速度-时间图不是孤立技能。它们展示位置、速度和加速度之间的斜率与面积关系。"
+      },
+      {
+        "title": "Constant-Acceleration Equations Have Conditions",
+        "english": "The equations of motion are powerful only when acceleration is constant. Students should check the condition before choosing a formula.",
+        "chinese": "运动方程只有在加速度恒定时才适用。学生在选公式前应先检查这个条件。"
+      },
+      {
+        "title": "Components Are the Main Method for 2D Motion",
+        "english": "A two-dimensional vector can be split into independent x and y components. This method is more general than scale diagrams and is the main tool for projectile motion and later physics topics.",
+        "chinese": "二维矢量可以分解为相互独立的 x 分量和 y 分量。分量法比分比例图更通用，是抛体运动以及后续物理主题的主要工具。"
+      },
+      {
+        "title": "Projectile Motion Is Not a New Formula Topic",
+        "english": "Projectile motion is ordinary two-dimensional motion: horizontal velocity is constant when air resistance is ignored, and vertical motion has constant acceleration due to gravity.",
+        "chinese": "抛体运动不是一个全新的公式专题。它只是普通的二维运动：忽略空气阻力时，水平方向速度恒定，竖直方向具有由重力产生的恒定加速度。"
+      },
+      {
+        "title": "Relative Motion Changes the Observer",
+        "english": "Relative motion describes the same motion from another frame of reference. It asks how one object's motion appears to another observer.",
+        "chinese": "相对运动是从另一个参考系描述同一运动。它关注一个物体的运动在另一个观察者看来是什么样。"
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Scalar",
+        "english": "A quantity with magnitude only.",
+        "chinese": "只有大小、没有方向的量。"
+      },
+      {
+        "term": "Vector",
+        "english": "A quantity with magnitude and direction.",
+        "chinese": "既有大小又有方向的量。"
+      },
+      {
+        "term": "Position",
+        "english": "The location of an object relative to a chosen origin.",
+        "chinese": "物体相对于所选原点的位置。"
+      },
+      {
+        "term": "Distance",
+        "english": "The total path length travelled by an object.",
+        "chinese": "物体运动路径的总长度。"
+      },
+      {
+        "term": "Displacement",
+        "english": "The change in position, including direction.",
+        "chinese": "位置的变化，包含方向。"
+      },
+      {
+        "term": "Velocity",
+        "english": "The rate of change of displacement.",
+        "chinese": "位移随时间的变化率。"
+      },
+      {
+        "term": "Acceleration",
+        "english": "The rate of change of velocity.",
+        "chinese": "速度随时间的变化率。"
+      },
+      {
+        "term": "Component",
+        "english": "The part of a vector along a chosen axis.",
+        "chinese": "矢量在某一坐标轴方向上的部分。"
+      },
+      {
+        "term": "Frame of Reference",
+        "english": "The viewpoint or coordinate system used to describe motion.",
+        "chinese": "用来描述运动的观察角度或坐标系统。"
+      }
+    ],
+    "connections": [
+      {
+        "from": "Position",
+        "to": "Displacement",
+        "english": "Displacement is the change in position.",
+        "chinese": "位移是位置的变化。"
+      },
+      {
+        "from": "Displacement",
+        "to": "Velocity",
+        "english": "Velocity measures how quickly displacement changes.",
+        "chinese": "速度衡量位移变化得有多快。"
+      },
+      {
+        "from": "Velocity",
+        "to": "Acceleration",
+        "english": "Acceleration measures how quickly velocity changes.",
+        "chinese": "加速度衡量速度变化得有多快。"
+      },
+      {
+        "from": "Graphs",
+        "to": "Equations",
+        "english": "Graph slopes and areas explain where many kinematics relationships come from.",
+        "chinese": "图像中的斜率和面积解释了许多运动学关系的来源。"
+      },
+      {
+        "from": "Vectors",
+        "to": "Projectile Motion",
+        "english": "Projectile motion becomes manageable when the initial velocity is split into horizontal and vertical components.",
+        "chinese": "当初速度被分解为水平和竖直分量时，抛体运动就变得容易分析。"
+      },
+      {
+        "from": "Relative Motion",
+        "to": "Reference Frame",
+        "english": "Relative velocity is a vector comparison between frames of reference.",
+        "chinese": "相对速度是不同参考系之间的矢量比较。"
+      }
+    ],
+    "mathematicalIntuition": [
+      {
+        "idea": "Slope of a position-time graph",
+        "meaning": "Velocity",
+        "chinese": "位置-时间图的斜率表示速度。"
+      },
+      {
+        "idea": "Slope of a velocity-time graph",
+        "meaning": "Acceleration",
+        "chinese": "速度-时间图的斜率表示加速度。"
+      },
+      {
+        "idea": "Area under a velocity-time graph",
+        "meaning": "Displacement",
+        "chinese": "速度-时间图下的面积表示位移。"
+      },
+      {
+        "idea": "Area under an acceleration-time graph",
+        "meaning": "Change in velocity",
+        "chinese": "加速度-时间图下的面积表示速度变化。"
+      },
+      {
+        "idea": "Right-triangle trigonometry",
+        "meaning": "Connects vector magnitude, direction, and components",
+        "chinese": "直角三角函数把矢量大小、方向和分量连接起来。"
+      }
+    ],
+    "physicalIntuition": [
+      {
+        "english": "If velocity and acceleration point in the same direction, the object speeds up.",
+        "chinese": "如果速度和加速度方向相同，物体会变快。"
+      },
+      {
+        "english": "If velocity and acceleration point in opposite directions, the object slows down.",
+        "chinese": "如果速度和加速度方向相反，物体会变慢。"
+      },
+      {
+        "english": "In projectile motion, horizontal and vertical motion happen at the same time, not one after the other.",
+        "chinese": "在抛体运动中，水平运动和竖直运动同时发生，而不是先后发生。"
+      },
+      {
+        "english": "Gravity changes vertical velocity but does not change horizontal velocity when air resistance is ignored.",
+        "chinese": "忽略空气阻力时，重力改变竖直速度，但不改变水平速度。"
+      },
+      {
+        "english": "Relative motion does not change the object; it changes the observer's frame.",
+        "chinese": "相对运动并没有改变物体本身，而是改变了观察者的参考系。"
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": "Average Motion",
+        "items": [
+          {
+            "formula": "v_av = Delta d / Delta t",
+            "meaning": "Average velocity",
+            "whenToUse": "Use when displacement and time are known.",
+            "chinese": "平均速度；已知位移和时间时使用。"
+          },
+          {
+            "formula": "a_av = Delta v / Delta t",
+            "meaning": "Average acceleration",
+            "whenToUse": "Use when change in velocity and time are known.",
+            "chinese": "平均加速度；已知速度变化和时间时使用。"
+          }
+        ]
+      },
+      {
+        "group": "Constant Acceleration",
+        "items": [
+          {
+            "formula": "v_2 = v_1 + a Delta t",
+            "meaning": "Final velocity from initial velocity, acceleration, and time",
+            "whenToUse": "Use when time is involved and acceleration is constant.",
+            "chinese": "由初速度、加速度和时间求末速度；加速度恒定且涉及时间时使用。"
+          },
+          {
+            "formula": "Delta d = v_1 Delta t + 1/2 a Delta t^2",
+            "meaning": "Displacement from initial velocity, time, and acceleration",
+            "whenToUse": "Use when displacement is unknown and time is known.",
+            "chinese": "由初速度、时间和加速度求位移；已知时间且要求位移时使用。"
+          },
+          {
+            "formula": "v_2^2 = v_1^2 + 2a Delta d",
+            "meaning": "Time-free constant acceleration relationship",
+            "whenToUse": "Use when time is not given or not needed.",
+            "chinese": "不含时间的匀加速关系；没有时间或不需要时间时使用。"
+          },
+          {
+            "formula": "Delta d = ((v_1 + v_2) / 2) Delta t",
+            "meaning": "Displacement using average velocity under constant acceleration",
+            "whenToUse": "Use when both velocities and time are known.",
+            "chinese": "用平均速度求位移；已知初末速度和时间时使用。"
+          }
+        ]
+      },
+      {
+        "group": "Components",
+        "items": [
+          {
+            "formula": "A_x = A cos theta",
+            "meaning": "Horizontal component when theta is measured from horizontal",
+            "whenToUse": "Use after checking where the angle is measured from.",
+            "chinese": "当角度从水平方向量起时，求水平分量。"
+          },
+          {
+            "formula": "A_y = A sin theta",
+            "meaning": "Vertical component when theta is measured from horizontal",
+            "whenToUse": "Use after checking where the angle is measured from.",
+            "chinese": "当角度从水平方向量起时，求竖直分量。"
+          },
+          {
+            "formula": "A = sqrt(A_x^2 + A_y^2)",
+            "meaning": "Magnitude from components",
+            "whenToUse": "Use to recombine perpendicular components.",
+            "chinese": "由分量求矢量大小。"
+          },
+          {
+            "formula": "theta = tan^-1(A_y / A_x)",
+            "meaning": "Direction from components",
+            "whenToUse": "Use to find the angle after components are known.",
+            "chinese": "由分量求方向角。"
+          }
+        ]
+      },
+      {
+        "group": "Relative Motion",
+        "items": [
+          {
+            "formula": "v_A/B = v_A - v_B",
+            "meaning": "Velocity of A relative to B",
+            "whenToUse": "Use when changing to the observer B's frame of reference.",
+            "chinese": "A 相对于 B 的速度；转换到观察者 B 的参考系时使用。"
+          }
+        ]
+      }
+    ],
+    "typicalProblems": [
+      {
+        "type": "Motion graph interpretation",
+        "strategy": "Identify whether the question asks for slope or area before calculating.",
+        "chinese": "先判断题目需要斜率还是面积，再计算。"
+      },
+      {
+        "type": "One-dimensional constant acceleration",
+        "strategy": "List knowns, check constant acceleration, then choose the equation that contains the unknown.",
+        "chinese": "列出已知量，确认加速度恒定，再选择包含未知量的公式。"
+      },
+      {
+        "type": "Vector addition",
+        "strategy": "Use scale diagrams to visualize, then use components for calculation.",
+        "chinese": "用比例图帮助可视化，但用分量法进行计算。"
+      },
+      {
+        "type": "Projectile launched horizontally",
+        "strategy": "Use vertical motion to find time, then use horizontal motion to find range.",
+        "chinese": "先用竖直运动求时间，再用水平运动求射程。"
+      },
+      {
+        "type": "Projectile launched at an angle",
+        "strategy": "Resolve initial velocity into x and y components before using equations.",
+        "chinese": "先把初速度分解为 x 和 y 分量，再使用运动方程。"
+      },
+      {
+        "type": "Relative velocity",
+        "strategy": "Decide whose frame is being used, then subtract the observer's velocity.",
+        "chinese": "先确定使用哪个观察者的参考系，再减去观察者的速度。"
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Confusing distance and displacement",
+        "teacherResponse": "Ask whether the question cares about path length or start-to-end change.",
+        "chinese": "询问题目关心的是路径长度，还是起点到终点的变化。"
+      },
+      {
+        "mistake": "Thinking acceleration always means speeding up",
+        "teacherResponse": "Show a case where acceleration points opposite to velocity and the object slows down.",
+        "chinese": "展示加速度与速度方向相反时物体变慢的例子。"
+      },
+      {
+        "mistake": "Mixing horizontal and vertical values",
+        "teacherResponse": "Use two columns: x direction and y direction.",
+        "chinese": "使用两列表格：x 方向和 y 方向。"
+      },
+      {
+        "mistake": "Choosing sine or cosine by memory",
+        "teacherResponse": "Ask where the angle is measured from and draw the right triangle.",
+        "chinese": "先问角度从哪里量起，并画出直角三角形。"
+      },
+      {
+        "mistake": "Treating projectile motion as a new set of formulas",
+        "teacherResponse": "Return to the idea that it is two one-dimensional motions sharing the same time.",
+        "chinese": "回到核心思想：抛体运动是两个共享同一时间的一维运动。"
+      },
+      {
+        "mistake": "Forgetting the observer in relative motion",
+        "teacherResponse": "Ask, 'Relative to whom?' before writing any equation.",
+        "chinese": "写公式前先问：“相对于谁？”"
+      }
+    ],
+    "teachingQuestions": [
+      {
+        "question": "What is changing in this motion?",
+        "purpose": "Start with the physical situation before formulas.",
+        "chinese": "先从物理情境出发，而不是从公式出发。"
+      },
+      {
+        "question": "What is the reference frame?",
+        "purpose": "Prepare students for relative motion and sign choices.",
+        "chinese": "帮助学生准备理解相对运动和正负方向。"
+      },
+      {
+        "question": "Are we describing distance or displacement?",
+        "purpose": "Separate scalar path length from vector position change.",
+        "chinese": "区分标量路径长度和矢量位置变化。"
+      },
+      {
+        "question": "Is acceleration constant?",
+        "purpose": "Check whether kinematics equations are allowed.",
+        "chinese": "检查是否可以使用运动学方程。"
+      },
+      {
+        "question": "Can this motion be split into x and y components?",
+        "purpose": "Move students toward the main method for two-dimensional motion.",
+        "chinese": "引导学生进入二维运动的主要方法：分量法。"
+      },
+      {
+        "question": "Which component is affected by gravity?",
+        "purpose": "Clarify projectile motion.",
+        "chinese": "帮助学生理解抛体运动。"
+      }
+    ],
+    "demonstrations": [
+      {
+        "title": "Walk Out and Back",
+        "description": "Walk across the room and return to the start.",
+        "teachingPoint": "Distance can be nonzero while displacement is zero.",
+        "chinese": "在房间中走出去再回到起点；说明路程可以不为零，而位移为零。"
+      },
+      {
+        "title": "Rolling Ball or Cart",
+        "description": "Move a ball or cart at roughly steady speed, then down a gentle ramp.",
+        "teachingPoint": "Compare constant velocity with acceleration.",
+        "chinese": "用小球或小车演示近似匀速运动和斜面加速运动。"
+      },
+      {
+        "title": "Ball Off a Table",
+        "description": "Roll a ball horizontally off a table.",
+        "teachingPoint": "Horizontal motion and vertical motion happen independently but share time.",
+        "chinese": "小球从桌边水平滚落；说明水平和竖直运动相互独立但共享时间。"
+      },
+      {
+        "title": "Moving Walkway Analogy",
+        "description": "Discuss walking on a moving walkway or inside a train.",
+        "teachingPoint": "Relative motion depends on the observer.",
+        "chinese": "用移动人行道或火车内行走的例子说明相对运动取决于观察者。"
+      }
+    ],
+    "extensionIdeas": [
+      {
+        "english": "Compare a vector problem solved by scale diagram and by component method.",
+        "chinese": "用同一道矢量题比较比例图法和分量法。"
+      },
+      {
+        "english": "Analyze a basketball shot or soccer kick as projectile motion.",
+        "chinese": "把篮球投篮或足球射门分析成抛体运动。"
+      },
+      {
+        "english": "Discuss how air resistance would change ideal projectile motion.",
+        "chinese": "讨论空气阻力会如何改变理想抛体运动。"
+      },
+      {
+        "english": "Preview how components will return in force, momentum, fields, and electromagnetism.",
+        "chinese": "预告分量会在力、动量、场和电磁学中再次出现。"
+      }
+    ],
+    "assessmentSuggestions": [
+      {
+        "target": "Concept understanding",
+        "prompt": "Explain the difference between distance and displacement.",
+        "chinese": "解释路程和位移的区别。"
+      },
+      {
+        "target": "Graph interpretation",
+        "prompt": "Explain what slope and area mean on a velocity-time graph.",
+        "chinese": "解释速度-时间图中的斜率和面积分别代表什么。"
+      },
+      {
+        "target": "Formula selection",
+        "prompt": "Choose a constant-acceleration equation and explain why it applies.",
+        "chinese": "选择一个匀加速运动方程，并解释为什么适用。"
+      },
+      {
+        "target": "Component method",
+        "prompt": "Resolve a velocity vector into horizontal and vertical components.",
+        "chinese": "把速度矢量分解为水平和竖直分量。"
+      },
+      {
+        "target": "Projectile reasoning",
+        "prompt": "Explain why projectile motion can be solved with separate x and y columns.",
+        "chinese": "解释为什么抛体运动可以用 x 和 y 两列分别求解。"
+      },
+      {
+        "target": "Relative motion",
+        "prompt": "Describe the same motion from two different observers' frames.",
+        "chinese": "从两个不同观察者的参考系描述同一个运动。"
+      }
+    ]
+  },
+  "studentVersion": {
+    "chapterBigQuestion": "How can two-dimensional motion be analyzed?",
+    "knowledgeTree": [
+      "Motion",
+      "Position",
+      "Displacement",
+      "Velocity",
+      "Acceleration",
+      "Equations of Motion",
+      "Vectors",
+      "Two-Dimensional Motion",
+      "Projectile Motion",
+      "Relative Motion"
+    ],
+    "keyVocabulary": [
+      {
+        "term": "Scalar",
+        "meaning": "A quantity with size only."
+      },
+      {
+        "term": "Vector",
+        "meaning": "A quantity with size and direction."
+      },
+      {
+        "term": "Displacement",
+        "meaning": "Change in position, including direction."
+      },
+      {
+        "term": "Velocity",
+        "meaning": "Change in displacement over time."
+      },
+      {
+        "term": "Acceleration",
+        "meaning": "Change in velocity over time."
+      },
+      {
+        "term": "Component",
+        "meaning": "The horizontal or vertical part of a vector."
+      },
+      {
+        "term": "Projectile Motion",
+        "meaning": "Motion after launch when gravity is the main acceleration."
+      },
+      {
+        "term": "Relative Motion",
+        "meaning": "Motion described from a chosen observer's point of view."
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": "Kinematics",
+        "items": [
+          {
+            "formula": "v_av = Delta d / Delta t",
+            "use": "Average velocity"
+          },
+          {
+            "formula": "a_av = Delta v / Delta t",
+            "use": "Average acceleration"
+          },
+          {
+            "formula": "v_2 = v_1 + a Delta t",
+            "use": "Find final velocity when time is known"
+          },
+          {
+            "formula": "Delta d = v_1 Delta t + 1/2 a Delta t^2",
+            "use": "Find displacement when time is known"
+          },
+          {
+            "formula": "v_2^2 = v_1^2 + 2a Delta d",
+            "use": "Use when time is missing"
+          }
+        ]
+      },
+      {
+        "group": "Components",
+        "items": [
+          {
+            "formula": "A_x = A cos theta",
+            "use": "Horizontal component when angle is from horizontal"
+          },
+          {
+            "formula": "A_y = A sin theta",
+            "use": "Vertical component when angle is from horizontal"
+          }
+        ]
+      },
+      {
+        "group": "Projectile Motion",
+        "items": [
+          {
+            "formula": "a_x = 0",
+            "use": "Horizontal velocity stays constant"
+          },
+          {
+            "formula": "a_y = -9.8 m/s^2",
+            "use": "Vertical velocity changes because of gravity"
+          }
+        ]
+      }
+    ],
+    "coreIdeas": [
+      "Motion must be described relative to a reference point or observer.",
+      "Displacement is not distance; displacement includes direction.",
+      "Velocity is not speed; velocity includes direction.",
+      "Acceleration means velocity changes, not just that an object speeds up.",
+      "Graphs show motion relationships through slope and area.",
+      "Two-dimensional motion becomes easier when it is split into x and y components.",
+      "Projectile motion is horizontal constant velocity plus vertical constant acceleration.",
+      "Relative motion means describing motion from another frame of reference."
+    ],
+    "howToChooseFormula": [
+      "Draw or imagine the motion first.",
+      "Choose a positive direction.",
+      "List known values and the unknown.",
+      "Check whether acceleration is constant.",
+      "If the motion is two-dimensional, split it into x and y components.",
+      "Choose a formula that contains the known values and the unknown.",
+      "For projectile motion, remember that horizontal and vertical motion share the same time."
+    ],
+    "commonMistakes": [
+      "Using distance when the question asks for displacement.",
+      "Forgetting direction for vector quantities.",
+      "Mixing horizontal and vertical values in projectile motion.",
+      "Choosing sine or cosine without checking where the angle is measured from.",
+      "Using constant-acceleration equations without checking whether acceleration is constant.",
+      "Thinking relative motion changes the object instead of changing the observer."
+    ],
+    "miniPracticeQuestions": [
+      "A student walks 4 m east and then 4 m west. What are the distance and displacement?",
+      "What does the slope of a position-time graph represent?",
+      "What does the area under a velocity-time graph represent?",
+      "A velocity vector is 20 m/s at 30 degrees above horizontal. Find its x and y components.",
+      "A ball rolls horizontally off a table. Which direction determines how long it stays in the air?",
+      "Why does horizontal velocity stay constant in ideal projectile motion?",
+      "A person walks forward inside a moving train. Why can their velocity be different relative to the train and relative to the ground?"
+    ]
+  },
+  "lessonScript": {
+    "lessonId": "lesson-1",
+    "title": "Introduction to Kinematics",
+    "durationMinutes": 90,
+    "diagnosticPlan": [
+      {
+        "prompt": "Explain distance vs displacement using a walk-out-and-back example.",
+        "lookFor": "Student distinguishes total path length from start-to-end change."
+      },
+      {
+        "prompt": "Explain speed vs velocity.",
+        "lookFor": "Student identifies direction as the difference."
+      },
+      {
+        "prompt": "If a ball is thrown upward, what is its acceleration at the highest point?",
+        "lookFor": "Student recognizes acceleration is still downward due to gravity."
+      },
+      {
+        "prompt": "Does gravity affect horizontal velocity in ideal projectile motion?",
+        "lookFor": "Student separates horizontal and vertical motion."
+      },
+      {
+        "prompt": "Can two observers describe different velocities for the same object?",
+        "lookFor": "Student connects this to reference frames."
+      }
+    ],
+    "openingQuestions": [
+      "When we say something is moving, what exactly is changing?",
+      "Why do we need a positive direction before solving a motion problem?",
+      "Can an object have zero velocity but nonzero acceleration?",
+      "If a ball moves forward while falling, is that one motion or two component motions?",
+      "What changes when we describe motion from a different observer's point of view?"
+    ],
+    "boardWritingSequence": [
+      {
+        "title": "Chapter Big Question",
+        "boardText": [
+          "How can two-dimensional motion be analyzed?",
+          "Motion -> Position -> Displacement -> Velocity -> Acceleration -> Equations -> Vectors -> Components -> Projectile Motion -> Relative Motion"
+        ],
+        "teacherMove": "Frame the chapter as a connected knowledge tree rather than a formula list."
+      },
+      {
+        "title": "Motion Foundations",
+        "boardText": [
+          "Position: where you are",
+          "Displacement: change in position",
+          "Velocity: change in displacement over time",
+          "Acceleration: change in velocity over time"
+        ],
+        "teacherMove": "Ask the student to give a real example for each term."
+      },
+      {
+        "title": "Graph Meanings",
+        "boardText": [
+          "Position-time slope = velocity",
+          "Velocity-time slope = acceleration",
+          "Velocity-time area = displacement",
+          "Acceleration-time area = change in velocity"
+        ],
+        "teacherMove": "Use one simple graph and ask whether slope or area is needed."
+      },
+      {
+        "title": "Constant Acceleration Equations",
+        "boardText": [
+          "Use only when acceleration is constant.",
+          "v_2 = v_1 + a Delta t",
+          "Delta d = v_1 Delta t + 1/2 a Delta t^2",
+          "v_2^2 = v_1^2 + 2a Delta d"
+        ],
+        "teacherMove": "Have the student choose the formula based on missing variables."
+      },
+      {
+        "title": "Components",
+        "boardText": [
+          "Vector = magnitude + direction",
+          "A_x = A cos theta",
+          "A_y = A sin theta",
+          "Check where theta is measured from."
+        ],
+        "teacherMove": "Emphasize that components are the main method, while scale diagrams help visualization."
+      },
+      {
+        "title": "Projectile Motion Columns",
+        "boardText": [
+          "Horizontal: a_x = 0, v_x constant",
+          "Vertical: a_y = -9.8 m/s^2, v_y changes",
+          "Same time for both directions"
+        ],
+        "teacherMove": "Show that projectile motion is not a new formula topic."
+      },
+      {
+        "title": "Relative Motion",
+        "boardText": [
+          "Relative motion = same motion, different observer",
+          "v_A/B = v_A - v_B",
+          "Always ask: relative to whom?"
+        ],
+        "teacherMove": "Use a train or moving walkway example."
+      }
+    ],
+    "teacherDialogue": [
+      {
+        "moment": "Before formula use",
+        "teacher": "Before we pick a formula, tell me what the object is physically doing.",
+        "studentGoal": "The student describes the motion in words first."
+      },
+      {
+        "moment": "Introducing components",
+        "teacher": "This vector points in one direction, but we can describe it using horizontal and vertical parts. Why might that help?",
+        "studentGoal": "The student sees that each direction can be solved separately."
+      },
+      {
+        "moment": "Projectile motion",
+        "teacher": "A projectile problem can look new, but it is really x motion and y motion sharing the same time.",
+        "studentGoal": "The student stops looking for a special projectile formula."
+      },
+      {
+        "moment": "Relative motion",
+        "teacher": "Did the object change, or did the observer change?",
+        "studentGoal": "The student identifies the frame of reference."
+      }
+    ],
+    "studentCheckpoints": [
+      "Student can explain distance vs displacement without numbers.",
+      "Student can identify slope and area meanings on basic motion graphs.",
+      "Student checks constant acceleration before using equations.",
+      "Student can resolve a vector into x and y components.",
+      "Student can set up projectile motion in horizontal and vertical columns.",
+      "Student asks 'relative to whom?' in relative motion problems."
+    ],
+    "exampleProblems": [
+      {
+        "title": "Distance vs Displacement",
+        "problem": "Walk 3 m east, then 3 m west. Find distance and displacement.",
+        "teachingPurpose": "Separate path length from start-to-end change."
+      },
+      {
+        "title": "Velocity-Time Area",
+        "problem": "A cart moves at 4 m/s for 5 s. Find displacement from the velocity-time graph.",
+        "teachingPurpose": "Connect area under a velocity-time graph to displacement."
+      },
+      {
+        "title": "Component Breakdown",
+        "problem": "A ball is launched at 20 m/s, 30 degrees above horizontal. Find v_x and v_y.",
+        "teachingPurpose": "Practice components before projectile equations."
+      },
+      {
+        "title": "Horizontal Projectile Setup",
+        "problem": "A ball rolls off a table horizontally. Set up the x and y information columns.",
+        "teachingPurpose": "Use vertical motion for time and horizontal motion for range."
+      },
+      {
+        "title": "Train Relative Motion",
+        "problem": "A person walks 1 m/s forward inside a train moving 10 m/s forward. Compare velocity relative to the train and ground.",
+        "teachingPurpose": "Introduce frame of reference through an intuitive example."
+      }
+    ],
+    "exitTicket": [
+      "What is the chapter big question?",
+      "What is the difference between distance and displacement?",
+      "What does the slope of a velocity-time graph represent?",
+      "Why do we use components in two-dimensional motion?",
+      "In projectile motion, which direction has constant velocity?",
+      "What does relative motion mean?"
+    ],
+    "homework": [
+      "Write a short explanation: Why is projectile motion not a new formula topic?",
+      "Complete one graph question involving slope and one involving area.",
+      "Solve one constant-acceleration problem and explain why the equation applies.",
+      "Resolve three vectors into x and y components.",
+      "Set up, but do not fully solve, one projectile motion problem using x and y columns.",
+      "Explain one relative motion example using a train, river, or moving walkway."
+    ]
+  }
+}
