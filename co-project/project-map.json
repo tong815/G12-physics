@@ -301,5 +301,10 @@
     "Two-Dimensional Motion depends on Displacement, Equations of Motion, and Vector Components.",
     "Projectile Motion depends on Acceleration, Equations of Motion, Vector Components, Two-Dimensional Motion, and Acceleration due to Gravity.",
     "Relative Motion depends on Velocity, Vector Components, Vector Addition, and Frame of Reference."
-  ]
+  ],
+  "metadataArchitecture": {
+    "universalProtocolFolder": "co-ai",
+    "projectMetadataFolder": "co-project",
+    "deprecatedFolder": "co-gpt removed"
+  }
 }

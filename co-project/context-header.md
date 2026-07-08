@@ -6,11 +6,11 @@ SPH4U Physics 12 Teaching Prep System
 
 **Current Phase:**
 
-AI Collaboration Protocol Layer
+Split AI Protocol and Project Metadata Folders
 
 **Current Goal:**
 
-Make `co-gpt` a stable metadata layer so ChatGPT and Codex can understand project state before reading the full source code.
+Separate universal AI collaboration rules from SPH4U project-specific metadata.
 
 **Current Repository:**
 
@@ -22,7 +22,7 @@ https://github.com/tong815/G12-physics
 
 **Current Architecture Version:**
 
-2.0
+2.1
 
 **Current Source of Truth:**
 
@@ -30,4 +30,4 @@ https://github.com/tong815/G12-physics
 
 **Next Expected Task:**
 
-Use the new `co-gpt` protocol before future implementation work, then expand the JSON-driven system with chapter selector support and additional SPH4U chapters.
+Use the new startup order: read `co-ai` first, then `co-project`, then relevant source files. Future product work should add chapter selector support and additional SPH4U chapter JSON files.

@@ -2,8 +2,8 @@
   "project": "SPH4U Physics 12 Teaching Prep System",
   "repository": "https://github.com/tong815/G12-physics",
   "localFolder": "C:\\Users\\chena\\Desktop\\G12物理讲义",
-  "architectureVersion": "2.0",
-  "currentPhase": "AI Collaboration Protocol Layer with Chapter 1 concept dependency architecture",
+  "architectureVersion": "2.1",
+  "currentPhase": "Split AI protocol and project metadata folders",
   "currentSourceOfTruth": "data/chapter-1-kinematics.json",
   "completedChapters": [
     "chapter-1-kinematics"
@@ -37,7 +37,9 @@
     "Concept dependency DAG",
     "Plain HTML/CSS/JS dashboard",
     "fetch-based JSON loading",
-    "Basic dependency validation warnings in app.js"
+    "Basic dependency validation warnings in app.js",
+    "Universal AI collaboration protocol in co-ai",
+    "Project-specific metadata in co-project"
   ],
   "knownRisks": [
     "The dashboard should be opened through a local server or GitHub Pages because fetch() may not work from file://",
@@ -45,6 +47,23 @@
     "Lesson-level JSON hierarchy is planned but not yet implemented",
     "Only Chapter 1 has full JSON content so far"
   ],
-  "nextExpectedTask": "Use the co-gpt protocol before future work, then add chapter selector support and continue building additional SPH4U chapter JSON files",
-  "lastUpdated": "2026-07-08"
+  "nextExpectedTask": "Use the co-ai / co-project protocol before future work, then add chapter selector support and continue building additional SPH4U chapter JSON files",
+  "lastUpdated": "2026-07-08",
+  "metadataFolders": {
+    "universalProtocol": "co-ai",
+    "projectMetadata": "co-project",
+    "deprecated": "co-gpt removed"
+  },
+  "aiStartupOrder": [
+    "co-ai/protocol.md",
+    "co-ai/workflow.md",
+    "co-ai/metadata-spec.md",
+    "co-ai/chatgpt-rules.md or co-ai/codex-rules.md depending on agent",
+    "co-project/context-header.md",
+    "co-project/project-state.json",
+    "co-project/project-map.json",
+    "co-project/change-log.md",
+    "co-project/implementation-report.md",
+    "relevant source files"
+  ]
 }
