@@ -552,3 +552,30 @@ tr:last-child td {
     min-height: 18px;
   }
 }
+
+.chapter-select-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.chapter-select {
+  width: 100%;
+  min-height: 40px;
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  color: var(--ink);
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.chapter-select:focus-visible {
+  border-color: var(--accent);
+  outline: 2px solid rgba(31, 111, 120, 0.18);
+  outline-offset: 2px;
+}

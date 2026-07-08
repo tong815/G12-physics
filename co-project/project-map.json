@@ -1,310 +1,740 @@
-{
-  "course": {
-    "id": "SPH4U",
-    "title": "Physics 12"
-  },
-  "units": [
-    {
-      "id": "unit-kinematics-motion-analysis",
-      "title": "Kinematics and Motion Analysis",
-      "chapters": [
-        "chapter-1"
-      ]
-    }
-  ],
-  "chapters": [
-    {
-      "id": "chapter-1",
-      "title": "Kinematics",
-      "sourceFile": "data/chapter-1-kinematics.json",
-      "bigQuestion": "How can two-dimensional motion be analyzed?",
-      "sections": [
-        "1.1 Motion and Motion Graphs",
-        "1.2 Equations of Motion",
-        "1.3 Displacement in Two Dimensions",
-        "1.4 Velocity and Acceleration in Two Dimensions",
-        "1.5 Projectile Motion",
-        "1.6 Relative Motion",
-        "Chapter 1 Summary",
-        "Chapter 1 Review",
-        "Chapter 1 Investigation"
-      ]
-    }
-  ],
-  "currentChapter": "chapter-1",
-  "knownConcepts": [
-    {
-      "id": "PHY-KIN-001",
-      "title": "Position",
-      "chapterSection": "1.1",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-002",
-      "title": "Displacement",
-      "chapterSection": "1.1",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-003",
-      "title": "Velocity",
-      "chapterSection": "1.1",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-004",
-      "title": "Acceleration",
-      "chapterSection": "1.1",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-005",
-      "title": "Motion Graphs",
-      "chapterSection": "1.1",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-006",
-      "title": "Equations of Motion",
-      "chapterSection": "1.2",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-007",
-      "title": "Vector Components",
-      "chapterSection": "1.3-1.4",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-008",
-      "title": "Two-Dimensional Motion",
-      "chapterSection": "1.3-1.4",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-009",
-      "title": "Projectile Motion",
-      "chapterSection": "1.5",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-010",
-      "title": "Relative Motion",
-      "chapterSection": "1.6",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-011",
-      "title": "Time",
-      "chapterSection": "1.1",
-      "category": "supporting-measurement"
-    },
-    {
-      "id": "PHY-KIN-012",
-      "title": "Vectors",
-      "chapterSection": "1.3",
-      "category": "mathematical-tool"
-    },
-    {
-      "id": "PHY-KIN-013",
-      "title": "Trigonometry",
-      "chapterSection": "1.3",
-      "category": "mathematical-tool"
-    },
-    {
-      "id": "PHY-KIN-014",
-      "title": "Acceleration due to Gravity",
-      "chapterSection": "1.5",
-      "category": "kinematics"
-    },
-    {
-      "id": "PHY-KIN-015",
-      "title": "Vector Addition",
-      "chapterSection": "1.3-1.4",
-      "category": "mathematical-tool"
-    },
-    {
-      "id": "PHY-KIN-016",
-      "title": "Frame of Reference",
-      "chapterSection": "1.6",
-      "category": "conceptual-tool"
-    }
-  ],
-  "relationships": [
-    {
-      "from": "PHY-KIN-001",
-      "to": "PHY-KIN-002",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-002",
-      "to": "PHY-KIN-003",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-011",
-      "to": "PHY-KIN-003",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-003",
-      "to": "PHY-KIN-004",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-011",
-      "to": "PHY-KIN-004",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-001",
-      "to": "PHY-KIN-005",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-002",
-      "to": "PHY-KIN-005",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-003",
-      "to": "PHY-KIN-005",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-004",
-      "to": "PHY-KIN-005",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-011",
-      "to": "PHY-KIN-005",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-002",
-      "to": "PHY-KIN-006",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-003",
-      "to": "PHY-KIN-006",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-004",
-      "to": "PHY-KIN-006",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-011",
-      "to": "PHY-KIN-006",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-012",
-      "to": "PHY-KIN-007",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-013",
-      "to": "PHY-KIN-007",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-002",
-      "to": "PHY-KIN-008",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-006",
-      "to": "PHY-KIN-008",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-007",
-      "to": "PHY-KIN-008",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-004",
-      "to": "PHY-KIN-009",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-006",
-      "to": "PHY-KIN-009",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-007",
-      "to": "PHY-KIN-009",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-008",
-      "to": "PHY-KIN-009",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-014",
-      "to": "PHY-KIN-009",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-003",
-      "to": "PHY-KIN-010",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-007",
-      "to": "PHY-KIN-010",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-015",
-      "to": "PHY-KIN-010",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-016",
-      "to": "PHY-KIN-010",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-004",
-      "to": "PHY-KIN-014",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-003",
-      "to": "PHY-KIN-015",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-007",
-      "to": "PHY-KIN-015",
-      "relationship": "supports"
-    },
-    {
-      "from": "PHY-KIN-012",
-      "to": "PHY-KIN-015",
-      "relationship": "supports"
-    }
-  ],
-  "summaryDependencies": [
-    "Displacement depends on Position.",
-    "Velocity depends on Displacement and Time.",
-    "Acceleration depends on Velocity and Time.",
-    "Equations of Motion depend on Displacement, Velocity, Acceleration, and Time.",
-    "Vector Components depend on Vectors and Trigonometry.",
-    "Two-Dimensional Motion depends on Displacement, Equations of Motion, and Vector Components.",
-    "Projectile Motion depends on Acceleration, Equations of Motion, Vector Components, Two-Dimensional Motion, and Acceleration due to Gravity.",
-    "Relative Motion depends on Velocity, Vector Components, Vector Addition, and Frame of Reference."
-  ],
-  "metadataArchitecture": {
-    "universalProtocolFolder": "co-ai",
-    "projectMetadataFolder": "co-project",
-    "deprecatedFolder": "co-gpt removed"
-  }
+﻿{
+    "course":  {
+                   "id":  "SPH4U",
+                   "title":  "Physics 12"
+               },
+    "units":  [
+                  {
+                      "id":  "unit-kinematics-motion-analysis",
+                      "title":  "Kinematics and Motion Analysis",
+                      "chapters":  [
+                                       "chapter-1"
+                                   ]
+                  },
+                  {
+                      "id":  "unit-dynamics-force-analysis",
+                      "title":  "Dynamics and Force Analysis",
+                      "chapters":  [
+                                       "chapter-2"
+                                   ]
+                  }
+              ],
+    "chapters":  [
+                     {
+                         "id":  "chapter-1",
+                         "title":  "Kinematics",
+                         "sourceFile":  "data/chapter-1-kinematics.json",
+                         "bigQuestion":  "How can two-dimensional motion be analyzed?",
+                         "sections":  [
+                                          "1.1 Motion and Motion Graphs",
+                                          "1.2 Equations of Motion",
+                                          "1.3 Displacement in Two Dimensions",
+                                          "1.4 Velocity and Acceleration in Two Dimensions",
+                                          "1.5 Projectile Motion",
+                                          "1.6 Relative Motion",
+                                          "Chapter 1 Summary",
+                                          "Chapter 1 Review",
+                                          "Chapter 1 Investigation"
+                                      ]
+                     },
+                     {
+                         "id":  "chapter-2",
+                         "title":  "Dynamics",
+                         "sourceFile":  "data/chapters/chapter-2.json",
+                         "bigQuestion":  "How Does Our Understanding of Forces Affect the Design and Use of Technology?",
+                         "sections":  [
+                                          "2.1 Forces and Free-Body Diagrams",
+                                          "2.2 Newton\u0027s Laws of Motion",
+                                          "2.3 Applying Newton\u0027s Laws of Motion",
+                                          "2.4 Forces of Friction",
+                                          "2.5 Linear Actuators",
+                                          "2.6 Physics Journal: The Physics of Downhill Skiing"
+                                      ],
+                         "investigations":  [
+                                                "Free-Body Diagram Practice",
+                                                "Friction Investigation",
+                                                "Dynamics Design Investigation"
+                                            ],
+                         "selfQuiz":  "Chapter 2 Self-Quiz",
+                         "review":  "Chapter 2 Review"
+                     }
+                 ],
+    "currentChapter":  "chapter-1",
+    "knownConcepts":  [
+                          {
+                              "id":  "PHY-KIN-001",
+                              "title":  "Position",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.1",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-002",
+                              "title":  "Displacement",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.1",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-003",
+                              "title":  "Velocity",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.1",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-004",
+                              "title":  "Acceleration",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.1",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-005",
+                              "title":  "Motion Graphs",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.1",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-006",
+                              "title":  "Equations of Motion",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.2",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-007",
+                              "title":  "Vector Components",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.3-1.4",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-008",
+                              "title":  "Two-Dimensional Motion",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.3-1.4",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-009",
+                              "title":  "Projectile Motion",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.5",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-010",
+                              "title":  "Relative Motion",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.6",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-011",
+                              "title":  "Time",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.1",
+                              "category":  "supporting-measurement"
+                          },
+                          {
+                              "id":  "PHY-KIN-012",
+                              "title":  "Vectors",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.3",
+                              "category":  "mathematical-tool"
+                          },
+                          {
+                              "id":  "PHY-KIN-013",
+                              "title":  "Trigonometry",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.3",
+                              "category":  "mathematical-tool"
+                          },
+                          {
+                              "id":  "PHY-KIN-014",
+                              "title":  "Acceleration due to Gravity",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.5",
+                              "category":  "kinematics"
+                          },
+                          {
+                              "id":  "PHY-KIN-015",
+                              "title":  "Vector Addition",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.3-1.4",
+                              "category":  "mathematical-tool"
+                          },
+                          {
+                              "id":  "PHY-KIN-016",
+                              "title":  "Frame of Reference",
+                              "chapterId":  "chapter-1",
+                              "chapterSection":  "1.6",
+                              "category":  "conceptual-tool"
+                          },
+                          {
+                              "id":  "PHY-DYN-001",
+                              "title":  "Force",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.1",
+                              "category":  "dynamics"
+                          },
+                          {
+                              "id":  "PHY-DYN-002",
+                              "title":  "Free-Body Diagram",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.1",
+                              "category":  "representation"
+                          },
+                          {
+                              "id":  "PHY-DYN-003",
+                              "title":  "Net Force",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.1-2.2",
+                              "category":  "dynamics"
+                          },
+                          {
+                              "id":  "PHY-DYN-004",
+                              "title":  "Inertia and Mass",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.2",
+                              "category":  "dynamics"
+                          },
+                          {
+                              "id":  "PHY-DYN-005",
+                              "title":  "Newton\u0027s First Law",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.2",
+                              "category":  "law"
+                          },
+                          {
+                              "id":  "PHY-DYN-006",
+                              "title":  "Newton\u0027s Second Law",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.2-2.3",
+                              "category":  "law"
+                          },
+                          {
+                              "id":  "PHY-DYN-007",
+                              "title":  "Newton\u0027s Third Law",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.2",
+                              "category":  "law"
+                          },
+                          {
+                              "id":  "PHY-DYN-008",
+                              "title":  "Equilibrium",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.3",
+                              "category":  "dynamics"
+                          },
+                          {
+                              "id":  "PHY-DYN-009",
+                              "title":  "Force Components",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.3",
+                              "category":  "mathematical-tool"
+                          },
+                          {
+                              "id":  "PHY-DYN-010",
+                              "title":  "Inclined Planes",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.3-2.4",
+                              "category":  "application"
+                          },
+                          {
+                              "id":  "PHY-DYN-011",
+                              "title":  "Weight",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.1-2.2",
+                              "category":  "force-type"
+                          },
+                          {
+                              "id":  "PHY-DYN-012",
+                              "title":  "Normal Force",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.1-2.2",
+                              "category":  "force-type"
+                          },
+                          {
+                              "id":  "PHY-DYN-013",
+                              "title":  "Friction",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.4",
+                              "category":  "force-type"
+                          },
+                          {
+                              "id":  "PHY-DYN-014",
+                              "title":  "Kinetic Friction",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.4",
+                              "category":  "force-type"
+                          },
+                          {
+                              "id":  "PHY-DYN-015",
+                              "title":  "Static Friction",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.4",
+                              "category":  "force-type"
+                          },
+                          {
+                              "id":  "PHY-DYN-016",
+                              "title":  "Vector Addition",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.1-2.3",
+                              "category":  "mathematical-tool"
+                          },
+                          {
+                              "id":  "PHY-DYN-017",
+                              "title":  "Linear Actuators",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.5",
+                              "category":  "technology-application"
+                          },
+                          {
+                              "id":  "PHY-DYN-018",
+                              "title":  "Downhill Skiing Forces",
+                              "chapterId":  "chapter-2",
+                              "chapterSection":  "2.6",
+                              "category":  "application"
+                          }
+                      ],
+    "relationships":  [
+                          {
+                              "from":  "PHY-KIN-001",
+                              "to":  "PHY-KIN-002",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-002",
+                              "to":  "PHY-KIN-003",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-011",
+                              "to":  "PHY-KIN-003",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-003",
+                              "to":  "PHY-KIN-004",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-011",
+                              "to":  "PHY-KIN-004",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-001",
+                              "to":  "PHY-KIN-005",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-002",
+                              "to":  "PHY-KIN-005",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-003",
+                              "to":  "PHY-KIN-005",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-004",
+                              "to":  "PHY-KIN-005",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-011",
+                              "to":  "PHY-KIN-005",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-002",
+                              "to":  "PHY-KIN-006",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-003",
+                              "to":  "PHY-KIN-006",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-004",
+                              "to":  "PHY-KIN-006",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-011",
+                              "to":  "PHY-KIN-006",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-012",
+                              "to":  "PHY-KIN-007",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-013",
+                              "to":  "PHY-KIN-007",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-002",
+                              "to":  "PHY-KIN-008",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-006",
+                              "to":  "PHY-KIN-008",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-007",
+                              "to":  "PHY-KIN-008",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-004",
+                              "to":  "PHY-KIN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-006",
+                              "to":  "PHY-KIN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-007",
+                              "to":  "PHY-KIN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-008",
+                              "to":  "PHY-KIN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-014",
+                              "to":  "PHY-KIN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-003",
+                              "to":  "PHY-KIN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-007",
+                              "to":  "PHY-KIN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-015",
+                              "to":  "PHY-KIN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-016",
+                              "to":  "PHY-KIN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-004",
+                              "to":  "PHY-KIN-014",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-003",
+                              "to":  "PHY-KIN-015",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-007",
+                              "to":  "PHY-KIN-015",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-KIN-012",
+                              "to":  "PHY-KIN-015",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-1"
+                          },
+                          {
+                              "from":  "PHY-DYN-001",
+                              "to":  "PHY-DYN-002",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-001",
+                              "to":  "PHY-DYN-003",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-002",
+                              "to":  "PHY-DYN-003",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-016",
+                              "to":  "PHY-DYN-003",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-004",
+                              "to":  "PHY-DYN-005",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-003",
+                              "to":  "PHY-DYN-006",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-004",
+                              "to":  "PHY-DYN-006",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-001",
+                              "to":  "PHY-DYN-007",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-003",
+                              "to":  "PHY-DYN-007",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-003",
+                              "to":  "PHY-DYN-008",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-005",
+                              "to":  "PHY-DYN-008",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-006",
+                              "to":  "PHY-DYN-008",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-002",
+                              "to":  "PHY-DYN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-003",
+                              "to":  "PHY-DYN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-016",
+                              "to":  "PHY-DYN-009",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-002",
+                              "to":  "PHY-DYN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-003",
+                              "to":  "PHY-DYN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-006",
+                              "to":  "PHY-DYN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-008",
+                              "to":  "PHY-DYN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-009",
+                              "to":  "PHY-DYN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-011",
+                              "to":  "PHY-DYN-010",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-001",
+                              "to":  "PHY-DYN-011",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-001",
+                              "to":  "PHY-DYN-012",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-007",
+                              "to":  "PHY-DYN-012",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-011",
+                              "to":  "PHY-DYN-012",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-006",
+                              "to":  "PHY-DYN-013",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-009",
+                              "to":  "PHY-DYN-013",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-010",
+                              "to":  "PHY-DYN-013",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-011",
+                              "to":  "PHY-DYN-013",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-012",
+                              "to":  "PHY-DYN-013",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-013",
+                              "to":  "PHY-DYN-014",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-013",
+                              "to":  "PHY-DYN-015",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-001",
+                              "to":  "PHY-DYN-017",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-006",
+                              "to":  "PHY-DYN-017",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-010",
+                              "to":  "PHY-DYN-018",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-013",
+                              "to":  "PHY-DYN-018",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-014",
+                              "to":  "PHY-DYN-018",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          },
+                          {
+                              "from":  "PHY-DYN-015",
+                              "to":  "PHY-DYN-018",
+                              "relationship":  "supports",
+                              "chapterId":  "chapter-2"
+                          }
+                      ],
+    "summaryDependencies":  [
+                                "Chapter 1 maps motion concepts from position through relative motion.",
+                                "Chapter 2 maps force concepts from force identification through Newton laws, friction, actuators, and skiing applications.",
+                                "Chapter 2 free-body diagrams support net force and Newton law problem solving.",
+                                "Chapter 2 friction depends on normal force, components, inclined planes, and Newton law analysis."
+                            ],
+    "metadataArchitecture":  {
+                                 "universalProtocolFolder":  "external ACP repository: https://github.com/tong815/ACP/co-ai",
+                                 "projectMetadataFolder":  "co-project",
+                                 "deprecatedFolder":  "co-gpt removed; local co-ai removed by remote cleanup"
+                             },
+    "dataManifest":  "data/chapters.json",
+    "validationScripts":  [
+                              "scripts/validate-data.js"
+                          ]
 }

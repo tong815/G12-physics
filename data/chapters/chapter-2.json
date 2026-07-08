@@ -1,0 +1,1406 @@
+{
+  "chapterId": "chapter-2",
+  "chapterTitle": "Dynamics",
+  "sourceScope": [
+    "Chapter 2 Open",
+    "2.1 Forces and Free-Body Diagrams",
+    "2.2 Newton's Laws of Motion",
+    "2.3 Applying Newton's Laws of Motion",
+    "2.4 Forces of Friction",
+    "2.5 Linear Actuators",
+    "2.6 Physics Journal: The Physics of Downhill Skiing",
+    "Chapter 2 Summary",
+    "Chapter 2 Self-Quiz",
+    "Chapter 2 Review",
+    "Chapter 2 Investigations"
+  ],
+  "bigQuestion": "How Does Our Understanding of Forces Affect the Design and Use of Technology?",
+  "course": {
+    "code": "SPH4U",
+    "title": "Physics 12",
+    "unit": "Dynamics and Force Analysis"
+  },
+  "teachingPhilosophy": [
+    "Dynamics explains why motion changes by connecting forces to acceleration.",
+    "Start with force identification and free-body diagrams before equations.",
+    "Treat Newton's laws as conceptual rules for interactions, not just formulas.",
+    "Use components and net force consistently in two dimensions.",
+    "Connect friction and actuator applications to real design decisions."
+  ],
+  "knowledgeTree": [
+    "Interactions",
+    "Forces",
+    "Free-Body Diagrams",
+    "Net Force",
+    "Newton's Laws",
+    "Equilibrium",
+    "Force Components",
+    "Inclined Planes",
+    "Friction",
+    "Technology Applications"
+  ],
+  "keyConcepts": [
+    {
+      "id": "PHY-DYN-001",
+      "title": "Force",
+      "shortDefinition": "A push or pull that can change an object's motion or shape."
+    },
+    {
+      "id": "PHY-DYN-002",
+      "title": "Free-Body Diagram",
+      "shortDefinition": "A diagram showing all external forces acting on one object."
+    },
+    {
+      "id": "PHY-DYN-003",
+      "title": "Net Force",
+      "shortDefinition": "The vector sum of all forces acting on an object."
+    },
+    {
+      "id": "PHY-DYN-004",
+      "title": "Inertia and Mass",
+      "shortDefinition": "Inertia is resistance to changes in motion; mass measures inertia."
+    },
+    {
+      "id": "PHY-DYN-005",
+      "title": "Newton's First Law",
+      "shortDefinition": "An object remains at rest or in uniform motion unless acted on by a net external force."
+    },
+    {
+      "id": "PHY-DYN-006",
+      "title": "Newton's Second Law",
+      "shortDefinition": "The net force on an object equals mass times acceleration: F_net = ma."
+    },
+    {
+      "id": "PHY-DYN-007",
+      "title": "Newton's Third Law",
+      "shortDefinition": "For every force, there is an equal and opposite force on a different object."
+    },
+    {
+      "id": "PHY-DYN-008",
+      "title": "Equilibrium",
+      "shortDefinition": "A state where net force is zero, so acceleration is zero."
+    },
+    {
+      "id": "PHY-DYN-009",
+      "title": "Force Components",
+      "shortDefinition": "Forces resolved into perpendicular components for analysis."
+    },
+    {
+      "id": "PHY-DYN-010",
+      "title": "Inclined Planes",
+      "shortDefinition": "Force problems where gravity is resolved into components parallel and perpendicular to a slope."
+    },
+    {
+      "id": "PHY-DYN-011",
+      "title": "Weight",
+      "shortDefinition": "The force of gravity on an object, often calculated as F_g = mg near Earth."
+    },
+    {
+      "id": "PHY-DYN-012",
+      "title": "Normal Force",
+      "shortDefinition": "A contact force perpendicular to a surface."
+    },
+    {
+      "id": "PHY-DYN-013",
+      "title": "Friction",
+      "shortDefinition": "A contact force that opposes relative motion or attempted motion between surfaces."
+    },
+    {
+      "id": "PHY-DYN-014",
+      "title": "Kinetic Friction",
+      "shortDefinition": "Friction acting when surfaces slide past each other, modelled by F_k = mu_k F_N."
+    },
+    {
+      "id": "PHY-DYN-015",
+      "title": "Static Friction",
+      "shortDefinition": "Friction that prevents slipping, with maximum value F_s <= mu_s F_N."
+    },
+    {
+      "id": "PHY-DYN-016",
+      "title": "Vector Addition",
+      "shortDefinition": "Combining force vectors by components to find a resultant."
+    },
+    {
+      "id": "PHY-DYN-017",
+      "title": "Linear Actuators",
+      "shortDefinition": "Devices that convert energy into controlled straight-line motion."
+    },
+    {
+      "id": "PHY-DYN-018",
+      "title": "Downhill Skiing Forces",
+      "shortDefinition": "A real-world application involving gravity along a slope, friction, air resistance, and control forces."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "Force",
+      "meaning": "A push or pull caused by an interaction."
+    },
+    {
+      "term": "Free-Body Diagram",
+      "meaning": "A diagram showing all external forces on a chosen object."
+    },
+    {
+      "term": "Net Force",
+      "meaning": "The vector sum of all forces acting on an object."
+    },
+    {
+      "term": "Inertia",
+      "meaning": "An object's tendency to resist changes in motion."
+    },
+    {
+      "term": "Mass",
+      "meaning": "A measure of inertia."
+    },
+    {
+      "term": "Weight",
+      "meaning": "The force of gravity on an object."
+    },
+    {
+      "term": "Normal Force",
+      "meaning": "A contact force perpendicular to a surface."
+    },
+    {
+      "term": "Tension",
+      "meaning": "A pulling force transmitted through a string, rope, or cable."
+    },
+    {
+      "term": "Friction",
+      "meaning": "A contact force opposing relative motion or attempted motion."
+    },
+    {
+      "term": "Linear Actuator",
+      "meaning": "A device that creates controlled straight-line motion."
+    }
+  ],
+  "sections": [
+    {
+      "id": "2.1",
+      "title": "Forces and Free-Body Diagrams",
+      "summary": "Students identify common forces and represent force interactions using free-body diagrams before calculating net force.",
+      "coreIdeas": [
+        "common forces",
+        "force of gravity",
+        "normal force",
+        "tension",
+        "friction",
+        "applied force",
+        "air resistance",
+        "free-body diagrams",
+        "net force in two dimensions"
+      ],
+      "conceptIds": [
+        "PHY-DYN-001",
+        "PHY-DYN-002",
+        "PHY-DYN-003",
+        "PHY-DYN-011",
+        "PHY-DYN-012",
+        "PHY-DYN-013",
+        "PHY-DYN-016"
+      ]
+    },
+    {
+      "id": "2.2",
+      "title": "Newton's Laws of Motion",
+      "summary": "Students connect motion changes to net force through Newton's three laws and distinguish mass, weight, normal force, and action-reaction pairs.",
+      "coreIdeas": [
+        "Newton's first law",
+        "inertia and mass",
+        "Newton's second law",
+        "F_net = ma",
+        "Newton's third law",
+        "action-reaction pairs",
+        "weight",
+        "normal force misconception"
+      ],
+      "conceptIds": [
+        "PHY-DYN-004",
+        "PHY-DYN-005",
+        "PHY-DYN-006",
+        "PHY-DYN-007",
+        "PHY-DYN-011",
+        "PHY-DYN-012"
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "Applying Newton's Laws of Motion",
+      "summary": "Students solve force problems by drawing free-body diagrams, resolving components, and applying equilibrium or acceleration relationships.",
+      "coreIdeas": [
+        "equilibrium",
+        "static equilibrium",
+        "force components",
+        "inclined planes",
+        "accelerating objects",
+        "connected systems",
+        "tension problems"
+      ],
+      "conceptIds": [
+        "PHY-DYN-002",
+        "PHY-DYN-006",
+        "PHY-DYN-008",
+        "PHY-DYN-009",
+        "PHY-DYN-010"
+      ]
+    },
+    {
+      "id": "2.4",
+      "title": "Forces of Friction",
+      "summary": "Students compare static and kinetic friction, use coefficient models, and apply friction ideas on horizontal and inclined surfaces.",
+      "coreIdeas": [
+        "kinetic friction",
+        "static friction",
+        "coefficient of kinetic friction",
+        "coefficient of static friction",
+        "F_k = mu_k F_N",
+        "F_s <= mu_s F_N",
+        "friction on inclined planes"
+      ],
+      "conceptIds": [
+        "PHY-DYN-010",
+        "PHY-DYN-013",
+        "PHY-DYN-014",
+        "PHY-DYN-015"
+      ]
+    },
+    {
+      "id": "2.5",
+      "title": "Linear Actuators",
+      "summary": "Students connect dynamics to technology by studying devices that create controlled straight-line motion.",
+      "coreIdeas": [
+        "linear actuator definition",
+        "converting energy into linear motion",
+        "mechanical actuators",
+        "electromechanical actuators",
+        "hydraulic actuators",
+        "pneumatic actuators",
+        "ergonomics",
+        "social and environmental impact"
+      ],
+      "conceptIds": [
+        "PHY-DYN-017"
+      ]
+    },
+    {
+      "id": "2.6",
+      "title": "Physics Journal: The Physics of Downhill Skiing",
+      "summary": "Students apply dynamics ideas to skiing, including slope components, friction, air resistance, body position, turning, and equipment safety.",
+      "coreIdeas": [
+        "gravity down the slope",
+        "kinetic friction",
+        "air resistance",
+        "skier body position",
+        "mass and air resistance",
+        "turning and safety equipment"
+      ],
+      "conceptIds": [
+        "PHY-DYN-010",
+        "PHY-DYN-013",
+        "PHY-DYN-014",
+        "PHY-DYN-015",
+        "PHY-DYN-018"
+      ]
+    }
+  ],
+  "investigations": [
+    {
+      "title": "Free-Body Diagram Practice",
+      "purpose": "Identify forces on a single object and represent them clearly."
+    },
+    {
+      "title": "Friction Investigation",
+      "purpose": "Compare static and kinetic friction and connect measurements to coefficients."
+    },
+    {
+      "title": "Dynamics Design Investigation",
+      "purpose": "Analyze how force understanding affects technology such as actuators, skiing equipment, or assistive devices."
+    }
+  ],
+  "selfQuiz": {
+    "reference": "Chapter 2 Self-Quiz",
+    "purpose": "Check vocabulary, laws of motion, force identification, and friction models."
+  },
+  "review": {
+    "reference": "Chapter 2 Review",
+    "purpose": "Synthesize free-body diagrams, Newton's laws, components, inclined planes, friction, and technology applications."
+  },
+  "teacherVersion": {
+    "chapterBigIdea": {
+      "english": "Chapter 2 shifts from describing motion to explaining why motion changes. Students learn to identify forces, draw free-body diagrams, combine forces as vectors, and use Newton's laws to connect net force with acceleration. Technology applications such as linear actuators and downhill skiing show that force understanding affects design, safety, ergonomics, and environmental choices.",
+      "chinese": "第 2 章从描述运动转向解释运动为什么会改变。学生学习识别力、画受力图、把力作为矢量合成，并用牛顿定律把合力和加速度联系起来。线性执行器和高山滑雪等技术应用说明，对力的理解会影响设计、安全、人体工学和环境选择。"
+    },
+    "coreConcepts": [
+      {
+        "title": "Forces Are Interactions",
+        "english": "A force is not something an object owns; it is an interaction between objects. This helps students draw correct free-body diagrams.",
+        "chinese": "力不是物体自己“拥有”的东西，而是物体之间的相互作用。这有助于学生画出正确的受力图。"
+      },
+      {
+        "title": "Free-Body Diagrams Come Before Equations",
+        "english": "Students should identify the object, list external forces, choose axes, and only then write equations.",
+        "chinese": "学生应先确定研究对象、列出外力、选择坐标轴，然后再写方程。"
+      },
+      {
+        "title": "Newton's Laws Connect Force and Motion",
+        "english": "Newton's laws explain when motion stays the same, when acceleration occurs, and how force pairs arise from interactions.",
+        "chinese": "牛顿定律解释运动何时保持不变、何时产生加速度，以及力对如何来自相互作用。"
+      },
+      {
+        "title": "Components Make Dynamics Two-Dimensional",
+        "english": "Force components allow students to solve inclined planes, friction, and connected systems using the same vector logic from Chapter 1.",
+        "chinese": "力的分量让学生可以用第 1 章的矢量逻辑解决斜面、摩擦和连接系统问题。"
+      },
+      {
+        "title": "Friction Is a Model, Not One Force Rule",
+        "english": "Static friction adjusts up to a maximum. Kinetic friction is modelled during sliding. Students must decide which friction case applies.",
+        "chinese": "静摩擦会在最大值以内自动调整；动摩擦用于滑动情况。学生必须判断适用哪一种摩擦模型。"
+      },
+      {
+        "title": "Dynamics Informs Technology Design",
+        "english": "Linear actuators and skiing equipment show how force models guide design, safety, ergonomics, and social impact.",
+        "chinese": "线性执行器和滑雪装备说明力学模型如何指导设计、安全、人体工学和社会影响。"
+      }
+    ],
+    "definitions": [
+      {
+        "term": "Force",
+        "english": "A push or pull due to an interaction.",
+        "chinese": "由相互作用产生的推或拉。"
+      },
+      {
+        "term": "Free-Body Diagram",
+        "english": "A diagram showing all external forces acting on one chosen object.",
+        "chinese": "显示作用在一个选定物体上的所有外力的图。"
+      },
+      {
+        "term": "Net Force",
+        "english": "The vector sum of all forces on an object.",
+        "chinese": "作用在物体上的所有力的矢量和。"
+      },
+      {
+        "term": "Inertia",
+        "english": "Resistance to changes in motion.",
+        "chinese": "抵抗运动状态改变的性质。"
+      },
+      {
+        "term": "Weight",
+        "english": "The force of gravity on an object.",
+        "chinese": "重力作用在物体上的力。"
+      },
+      {
+        "term": "Normal Force",
+        "english": "A support force perpendicular to a contact surface.",
+        "chinese": "垂直接触面的支持力。"
+      },
+      {
+        "term": "Friction",
+        "english": "A contact force that opposes relative motion or attempted motion.",
+        "chinese": "阻碍相对运动或相对运动趋势的接触力。"
+      }
+    ],
+    "connections": [
+      {
+        "from": "Free-Body Diagram",
+        "to": "Net Force",
+        "english": "A free-body diagram organizes the forces that will be added to find net force.",
+        "chinese": "受力图整理出要求合力的所有力。"
+      },
+      {
+        "from": "Net Force",
+        "to": "Newton's Second Law",
+        "english": "The net force determines acceleration through F_net = ma.",
+        "chinese": "合力通过 F_net = ma 决定加速度。"
+      },
+      {
+        "from": "Components",
+        "to": "Inclined Planes",
+        "english": "Components make slope problems solvable by separating parallel and perpendicular directions.",
+        "chinese": "分量法通过分离平行和垂直斜面的方向来解决斜面问题。"
+      },
+      {
+        "from": "Normal Force",
+        "to": "Friction",
+        "english": "Friction models depend on the normal force.",
+        "chinese": "摩擦模型依赖支持力。"
+      }
+    ],
+    "mathematicalIntuition": [
+      {
+        "idea": "Vector sum of forces",
+        "meaning": "Net force",
+        "chinese": "力的矢量和表示合力。"
+      },
+      {
+        "idea": "F_net = ma",
+        "meaning": "Acceleration is proportional to net force and inversely related to mass.",
+        "chinese": "加速度与合力成正比，并与质量相关。"
+      },
+      {
+        "idea": "F_k = mu_k F_N",
+        "meaning": "Kinetic friction model during sliding.",
+        "chinese": "滑动时的动摩擦模型。"
+      },
+      {
+        "idea": "F_s <= mu_s F_N",
+        "meaning": "Static friction adjusts up to a maximum.",
+        "chinese": "静摩擦会在最大值以内调整。"
+      }
+    ],
+    "physicalIntuition": [
+      {
+        "english": "If net force is zero, acceleration is zero even if the object is moving.",
+        "chinese": "如果合力为零，加速度为零，即使物体正在运动。"
+      },
+      {
+        "english": "Normal force is not automatically equal to weight; it depends on the surface and other forces.",
+        "chinese": "支持力不一定等于重力，它取决于接触面和其他力。"
+      },
+      {
+        "english": "Action-reaction pairs act on different objects.",
+        "chinese": "作用力和反作用力作用在不同物体上。"
+      },
+      {
+        "english": "Friction can help motion, prevent motion, or oppose sliding depending on the situation.",
+        "chinese": "摩擦可以帮助运动、防止运动或阻碍滑动，取决于情境。"
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": "Newton's Laws and Weight",
+        "items": [
+          {
+            "formula": "F_net = ma",
+            "meaning": "Newton's second law",
+            "whenToUse": "Use after drawing a free-body diagram and finding net force.",
+            "chinese": "牛顿第二定律；画出受力图并求合力后使用。"
+          },
+          {
+            "formula": "F_g = mg",
+            "meaning": "Weight near Earth",
+            "whenToUse": "Use for gravitational force near Earth.",
+            "chinese": "地球附近的重力。"
+          }
+        ]
+      },
+      {
+        "group": "Friction",
+        "items": [
+          {
+            "formula": "F_k = mu_k F_N",
+            "meaning": "Kinetic friction",
+            "whenToUse": "Use when surfaces are sliding.",
+            "chinese": "动摩擦；表面正在相对滑动时使用。"
+          },
+          {
+            "formula": "F_s <= mu_s F_N",
+            "meaning": "Static friction limit",
+            "whenToUse": "Use when surfaces are not slipping but may be about to slip.",
+            "chinese": "静摩擦最大值；未滑动但可能即将滑动时使用。"
+          }
+        ]
+      }
+    ],
+    "typicalProblems": [
+      {
+        "type": "Free-body diagram",
+        "strategy": "Choose one object, draw only external forces, then choose axes.",
+        "chinese": "选择一个物体，只画外力，再选坐标轴。"
+      },
+      {
+        "type": "Equilibrium",
+        "strategy": "Set net force to zero in each direction.",
+        "chinese": "在每个方向令合力为零。"
+      },
+      {
+        "type": "Accelerating object",
+        "strategy": "Use F_net = ma after summing forces.",
+        "chinese": "合成力后使用 F_net = ma。"
+      },
+      {
+        "type": "Inclined plane",
+        "strategy": "Resolve gravity into slope-parallel and slope-perpendicular components.",
+        "chinese": "把重力分解为平行斜面和垂直斜面的分量。"
+      },
+      {
+        "type": "Friction",
+        "strategy": "Decide whether friction is static or kinetic before choosing a model.",
+        "chinese": "先判断是静摩擦还是动摩擦，再选模型。"
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Drawing forces the object exerts on others",
+        "teacherResponse": "Ask: what forces act on this object?",
+        "chinese": "问：哪些力作用在这个物体上？"
+      },
+      {
+        "mistake": "Assuming normal force always equals weight",
+        "teacherResponse": "Check acceleration and extra vertical or perpendicular forces.",
+        "chinese": "检查加速度以及额外的竖直或垂直方向力。"
+      },
+      {
+        "mistake": "Cancelling action-reaction pairs on one object",
+        "teacherResponse": "Remind students the two forces act on different objects.",
+        "chinese": "提醒学生这两个力作用在不同物体上。"
+      },
+      {
+        "mistake": "Using kinetic friction before motion begins",
+        "teacherResponse": "Ask whether the surfaces are sliding.",
+        "chinese": "询问表面是否正在滑动。"
+      }
+    ],
+    "teachingQuestions": [
+      {
+        "question": "What is the object we are analyzing?",
+        "purpose": "Prevents mixed-object free-body diagrams.",
+        "chinese": "防止学生把多个物体的受力混在一起。"
+      },
+      {
+        "question": "What forces act on this object?",
+        "purpose": "Builds force identification before equations.",
+        "chinese": "先建立力的识别，再进入方程。"
+      },
+      {
+        "question": "Is the net force zero?",
+        "purpose": "Separates equilibrium from acceleration problems.",
+        "chinese": "区分平衡问题和加速问题。"
+      },
+      {
+        "question": "Are the surfaces sliding or only trying to slide?",
+        "purpose": "Separates kinetic and static friction.",
+        "chinese": "区分动摩擦和静摩擦。"
+      }
+    ],
+    "demonstrations": [
+      {
+        "title": "Book on Table",
+        "description": "Discuss gravity and normal force on a resting book.",
+        "teachingPoint": "Normal force is a contact force, not an automatic copy of weight.",
+        "chinese": "用桌上的书讨论重力和支持力。"
+      },
+      {
+        "title": "Pulling a Block",
+        "description": "Pull an object gently, then harder until it moves.",
+        "teachingPoint": "Static friction adjusts before sliding begins.",
+        "chinese": "轻拉物体再逐渐加大拉力，展示静摩擦的调整。"
+      },
+      {
+        "title": "Cart and Hanging Mass",
+        "description": "Use a connected-system example to discuss tension and acceleration.",
+        "teachingPoint": "Connected systems share acceleration but may have different forces.",
+        "chinese": "用小车和悬挂物讨论张力和加速度。"
+      }
+    ],
+    "extensionIdeas": [
+      {
+        "english": "Analyze assistive devices using linear actuators.",
+        "chinese": "分析使用线性执行器的辅助设备。"
+      },
+      {
+        "english": "Compare skiing body positions and air resistance.",
+        "chinese": "比较滑雪姿势和空气阻力。"
+      },
+      {
+        "english": "Discuss how friction is useful in tires, brakes, and safety equipment.",
+        "chinese": "讨论轮胎、刹车和安全设备中的有用摩擦。"
+      }
+    ],
+    "assessmentSuggestions": [
+      {
+        "target": "Force identification",
+        "prompt": "Draw and explain a free-body diagram for a box on a ramp.",
+        "chinese": "为斜面上的箱子画受力图并解释。"
+      },
+      {
+        "target": "Newton's laws",
+        "prompt": "Explain why constant velocity does not require a net force.",
+        "chinese": "解释为什么匀速运动不需要合力。"
+      },
+      {
+        "target": "Friction model choice",
+        "prompt": "Decide whether static or kinetic friction applies in a scenario.",
+        "chinese": "判断某情境中适用静摩擦还是动摩擦。"
+      }
+    ]
+  },
+  "studentVersion": {
+    "chapterBigQuestion": "How Does Our Understanding of Forces Affect the Design and Use of Technology?",
+    "knowledgeTree": [
+      "Forces",
+      "Free-Body Diagrams",
+      "Net Force",
+      "Newton's Laws",
+      "Equilibrium",
+      "Components",
+      "Inclined Planes",
+      "Friction",
+      "Linear Actuators",
+      "Downhill Skiing"
+    ],
+    "keyVocabulary": [
+      {
+        "term": "Force",
+        "meaning": "A push or pull caused by an interaction."
+      },
+      {
+        "term": "Free-Body Diagram",
+        "meaning": "A drawing of all external forces on one object."
+      },
+      {
+        "term": "Net Force",
+        "meaning": "The total force after adding all force vectors."
+      },
+      {
+        "term": "Inertia",
+        "meaning": "Resistance to changes in motion."
+      },
+      {
+        "term": "Weight",
+        "meaning": "The force of gravity."
+      },
+      {
+        "term": "Friction",
+        "meaning": "A contact force that opposes slipping or attempted slipping."
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": "Newton's Laws",
+        "items": [
+          {
+            "formula": "F_net = ma",
+            "use": "Connect net force, mass, and acceleration"
+          },
+          {
+            "formula": "F_g = mg",
+            "use": "Find weight near Earth"
+          }
+        ]
+      },
+      {
+        "group": "Friction",
+        "items": [
+          {
+            "formula": "F_k = mu_k F_N",
+            "use": "Kinetic friction during sliding"
+          },
+          {
+            "formula": "F_s <= mu_s F_N",
+            "use": "Static friction up to a maximum"
+          }
+        ]
+      }
+    ],
+    "coreIdeas": [
+      "Forces are interactions between objects.",
+      "Free-body diagrams help organize forces before equations.",
+      "Net force determines acceleration.",
+      "If net force is zero, acceleration is zero.",
+      "Components help solve two-dimensional force problems.",
+      "Static and kinetic friction are different models.",
+      "Technology design depends on understanding force and motion."
+    ],
+    "howToChooseFormula": [
+      "Draw the free-body diagram first.",
+      "Choose axes.",
+      "Resolve forces into components if needed.",
+      "Decide if acceleration is zero or nonzero.",
+      "Use F_net = ma in each direction.",
+      "Choose the friction model only after deciding whether surfaces are sliding."
+    ],
+    "commonMistakes": [
+      "Drawing forces on the wrong object.",
+      "Forgetting direction.",
+      "Assuming normal force always equals weight.",
+      "Cancelling action-reaction pairs on the same object.",
+      "Using kinetic friction when the object is not sliding."
+    ],
+    "miniPracticeQuestions": [
+      "Draw a free-body diagram for a book resting on a table.",
+      "Explain why a moving object can have zero net force.",
+      "A 5 kg object accelerates at 2 m/s^2. What is the net force?",
+      "When should you use static friction instead of kinetic friction?",
+      "Why does a skier crouch during downhill skiing?"
+    ]
+  },
+  "lessonScript": {
+    "lessonId": "lesson-2-1",
+    "title": "Introduction to Dynamics and Free-Body Diagrams",
+    "durationMinutes": 90,
+    "diagnosticPlan": [
+      {
+        "prompt": "What is a force?",
+        "lookFor": "Student describes interaction rather than only a formula."
+      },
+      {
+        "prompt": "What forces act on a book resting on a table?",
+        "lookFor": "Student identifies gravity and normal force."
+      },
+      {
+        "prompt": "Can an object move if net force is zero?",
+        "lookFor": "Student separates velocity from acceleration."
+      }
+    ],
+    "openingQuestions": [
+      "What causes motion to change?",
+      "What is the difference between motion and a change in motion?",
+      "Why do we draw before calculating in dynamics?"
+    ],
+    "boardWritingSequence": [
+      {
+        "title": "Big Question",
+        "boardText": [
+          "How does understanding forces affect technology?",
+          "Dynamics = explaining why motion changes"
+        ],
+        "teacherMove": "Connect force analysis to design and safety."
+      },
+      {
+        "title": "Free-Body Diagram Method",
+        "boardText": [
+          "Choose object",
+          "Draw external forces",
+          "Choose axes",
+          "Resolve components",
+          "Use F_net = ma"
+        ],
+        "teacherMove": "Make drawing the first step of every dynamics problem."
+      },
+      {
+        "title": "Newton's Laws",
+        "boardText": [
+          "First law: net force zero -> acceleration zero",
+          "Second law: F_net = ma",
+          "Third law: force pairs act on different objects"
+        ],
+        "teacherMove": "Use one simple example for each law."
+      }
+    ],
+    "teacherDialogue": [
+      {
+        "moment": "Before equations",
+        "teacher": "What object are we analyzing, and what forces act on it?",
+        "studentGoal": "Student starts with a free-body diagram."
+      },
+      {
+        "moment": "Normal force misconception",
+        "teacher": "Does the normal force have to equal weight here, or should we check the situation?",
+        "studentGoal": "Student avoids memorizing F_N = F_g."
+      },
+      {
+        "moment": "Friction choice",
+        "teacher": "Are the surfaces sliding, or just trying to slide?",
+        "studentGoal": "Student chooses static or kinetic friction correctly."
+      }
+    ],
+    "studentCheckpoints": [
+      "Student can draw a clean free-body diagram.",
+      "Student can state when net force is zero.",
+      "Student can use F_net = ma after force summation.",
+      "Student can distinguish static and kinetic friction."
+    ],
+    "exampleProblems": [
+      {
+        "title": "Book on Table",
+        "problem": "Draw a free-body diagram for a book resting on a table.",
+        "teachingPurpose": "Introduce gravity and normal force."
+      },
+      {
+        "title": "Accelerating Box",
+        "problem": "A 10 kg box has a net force of 30 N. Find acceleration.",
+        "teachingPurpose": "Use F_net = ma."
+      },
+      {
+        "title": "Friction Decision",
+        "problem": "A box is pushed but does not move. Which friction model applies?",
+        "teachingPurpose": "Distinguish static friction from kinetic friction."
+      }
+    ],
+    "exitTicket": [
+      "What does a free-body diagram show?",
+      "What does F_net = ma mean?",
+      "Why do action-reaction forces not cancel on one object?",
+      "When do we use kinetic friction?"
+    ],
+    "homework": [
+      "Make vocabulary cards for common forces.",
+      "Draw three free-body diagrams.",
+      "Solve two F_net = ma problems.",
+      "Write one paragraph explaining why normal force does not always equal weight."
+    ]
+  },
+  "concepts": [
+    {
+      "id": "PHY-DYN-001",
+      "title": "Force",
+      "shortDefinition": "A push or pull that can change an object's motion or shape.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-DYN-002",
+        "PHY-DYN-003",
+        "PHY-DYN-006",
+        "PHY-DYN-010"
+      ],
+      "chapterSection": "2.1",
+      "category": "dynamics",
+      "teachingNote": "Start with forces as interactions, not as numbers inserted into formulas."
+    },
+    {
+      "id": "PHY-DYN-002",
+      "title": "Free-Body Diagram",
+      "shortDefinition": "A diagram showing all external forces acting on one object.",
+      "dependsOn": [
+        "PHY-DYN-001"
+      ],
+      "usedBy": [
+        "PHY-DYN-003",
+        "PHY-DYN-006",
+        "PHY-DYN-009",
+        "PHY-DYN-010"
+      ],
+      "chapterSection": "2.1",
+      "category": "representation",
+      "teachingNote": "Make students choose the object first, then draw only forces acting on that object."
+    },
+    {
+      "id": "PHY-DYN-003",
+      "title": "Net Force",
+      "shortDefinition": "The vector sum of all forces acting on an object.",
+      "dependsOn": [
+        "PHY-DYN-001",
+        "PHY-DYN-002",
+        "PHY-DYN-016"
+      ],
+      "usedBy": [
+        "PHY-DYN-006",
+        "PHY-DYN-007",
+        "PHY-DYN-009",
+        "PHY-DYN-010"
+      ],
+      "chapterSection": "2.1-2.2",
+      "category": "dynamics",
+      "teachingNote": "Use components early so net force in two dimensions feels like vector addition, not a new procedure."
+    },
+    {
+      "id": "PHY-DYN-004",
+      "title": "Inertia and Mass",
+      "shortDefinition": "Inertia is resistance to changes in motion; mass measures inertia.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-DYN-005",
+        "PHY-DYN-006"
+      ],
+      "chapterSection": "2.2",
+      "category": "dynamics",
+      "teachingNote": "Connect inertia to everyday examples before introducing Newton's laws formally."
+    },
+    {
+      "id": "PHY-DYN-005",
+      "title": "Newton's First Law",
+      "shortDefinition": "An object remains at rest or in uniform motion unless acted on by a net external force.",
+      "dependsOn": [
+        "PHY-DYN-004"
+      ],
+      "usedBy": [
+        "PHY-DYN-008"
+      ],
+      "chapterSection": "2.2",
+      "category": "law",
+      "teachingNote": "Emphasize that no net force is needed to maintain constant velocity."
+    },
+    {
+      "id": "PHY-DYN-006",
+      "title": "Newton's Second Law",
+      "shortDefinition": "The net force on an object equals mass times acceleration: F_net = ma.",
+      "dependsOn": [
+        "PHY-DYN-003",
+        "PHY-DYN-004"
+      ],
+      "usedBy": [
+        "PHY-DYN-008",
+        "PHY-DYN-009",
+        "PHY-DYN-010",
+        "PHY-DYN-013"
+      ],
+      "chapterSection": "2.2-2.3",
+      "category": "law",
+      "teachingNote": "Treat F_net = ma as a relationship among net force, mass, and acceleration, not just a calculation shortcut."
+    },
+    {
+      "id": "PHY-DYN-007",
+      "title": "Newton's Third Law",
+      "shortDefinition": "For every force, there is an equal and opposite force on a different object.",
+      "dependsOn": [
+        "PHY-DYN-001",
+        "PHY-DYN-003"
+      ],
+      "usedBy": [
+        "PHY-DYN-012"
+      ],
+      "chapterSection": "2.2",
+      "category": "law",
+      "teachingNote": "Stress that action-reaction forces act on different objects, so they do not cancel on one free-body diagram."
+    },
+    {
+      "id": "PHY-DYN-008",
+      "title": "Equilibrium",
+      "shortDefinition": "A state where net force is zero, so acceleration is zero.",
+      "dependsOn": [
+        "PHY-DYN-003",
+        "PHY-DYN-005",
+        "PHY-DYN-006"
+      ],
+      "usedBy": [
+        "PHY-DYN-009",
+        "PHY-DYN-010"
+      ],
+      "chapterSection": "2.3",
+      "category": "dynamics",
+      "teachingNote": "Use equilibrium to connect Newton's first and second laws."
+    },
+    {
+      "id": "PHY-DYN-009",
+      "title": "Force Components",
+      "shortDefinition": "Forces resolved into perpendicular components for analysis.",
+      "dependsOn": [
+        "PHY-DYN-002",
+        "PHY-DYN-003",
+        "PHY-DYN-016"
+      ],
+      "usedBy": [
+        "PHY-DYN-010",
+        "PHY-DYN-013"
+      ],
+      "chapterSection": "2.3",
+      "category": "mathematical-tool",
+      "teachingNote": "Reuse Chapter 1 component thinking so dynamics feels like a continuation of kinematics."
+    },
+    {
+      "id": "PHY-DYN-010",
+      "title": "Inclined Planes",
+      "shortDefinition": "Force problems where gravity is resolved into components parallel and perpendicular to a slope.",
+      "dependsOn": [
+        "PHY-DYN-002",
+        "PHY-DYN-003",
+        "PHY-DYN-006",
+        "PHY-DYN-008",
+        "PHY-DYN-009",
+        "PHY-DYN-011"
+      ],
+      "usedBy": [
+        "PHY-DYN-013",
+        "PHY-DYN-018"
+      ],
+      "chapterSection": "2.3-2.4",
+      "category": "application",
+      "teachingNote": "Rotate axes to match the slope and keep normal force perpendicular to the surface."
+    },
+    {
+      "id": "PHY-DYN-011",
+      "title": "Weight",
+      "shortDefinition": "The force of gravity on an object, often calculated as F_g = mg near Earth.",
+      "dependsOn": [
+        "PHY-DYN-001"
+      ],
+      "usedBy": [
+        "PHY-DYN-010",
+        "PHY-DYN-012",
+        "PHY-DYN-013"
+      ],
+      "chapterSection": "2.1-2.2",
+      "category": "force-type",
+      "teachingNote": "Separate mass from weight; mass is inertia, weight is force."
+    },
+    {
+      "id": "PHY-DYN-012",
+      "title": "Normal Force",
+      "shortDefinition": "A contact force perpendicular to a surface.",
+      "dependsOn": [
+        "PHY-DYN-001",
+        "PHY-DYN-007",
+        "PHY-DYN-011"
+      ],
+      "usedBy": [
+        "PHY-DYN-013"
+      ],
+      "chapterSection": "2.1-2.2",
+      "category": "force-type",
+      "teachingNote": "Address the misconception that normal force always equals weight; it depends on the situation."
+    },
+    {
+      "id": "PHY-DYN-013",
+      "title": "Friction",
+      "shortDefinition": "A contact force that opposes relative motion or attempted motion between surfaces.",
+      "dependsOn": [
+        "PHY-DYN-006",
+        "PHY-DYN-009",
+        "PHY-DYN-010",
+        "PHY-DYN-011",
+        "PHY-DYN-012"
+      ],
+      "usedBy": [
+        "PHY-DYN-014",
+        "PHY-DYN-015",
+        "PHY-DYN-018"
+      ],
+      "chapterSection": "2.4",
+      "category": "force-type",
+      "teachingNote": "Teach static friction as adjustable up to a maximum, while kinetic friction has a model value."
+    },
+    {
+      "id": "PHY-DYN-014",
+      "title": "Kinetic Friction",
+      "shortDefinition": "Friction acting when surfaces slide past each other, modelled by F_k = mu_k F_N.",
+      "dependsOn": [
+        "PHY-DYN-013"
+      ],
+      "usedBy": [
+        "PHY-DYN-018"
+      ],
+      "chapterSection": "2.4",
+      "category": "force-type",
+      "teachingNote": "Use kinetic friction after motion has already started."
+    },
+    {
+      "id": "PHY-DYN-015",
+      "title": "Static Friction",
+      "shortDefinition": "Friction that prevents slipping, with maximum value F_s <= mu_s F_N.",
+      "dependsOn": [
+        "PHY-DYN-013"
+      ],
+      "usedBy": [
+        "PHY-DYN-018"
+      ],
+      "chapterSection": "2.4",
+      "category": "force-type",
+      "teachingNote": "Stress the inequality: static friction is whatever is needed up to a maximum."
+    },
+    {
+      "id": "PHY-DYN-016",
+      "title": "Vector Addition",
+      "shortDefinition": "Combining force vectors by components to find a resultant.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-DYN-003",
+        "PHY-DYN-009"
+      ],
+      "chapterSection": "2.1-2.3",
+      "category": "mathematical-tool",
+      "teachingNote": "Carry over the vector habits from Chapter 1 directly into force analysis."
+    },
+    {
+      "id": "PHY-DYN-017",
+      "title": "Linear Actuators",
+      "shortDefinition": "Devices that convert energy into controlled straight-line motion.",
+      "dependsOn": [
+        "PHY-DYN-001",
+        "PHY-DYN-006"
+      ],
+      "usedBy": [],
+      "chapterSection": "2.5",
+      "category": "technology-application",
+      "teachingNote": "Use actuators to connect force, motion, ergonomics, and social/environmental design choices."
+    },
+    {
+      "id": "PHY-DYN-018",
+      "title": "Downhill Skiing Forces",
+      "shortDefinition": "A real-world application involving gravity along a slope, friction, air resistance, and control forces.",
+      "dependsOn": [
+        "PHY-DYN-010",
+        "PHY-DYN-013",
+        "PHY-DYN-014",
+        "PHY-DYN-015"
+      ],
+      "usedBy": [],
+      "chapterSection": "2.6",
+      "category": "application",
+      "teachingNote": "Use skiing to synthesize components, friction, air resistance, body position, turning, and safety equipment."
+    }
+  ],
+  "dependencyGraph": {
+    "nodes": [
+      {
+        "id": "PHY-DYN-001",
+        "label": "Force",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-002",
+        "label": "Free-Body Diagram",
+        "type": "support"
+      },
+      {
+        "id": "PHY-DYN-003",
+        "label": "Net Force",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-004",
+        "label": "Inertia and Mass",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-005",
+        "label": "Newton's First Law",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-006",
+        "label": "Newton's Second Law",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-007",
+        "label": "Newton's Third Law",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-008",
+        "label": "Equilibrium",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-009",
+        "label": "Force Components",
+        "type": "support"
+      },
+      {
+        "id": "PHY-DYN-010",
+        "label": "Inclined Planes",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-011",
+        "label": "Weight",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-012",
+        "label": "Normal Force",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-013",
+        "label": "Friction",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-014",
+        "label": "Kinetic Friction",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-015",
+        "label": "Static Friction",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-016",
+        "label": "Vector Addition",
+        "type": "support"
+      },
+      {
+        "id": "PHY-DYN-017",
+        "label": "Linear Actuators",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-DYN-018",
+        "label": "Downhill Skiing Forces",
+        "type": "concept"
+      }
+    ],
+    "edges": [
+      {
+        "from": "PHY-DYN-001",
+        "to": "PHY-DYN-002",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-001",
+        "to": "PHY-DYN-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-002",
+        "to": "PHY-DYN-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-016",
+        "to": "PHY-DYN-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-004",
+        "to": "PHY-DYN-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-003",
+        "to": "PHY-DYN-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-004",
+        "to": "PHY-DYN-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-001",
+        "to": "PHY-DYN-007",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-003",
+        "to": "PHY-DYN-007",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-003",
+        "to": "PHY-DYN-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-005",
+        "to": "PHY-DYN-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-006",
+        "to": "PHY-DYN-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-002",
+        "to": "PHY-DYN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-003",
+        "to": "PHY-DYN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-016",
+        "to": "PHY-DYN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-002",
+        "to": "PHY-DYN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-003",
+        "to": "PHY-DYN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-006",
+        "to": "PHY-DYN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-008",
+        "to": "PHY-DYN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-009",
+        "to": "PHY-DYN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-011",
+        "to": "PHY-DYN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-001",
+        "to": "PHY-DYN-011",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-001",
+        "to": "PHY-DYN-012",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-007",
+        "to": "PHY-DYN-012",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-011",
+        "to": "PHY-DYN-012",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-006",
+        "to": "PHY-DYN-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-009",
+        "to": "PHY-DYN-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-010",
+        "to": "PHY-DYN-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-011",
+        "to": "PHY-DYN-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-012",
+        "to": "PHY-DYN-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-013",
+        "to": "PHY-DYN-014",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-013",
+        "to": "PHY-DYN-015",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-001",
+        "to": "PHY-DYN-017",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-006",
+        "to": "PHY-DYN-017",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-010",
+        "to": "PHY-DYN-018",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-013",
+        "to": "PHY-DYN-018",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-014",
+        "to": "PHY-DYN-018",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-DYN-015",
+        "to": "PHY-DYN-018",
+        "relationship": "supports"
+      }
+    ]
+  }
+}

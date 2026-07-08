@@ -1,7 +1,10 @@
-﻿const DATA_URL = "data/chapter-1-kinematics.json";
+const DEFAULT_CHAPTER_URL = "data/chapter-1-kinematics.json";
+const CHAPTER_MANIFEST_URL = "data/chapters.json";
 
 const state = {
   chapter: null,
+  chapters: [],
+  selectedChapterUrl: DEFAULT_CHAPTER_URL,
   activeTab: "teacher",
   selectedConceptId: null
 };
@@ -21,20 +24,44 @@ init();
 async function init() {
   bindTabs();
   bindDesignerInteractions();
+  bindChapterSelector();
 
   try {
-    const response = await fetch(DATA_URL);
-    if (!response.ok) {
-      throw new Error(`Could not load ${DATA_URL}`);
-    }
-
-    state.chapter = await response.json();
+    await loadChapterManifest();
+    state.chapter = await fetchChapter(state.selectedChapterUrl);
     validateChapterData(state.chapter);
     renderShell();
     renderActiveTab();
   } catch (error) {
     renderLoadError(error);
   }
+}
+
+async function loadChapterManifest() {
+  try {
+    const response = await fetch(CHAPTER_MANIFEST_URL);
+    if (!response.ok) {
+      throw new Error(`Could not load ${CHAPTER_MANIFEST_URL}`);
+    }
+
+    const manifest = await response.json();
+    state.chapters = manifest.chapters || [];
+    const defaultChapter = state.chapters.find((chapter) => chapter.id === manifest.defaultChapterId) || state.chapters[0];
+    state.selectedChapterUrl = defaultChapter?.file || DEFAULT_CHAPTER_URL;
+  } catch (error) {
+    console.warn(`Chapter manifest unavailable; falling back to ${DEFAULT_CHAPTER_URL}.`, error);
+    state.chapters = [{ id: "chapter-1", title: "Kinematics", file: DEFAULT_CHAPTER_URL }];
+    state.selectedChapterUrl = DEFAULT_CHAPTER_URL;
+  }
+}
+
+async function fetchChapter(url) {
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`Could not load ${url}`);
+  }
+
+  return response.json();
 }
 
 function bindTabs() {
@@ -44,6 +71,24 @@ function bindTabs() {
       elements.tabButtons.forEach((tab) => tab.classList.toggle("active", tab === button));
       renderActiveTab();
     });
+  });
+}
+
+function bindChapterSelector() {
+  elements.meta.addEventListener("change", async (event) => {
+    if (event.target.id !== "chapter-select") return;
+
+    state.selectedChapterUrl = event.target.value;
+    state.selectedConceptId = null;
+
+    try {
+      state.chapter = await fetchChapter(state.selectedChapterUrl);
+      validateChapterData(state.chapter);
+      renderShell();
+      renderActiveTab();
+    } catch (error) {
+      renderLoadError(error);
+    }
   });
 }
 
@@ -63,6 +108,10 @@ function renderShell() {
   elements.title.textContent = `${chapter.chapterId.toUpperCase()}: ${chapter.chapterTitle}`;
   elements.bigQuestion.textContent = chapter.bigQuestion;
   elements.meta.innerHTML = `
+    <label class="chapter-select-label" for="chapter-select">Chapter</label>
+    <select id="chapter-select" class="chapter-select">
+      ${state.chapters.map((item) => `<option value="${escapeHtml(item.file)}" ${item.file === state.selectedChapterUrl ? "selected" : ""}>${escapeHtml(item.id)}: ${escapeHtml(item.title)}</option>`).join("")}
+    </select>
     <div>${chapter.sourceScope.length} source sections</div>
     <div>${conceptCount} concept IDs</div>
     <div>${chapter.lessonScript.durationMinutes} min lesson script</div>
@@ -558,7 +607,7 @@ function renderLoadError(error) {
     <div class="error-box">
       <h2>JSON Load Error</h2>
       <p>${escapeHtml(error.message)}</p>
-      <p>Serve this folder over local HTTP so the browser can fetch <span class="formula">${DATA_URL}</span>.</p>
+      <p>Serve this folder over local HTTP so the browser can fetch <span class="formula">${state.selectedChapterUrl || DEFAULT_CHAPTER_URL}</span>.</p>
     </div>
   `;
 }

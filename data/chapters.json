@@ -1,0 +1,15 @@
+{
+  "defaultChapterId": "chapter-1",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Kinematics",
+      "file": "data/chapter-1-kinematics.json"
+    },
+    {
+      "id": "chapter-2",
+      "title": "Dynamics",
+      "file": "data/chapters/chapter-2.json"
+    }
+  ]
+}

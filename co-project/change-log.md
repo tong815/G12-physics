@@ -1,5 +1,14 @@
 # Change Log
 
+## 2026-07-08 - Added Chapter 2 Dynamics Data and Manifest Loader
+
+- Added `data/chapters/chapter-2.json` for Chapter 2: Dynamics.
+- Added `data/chapters.json` as the chapter manifest.
+- Updated `app.js` to load the manifest and switch between Chapter 1 and Chapter 2.
+- Added a small chapter selector to the dashboard metadata panel.
+- Added `scripts/validate-data.js` for chapter JSON validation.
+- Updated `style.css` for the chapter selector.
+- Updated `co-project` metadata to include Chapter 2, the manifest, and validation script.
 ## 2026-07-08 - Split AI Protocol and Project Metadata Folders
 
 - Created `co-ai/` for universal AI collaboration protocol.
