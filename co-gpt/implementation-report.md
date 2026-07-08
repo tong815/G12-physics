@@ -1,205 +1,103 @@
 ﻿# Implementation Report
 
 **Project:** SPH4U Physics 12 Teaching Prep System
-**Build or Version:** Chapter 1 Concept ID and Dependency Graph Architecture
+**Build or Version:** co-gpt AI Collaboration Protocol Refactor
 **Date:** 2026-07-08
-**Phase:** Implementation / Review
+**Phase:** Metadata Architecture / Review
 
 ## Goal
 
-This was a curriculum architecture upgrade for the existing JSON-driven teaching-prep site.
+Refactor the `co-gpt` folder into a stable AI Collaboration Protocol layer.
 
-The main goal was to keep the existing JSON auto-loading behavior while adding stable concept IDs and a dependency graph:
-
-```text
-Chapter JSON remains the source of truth.
-The website still loads data/chapter-1-kinematics.json with fetch().
-Concepts now have stable IDs and explicit dependency relationships.
-A new Curriculum Designer tab displays the course map and dependency structure.
-```
+The goal is to let ChatGPT and Codex understand project state, architecture, and next tasks without reading the whole repository first.
 
 ## What Changed
 
-Added a concept-ID layer to Chapter 1: Kinematics.
+Replaced the old duplicated handoff pattern with a structured metadata protocol.
 
-The JSON now includes a top-level `concepts` array with stable IDs such as:
+The old `gpt-copy-paste.md` file duplicated both `context-header.md` and `implementation-report.md`. It was removed so the metadata layer has clear ownership:
 
-- `PHY-KIN-001` Position
-- `PHY-KIN-002` Displacement
-- `PHY-KIN-003` Velocity
-- `PHY-KIN-004` Acceleration
-- `PHY-KIN-005` Motion Graphs
-- `PHY-KIN-006` Equations of Motion
-- `PHY-KIN-007` Vector Components
-- `PHY-KIN-008` Two-Dimensional Motion
-- `PHY-KIN-009` Projectile Motion
-- `PHY-KIN-010` Relative Motion
+- short current context
+- long-term architecture protocol
+- machine-readable project state
+- machine-readable project map
+- reverse chronological change log
+- latest implementation report
 
-Also added supporting prerequisite concepts for the dependency map:
+## Files Added
 
-- `PHY-KIN-011` Time
-- `PHY-KIN-012` Vectors
-- `PHY-KIN-013` Trigonometry
-- `PHY-KIN-014` Acceleration due to Gravity
-- `PHY-KIN-015` Vector Addition
-- `PHY-KIN-016` Frame of Reference
+- `co-gpt/architecture.md`
+- `co-gpt/project-state.json`
+- `co-gpt/project-map.json`
+- `co-gpt/change-log.md`
 
-Each concept includes:
+## Files Updated
 
-- `id`
-- `title`
-- `shortDefinition`
-- `dependsOn`
-- `usedBy`
-- `chapterSection`
-- `category`
-- `teachingNote`
-
-## Dependency Graph Added
-
-Added a top-level `dependencyGraph` object in:
-
-- `data/chapter-1-kinematics.json`
-
-The graph includes:
-
-- `nodes`
-- `edges`
-
-Important dependency relationships now represented include:
-
-- Displacement depends on Position.
-- Velocity depends on Displacement and Time.
-- Acceleration depends on Velocity and Time.
-- Equations of Motion depend on Velocity, Acceleration, Displacement, and Time.
-- Vector Components depend on Vectors and Trigonometry.
-- Two-Dimensional Motion depends on Vector Components.
-- Projectile Motion depends on Two-Dimensional Motion, Components, Equations of Motion, and Acceleration due to Gravity.
-- Relative Motion depends on Velocity, Vector Addition, and Frame of Reference.
-
-Current data count:
-
-```text
-Concepts: 16
-Dependency graph nodes: 16
-Dependency graph edges: 32
-```
-
-## Curriculum Designer Tab Added
-
-Added a fourth website tab:
-
-- Teacher Version
-- Student Version
-- Lesson Script
-- Curriculum Designer
-
-The Curriculum Designer tab shows:
-
-- Course -> Unit -> Chapter -> Concepts
-- A card-based dependency map
-- Clickable concept cards
-- Selected concept detail panel
-
-When a concept is selected, the page shows:
-
-- Concept ID
-- Definition
-- Depends on
-- Used by
-- Chapter section
-- Category
-- Teaching note
-
-No external graph library was added. The dependency map is rendered with plain HTML/CSS/JavaScript.
-
-## JSON Auto-Loading Preserved
-
-The existing behavior was preserved:
-
-```text
-app.js still loads data/chapter-1-kinematics.json with fetch().
-Chapter content is not hard-coded in index.html.
-Teacher Version, Student Version, and Lesson Script still render from JSON.
-The Knowledge Tree visualization still renders from JSON.
-```
-
-## Validation Added
-
-Added basic data validation in `app.js`.
-
-The validation checks:
-
-- every ID listed in `dependsOn` exists in `concepts`
-- every ID listed in `usedBy` exists in `concepts`
-- every dependency graph edge `from` ID exists in graph nodes
-- every dependency graph edge `to` ID exists in graph nodes
-
-Missing data logs clear `console.warn()` messages instead of breaking the page.
-
-## UI Updated
-
-Updated:
-
-- `index.html`
-- `style.css`
-- `app.js`
-
-The new UI keeps the same clean dashboard style and adds styles for:
-
-- curriculum hierarchy path
-- dependency map cards
-- concept ID labels
-- active selected concept state
-- selected concept detail panel
-
-## Files Changed
-
-Updated:
-
-- `data/chapter-1-kinematics.json`
-- `index.html`
-- `style.css`
-- `app.js`
 - `co-gpt/context-header.md`
-- `co-gpt/gpt-copy-paste.md`
 - `co-gpt/implementation-report.md`
 
-Preserved existing behavior and existing static draft files.
+## Files Removed or Deprecated
+
+Removed:
+
+- `co-gpt/gpt-copy-paste.md`
+
+Reason:
+
+The file duplicated context and report content. Future AI collaborators should use the protocol files directly instead.
+
+## How Future AI Agents Should Use co-gpt
+
+Read metadata before source code:
+
+1. `co-gpt/context-header.md`
+2. `co-gpt/project-state.json`
+3. `co-gpt/project-map.json`
+4. `co-gpt/architecture.md`
+5. `co-gpt/change-log.md`
+6. `co-gpt/implementation-report.md`
+
+Then inspect only the source files relevant to the task.
+
+Every future implementation should update the relevant metadata files, especially `project-state.json`, `project-map.json`, `change-log.md`, and `implementation-report.md`.
+
+## Current Architecture Notes
+
+- Repository is the source of truth.
+- `co-gpt` is the communication layer between AI agents.
+- JSON is the teaching-content source of truth.
+- Chapter content should not be hard-coded inside HTML.
+- Stable Concept IDs and the concept dependency DAG are part of the current Chapter 1 architecture.
+- ChatGPT is treated as the Curriculum Architect.
+- Codex is treated as the Implementation Engineer.
 
 ## Tests Run
 
-Required checks completed:
+Validation completed:
 
-- `node --check app.js`
-- parsed `data/chapter-1-kinematics.json` as UTF-8 JSON
-- confirmed concept, node, and edge counts
-- validated all `dependsOn`, `usedBy`, and dependency graph edge IDs
-- ran local server and confirmed `index.html` returned 200
-- ran local server and confirmed `data/chapter-1-kinematics.json` returned 200
+- `co-gpt/project-state.json` parsed as valid JSON.
+- `co-gpt/project-map.json` parsed as valid JSON.
+- `node --check app.js` passed.
+- `co-gpt/gpt-copy-paste.md` was deleted.
 
-Local server result:
+Current metadata counts:
 
 ```text
-index=200 json=200
+project-state.json architectureVersion: 2.0
+project-map.json knownConcepts: 16
+project-map.json relationships: 32
 ```
 
-Current local test URL:
+## Risk / Notes
 
-```text
-http://127.0.0.1:8033/index.html
-```
+This task intentionally did not change teaching dashboard behavior.
 
-## GitHub Repository
+No changes were made to:
 
-```text
-https://github.com/tong815/G12-physics
-```
+- `data/chapter-1-kinematics.json`
+- `index.html`
+- `style.css`
+- `app.js`
 
-## Risk / Note
+The dashboard still uses `fetch()`, so it should be opened through a local server or GitHub Pages. It should not be expected to work reliably from `file://`.
 
-Because the dashboard uses `fetch()` to load JSON, it should be opened through a local server or GitHub Pages.
-
-Opening `index.html` directly through `file://` will not reliably load `data/chapter-1-kinematics.json`.
-
-Future improvement: add a chapter selector when Chapter 2 and later JSON files are created.

@@ -1,0 +1,305 @@
+{
+  "course": {
+    "id": "SPH4U",
+    "title": "Physics 12"
+  },
+  "units": [
+    {
+      "id": "unit-kinematics-motion-analysis",
+      "title": "Kinematics and Motion Analysis",
+      "chapters": [
+        "chapter-1"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "title": "Kinematics",
+      "sourceFile": "data/chapter-1-kinematics.json",
+      "bigQuestion": "How can two-dimensional motion be analyzed?",
+      "sections": [
+        "1.1 Motion and Motion Graphs",
+        "1.2 Equations of Motion",
+        "1.3 Displacement in Two Dimensions",
+        "1.4 Velocity and Acceleration in Two Dimensions",
+        "1.5 Projectile Motion",
+        "1.6 Relative Motion",
+        "Chapter 1 Summary",
+        "Chapter 1 Review",
+        "Chapter 1 Investigation"
+      ]
+    }
+  ],
+  "currentChapter": "chapter-1",
+  "knownConcepts": [
+    {
+      "id": "PHY-KIN-001",
+      "title": "Position",
+      "chapterSection": "1.1",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-002",
+      "title": "Displacement",
+      "chapterSection": "1.1",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-003",
+      "title": "Velocity",
+      "chapterSection": "1.1",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-004",
+      "title": "Acceleration",
+      "chapterSection": "1.1",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-005",
+      "title": "Motion Graphs",
+      "chapterSection": "1.1",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-006",
+      "title": "Equations of Motion",
+      "chapterSection": "1.2",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-007",
+      "title": "Vector Components",
+      "chapterSection": "1.3-1.4",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-008",
+      "title": "Two-Dimensional Motion",
+      "chapterSection": "1.3-1.4",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-009",
+      "title": "Projectile Motion",
+      "chapterSection": "1.5",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-010",
+      "title": "Relative Motion",
+      "chapterSection": "1.6",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-011",
+      "title": "Time",
+      "chapterSection": "1.1",
+      "category": "supporting-measurement"
+    },
+    {
+      "id": "PHY-KIN-012",
+      "title": "Vectors",
+      "chapterSection": "1.3",
+      "category": "mathematical-tool"
+    },
+    {
+      "id": "PHY-KIN-013",
+      "title": "Trigonometry",
+      "chapterSection": "1.3",
+      "category": "mathematical-tool"
+    },
+    {
+      "id": "PHY-KIN-014",
+      "title": "Acceleration due to Gravity",
+      "chapterSection": "1.5",
+      "category": "kinematics"
+    },
+    {
+      "id": "PHY-KIN-015",
+      "title": "Vector Addition",
+      "chapterSection": "1.3-1.4",
+      "category": "mathematical-tool"
+    },
+    {
+      "id": "PHY-KIN-016",
+      "title": "Frame of Reference",
+      "chapterSection": "1.6",
+      "category": "conceptual-tool"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "PHY-KIN-001",
+      "to": "PHY-KIN-002",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-002",
+      "to": "PHY-KIN-003",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-011",
+      "to": "PHY-KIN-003",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-003",
+      "to": "PHY-KIN-004",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-011",
+      "to": "PHY-KIN-004",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-001",
+      "to": "PHY-KIN-005",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-002",
+      "to": "PHY-KIN-005",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-003",
+      "to": "PHY-KIN-005",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-004",
+      "to": "PHY-KIN-005",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-011",
+      "to": "PHY-KIN-005",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-002",
+      "to": "PHY-KIN-006",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-003",
+      "to": "PHY-KIN-006",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-004",
+      "to": "PHY-KIN-006",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-011",
+      "to": "PHY-KIN-006",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-012",
+      "to": "PHY-KIN-007",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-013",
+      "to": "PHY-KIN-007",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-002",
+      "to": "PHY-KIN-008",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-006",
+      "to": "PHY-KIN-008",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-007",
+      "to": "PHY-KIN-008",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-004",
+      "to": "PHY-KIN-009",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-006",
+      "to": "PHY-KIN-009",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-007",
+      "to": "PHY-KIN-009",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-008",
+      "to": "PHY-KIN-009",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-014",
+      "to": "PHY-KIN-009",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-003",
+      "to": "PHY-KIN-010",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-007",
+      "to": "PHY-KIN-010",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-015",
+      "to": "PHY-KIN-010",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-016",
+      "to": "PHY-KIN-010",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-004",
+      "to": "PHY-KIN-014",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-003",
+      "to": "PHY-KIN-015",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-007",
+      "to": "PHY-KIN-015",
+      "relationship": "supports"
+    },
+    {
+      "from": "PHY-KIN-012",
+      "to": "PHY-KIN-015",
+      "relationship": "supports"
+    }
+  ],
+  "summaryDependencies": [
+    "Displacement depends on Position.",
+    "Velocity depends on Displacement and Time.",
+    "Acceleration depends on Velocity and Time.",
+    "Equations of Motion depend on Displacement, Velocity, Acceleration, and Time.",
+    "Vector Components depend on Vectors and Trigonometry.",
+    "Two-Dimensional Motion depends on Displacement, Equations of Motion, and Vector Components.",
+    "Projectile Motion depends on Acceleration, Equations of Motion, Vector Components, Two-Dimensional Motion, and Acceleration due to Gravity.",
+    "Relative Motion depends on Velocity, Vector Components, Vector Addition, and Frame of Reference."
+  ]
+}
