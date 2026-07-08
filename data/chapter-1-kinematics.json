@@ -787,5 +787,508 @@
       "Set up, but do not fully solve, one projectile motion problem using x and y columns.",
       "Explain one relative motion example using a train, river, or moving walkway."
     ]
+  },
+  "course": {
+    "code": "SPH4U",
+    "title": "Physics 12",
+    "unit": "Kinematics and Motion Analysis"
+  },
+  "concepts": [
+    {
+      "id": "PHY-KIN-001",
+      "title": "Position",
+      "shortDefinition": "The location of an object relative to a chosen origin and coordinate system.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-KIN-002",
+        "PHY-KIN-005"
+      ],
+      "chapterSection": "1.1",
+      "category": "kinematics",
+      "teachingNote": "Start every motion description by asking where the object is measured from and which direction is positive."
+    },
+    {
+      "id": "PHY-KIN-002",
+      "title": "Displacement",
+      "shortDefinition": "The change in position, including direction.",
+      "dependsOn": [
+        "PHY-KIN-001"
+      ],
+      "usedBy": [
+        "PHY-KIN-003",
+        "PHY-KIN-005",
+        "PHY-KIN-006",
+        "PHY-KIN-008"
+      ],
+      "chapterSection": "1.1",
+      "category": "kinematics",
+      "teachingNote": "Use walk-out-and-back examples so students separate path length from start-to-end change."
+    },
+    {
+      "id": "PHY-KIN-003",
+      "title": "Velocity",
+      "shortDefinition": "The rate of change of displacement with time.",
+      "dependsOn": [
+        "PHY-KIN-002",
+        "PHY-KIN-011"
+      ],
+      "usedBy": [
+        "PHY-KIN-004",
+        "PHY-KIN-005",
+        "PHY-KIN-006",
+        "PHY-KIN-010",
+        "PHY-KIN-015"
+      ],
+      "chapterSection": "1.1",
+      "category": "kinematics",
+      "teachingNote": "Keep asking whether direction is included; this prevents speed and velocity from blending together."
+    },
+    {
+      "id": "PHY-KIN-004",
+      "title": "Acceleration",
+      "shortDefinition": "The rate of change of velocity with time.",
+      "dependsOn": [
+        "PHY-KIN-003",
+        "PHY-KIN-011"
+      ],
+      "usedBy": [
+        "PHY-KIN-005",
+        "PHY-KIN-006",
+        "PHY-KIN-009"
+      ],
+      "chapterSection": "1.1",
+      "category": "kinematics",
+      "teachingNote": "Use speeding up, slowing down, and changing direction examples so acceleration is not reduced to speeding up."
+    },
+    {
+      "id": "PHY-KIN-005",
+      "title": "Motion Graphs",
+      "shortDefinition": "Position-time, velocity-time, and acceleration-time graphs that show slope and area relationships.",
+      "dependsOn": [
+        "PHY-KIN-001",
+        "PHY-KIN-002",
+        "PHY-KIN-003",
+        "PHY-KIN-004",
+        "PHY-KIN-011"
+      ],
+      "usedBy": [
+        "PHY-KIN-006"
+      ],
+      "chapterSection": "1.1",
+      "category": "kinematics",
+      "teachingNote": "Teach graphs as meaning-makers: slope and area explain relationships before equations are introduced."
+    },
+    {
+      "id": "PHY-KIN-006",
+      "title": "Equations of Motion",
+      "shortDefinition": "Constant-acceleration relationships connecting displacement, velocity, acceleration, and time.",
+      "dependsOn": [
+        "PHY-KIN-002",
+        "PHY-KIN-003",
+        "PHY-KIN-004",
+        "PHY-KIN-011"
+      ],
+      "usedBy": [
+        "PHY-KIN-008",
+        "PHY-KIN-009"
+      ],
+      "chapterSection": "1.2",
+      "category": "kinematics",
+      "teachingNote": "Make students check constant acceleration before choosing a formula."
+    },
+    {
+      "id": "PHY-KIN-007",
+      "title": "Vector Components",
+      "shortDefinition": "The horizontal and vertical parts of a vector found using axes and trigonometry.",
+      "dependsOn": [
+        "PHY-KIN-012",
+        "PHY-KIN-013"
+      ],
+      "usedBy": [
+        "PHY-KIN-008",
+        "PHY-KIN-009",
+        "PHY-KIN-010",
+        "PHY-KIN-015"
+      ],
+      "chapterSection": "1.3-1.4",
+      "category": "kinematics",
+      "teachingNote": "Treat scale diagrams as visualization, then move to components as the main method."
+    },
+    {
+      "id": "PHY-KIN-008",
+      "title": "Two-Dimensional Motion",
+      "shortDefinition": "Motion in a plane analyzed by separating horizontal and vertical components.",
+      "dependsOn": [
+        "PHY-KIN-002",
+        "PHY-KIN-006",
+        "PHY-KIN-007"
+      ],
+      "usedBy": [
+        "PHY-KIN-009",
+        "PHY-KIN-010"
+      ],
+      "chapterSection": "1.3-1.4",
+      "category": "kinematics",
+      "teachingNote": "Use two-column x/y setups early so students see 2D motion as two coordinated 1D analyses."
+    },
+    {
+      "id": "PHY-KIN-009",
+      "title": "Projectile Motion",
+      "shortDefinition": "Two-dimensional motion with horizontal constant velocity and vertical constant acceleration due to gravity.",
+      "dependsOn": [
+        "PHY-KIN-004",
+        "PHY-KIN-006",
+        "PHY-KIN-007",
+        "PHY-KIN-008",
+        "PHY-KIN-014"
+      ],
+      "usedBy": [],
+      "chapterSection": "1.5",
+      "category": "kinematics",
+      "teachingNote": "Emphasize that projectile motion is not a new formula topic; it is x motion plus y motion sharing the same time."
+    },
+    {
+      "id": "PHY-KIN-010",
+      "title": "Relative Motion",
+      "shortDefinition": "Motion described from a chosen frame of reference, often using relative velocity.",
+      "dependsOn": [
+        "PHY-KIN-003",
+        "PHY-KIN-007",
+        "PHY-KIN-015",
+        "PHY-KIN-016"
+      ],
+      "usedBy": [],
+      "chapterSection": "1.6",
+      "category": "kinematics",
+      "teachingNote": "Always ask: relative to whom? This makes the frame change explicit before calculation."
+    },
+    {
+      "id": "PHY-KIN-011",
+      "title": "Time",
+      "shortDefinition": "The measured interval over which motion changes.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-KIN-003",
+        "PHY-KIN-004",
+        "PHY-KIN-005",
+        "PHY-KIN-006"
+      ],
+      "chapterSection": "1.1",
+      "category": "supporting-measurement",
+      "teachingNote": "Point out that time is often the shared variable connecting horizontal and vertical projectile motion."
+    },
+    {
+      "id": "PHY-KIN-012",
+      "title": "Vectors",
+      "shortDefinition": "Quantities with both magnitude and direction.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-KIN-007",
+        "PHY-KIN-015"
+      ],
+      "chapterSection": "1.3",
+      "category": "mathematical-tool",
+      "teachingNote": "Use arrows consistently so students attach direction to quantities, not only size."
+    },
+    {
+      "id": "PHY-KIN-013",
+      "title": "Trigonometry",
+      "shortDefinition": "Right-triangle relationships used to connect vector magnitude, angle, and components.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-KIN-007"
+      ],
+      "chapterSection": "1.3",
+      "category": "mathematical-tool",
+      "teachingNote": "Have students identify where the angle is measured from before choosing sine or cosine."
+    },
+    {
+      "id": "PHY-KIN-014",
+      "title": "Acceleration due to Gravity",
+      "shortDefinition": "The near-Earth vertical acceleration of approximately 9.8 m/s^2 downward.",
+      "dependsOn": [
+        "PHY-KIN-004"
+      ],
+      "usedBy": [
+        "PHY-KIN-009"
+      ],
+      "chapterSection": "1.5",
+      "category": "kinematics",
+      "teachingNote": "Use sign conventions carefully: gravity is downward, so its sign depends on the chosen positive direction."
+    },
+    {
+      "id": "PHY-KIN-015",
+      "title": "Vector Addition",
+      "shortDefinition": "Combining vectors by scale diagrams or by adding components.",
+      "dependsOn": [
+        "PHY-KIN-003",
+        "PHY-KIN-007",
+        "PHY-KIN-012"
+      ],
+      "usedBy": [
+        "PHY-KIN-010"
+      ],
+      "chapterSection": "1.3-1.4",
+      "category": "mathematical-tool",
+      "teachingNote": "Use scale diagrams to visualize the result, then confirm with component addition."
+    },
+    {
+      "id": "PHY-KIN-016",
+      "title": "Frame of Reference",
+      "shortDefinition": "The observer or coordinate system from which motion is described.",
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-KIN-010"
+      ],
+      "chapterSection": "1.6",
+      "category": "conceptual-tool",
+      "teachingNote": "Use trains, rivers, and moving walkways to show that the same motion can be described differently by different observers."
+    }
+  ],
+  "dependencyGraph": {
+    "nodes": [
+      {
+        "id": "PHY-KIN-001",
+        "label": "Position",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-002",
+        "label": "Displacement",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-003",
+        "label": "Velocity",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-004",
+        "label": "Acceleration",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-005",
+        "label": "Motion Graphs",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-006",
+        "label": "Equations of Motion",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-007",
+        "label": "Vector Components",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-008",
+        "label": "Two-Dimensional Motion",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-009",
+        "label": "Projectile Motion",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-010",
+        "label": "Relative Motion",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-011",
+        "label": "Time",
+        "type": "support"
+      },
+      {
+        "id": "PHY-KIN-012",
+        "label": "Vectors",
+        "type": "support"
+      },
+      {
+        "id": "PHY-KIN-013",
+        "label": "Trigonometry",
+        "type": "support"
+      },
+      {
+        "id": "PHY-KIN-014",
+        "label": "Acceleration due to Gravity",
+        "type": "concept"
+      },
+      {
+        "id": "PHY-KIN-015",
+        "label": "Vector Addition",
+        "type": "support"
+      },
+      {
+        "id": "PHY-KIN-016",
+        "label": "Frame of Reference",
+        "type": "support"
+      }
+    ],
+    "edges": [
+      {
+        "from": "PHY-KIN-001",
+        "to": "PHY-KIN-002",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-002",
+        "to": "PHY-KIN-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-011",
+        "to": "PHY-KIN-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-003",
+        "to": "PHY-KIN-004",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-011",
+        "to": "PHY-KIN-004",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-001",
+        "to": "PHY-KIN-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-002",
+        "to": "PHY-KIN-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-003",
+        "to": "PHY-KIN-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-004",
+        "to": "PHY-KIN-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-011",
+        "to": "PHY-KIN-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-002",
+        "to": "PHY-KIN-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-003",
+        "to": "PHY-KIN-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-004",
+        "to": "PHY-KIN-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-011",
+        "to": "PHY-KIN-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-012",
+        "to": "PHY-KIN-007",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-013",
+        "to": "PHY-KIN-007",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-002",
+        "to": "PHY-KIN-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-006",
+        "to": "PHY-KIN-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-007",
+        "to": "PHY-KIN-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-004",
+        "to": "PHY-KIN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-006",
+        "to": "PHY-KIN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-007",
+        "to": "PHY-KIN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-008",
+        "to": "PHY-KIN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-014",
+        "to": "PHY-KIN-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-003",
+        "to": "PHY-KIN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-007",
+        "to": "PHY-KIN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-015",
+        "to": "PHY-KIN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-016",
+        "to": "PHY-KIN-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-004",
+        "to": "PHY-KIN-014",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-003",
+        "to": "PHY-KIN-015",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-007",
+        "to": "PHY-KIN-015",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-KIN-012",
+        "to": "PHY-KIN-015",
+        "relationship": "supports"
+      }
+    ]
   }
 }

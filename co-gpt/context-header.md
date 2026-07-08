@@ -6,15 +6,15 @@ SPH4U Physics 12 Teaching Prep System
 
 **Current Phase:**
 
-Chapter 1 JSON-Driven Teaching Visualization Architecture
+Chapter 1 Concept ID and Dependency Graph Architecture
 
 **Current Goal:**
 
-Replace static Markdown handouts as the main source with a reusable JSON-driven website that renders Teacher Version, Student Version, and Lesson Script from one editable chapter data file.
+Upgrade the JSON-driven teaching visualization system so Chapter 1 concepts have stable IDs, explicit dependencies, and a Curriculum Designer tab for course planning.
 
 **Current Issue:**
 
-The first pass created static Markdown files for Chapter 1: Kinematics. The project now needs to follow the Exam Visualizer-style architecture: structured JSON is the single source of truth, and the website reads that JSON to display teaching materials through tabs and section navigation.
+The site already auto-loads `data/chapter-1-kinematics.json` with `fetch()`, but the curriculum data previously relied mostly on concept names and display sections. The system now needs stable concept IDs and a dependency graph so future SPH4U chapters can be mapped, validated, and extended consistently.
 
 **Artifact:**
 
@@ -25,4 +25,3 @@ Implementation Report
 GitHub: [https://github.com/tong815/G12-physics](https://github.com/tong815/G12-physics)
 
 Local folder: `C:\Users\chena\Desktop\G12物理讲义`
-

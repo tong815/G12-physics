@@ -445,3 +445,110 @@ tr:last-child td {
     grid-template-columns: 1fr;
   }
 }
+
+.muted-text {
+  color: var(--muted);
+}
+
+.curriculum-path {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) auto minmax(160px, 1fr) auto minmax(160px, 1fr) auto minmax(160px, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+
+.path-card {
+  min-height: 92px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.path-card span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.path-card strong {
+  display: block;
+  color: var(--accent-dark);
+}
+
+.path-arrow {
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  font-weight: 900;
+}
+
+.dependency-map {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.dependency-node,
+.concept-card {
+  display: flex;
+  min-height: 142px;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px;
+  text-align: left;
+  color: var(--ink);
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dependency-node:hover,
+.dependency-node:focus-visible,
+.concept-card:hover,
+.concept-card:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 10px 24px rgba(31, 111, 120, 0.12);
+  outline: none;
+}
+
+.dependency-node.active,
+.concept-card.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.concept-id {
+  color: var(--rose);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.dependency-node small,
+.concept-card span:last-child {
+  color: var(--muted);
+}
+
+.concept-card-grid {
+  align-items: stretch;
+}
+
+.concept-detail {
+  display: grid;
+  gap: 14px;
+}
+
+@media (max-width: 1100px) {
+  .curriculum-path {
+    grid-template-columns: 1fr;
+  }
+
+  .path-arrow {
+    min-height: 18px;
+  }
+}

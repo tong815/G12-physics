@@ -2,7 +2,8 @@
 
 const state = {
   chapter: null,
-  activeTab: "teacher"
+  activeTab: "teacher",
+  selectedConceptId: null
 };
 
 const elements = {
@@ -19,6 +20,7 @@ init();
 
 async function init() {
   bindTabs();
+  bindDesignerInteractions();
 
   try {
     const response = await fetch(DATA_URL);
@@ -27,6 +29,7 @@ async function init() {
     }
 
     state.chapter = await response.json();
+    validateChapterData(state.chapter);
     renderShell();
     renderActiveTab();
   } catch (error) {
@@ -44,12 +47,24 @@ function bindTabs() {
   });
 }
 
+function bindDesignerInteractions() {
+  elements.content.addEventListener("click", (event) => {
+    const conceptButton = event.target.closest("[data-concept-id]");
+    if (!conceptButton || state.activeTab !== "designer") return;
+
+    state.selectedConceptId = conceptButton.dataset.conceptId;
+    renderActiveTab();
+  });
+}
+
 function renderShell() {
   const chapter = state.chapter;
+  const conceptCount = chapter.concepts?.length || 0;
   elements.title.textContent = `${chapter.chapterId.toUpperCase()}: ${chapter.chapterTitle}`;
   elements.bigQuestion.textContent = chapter.bigQuestion;
   elements.meta.innerHTML = `
     <div>${chapter.sourceScope.length} source sections</div>
+    <div>${conceptCount} concept IDs</div>
     <div>${chapter.lessonScript.durationMinutes} min lesson script</div>
   `;
 
@@ -67,7 +82,8 @@ function renderActiveTab() {
   const renderers = {
     teacher: renderTeacherVersion,
     student: renderStudentVersion,
-    script: renderLessonScript
+    script: renderLessonScript,
+    designer: renderCurriculumDesigner
   };
 
   const sections = renderers[state.activeTab]();
@@ -142,6 +158,171 @@ function renderLessonScript() {
     section("script-exit", "Exit Ticket", numberedList(script.exitTicket)),
     section("script-homework", "Homework Suggestions", numberedList(script.homework))
   ];
+}
+
+function renderCurriculumDesigner() {
+  const concepts = state.chapter.concepts || [];
+  if (!concepts.length) {
+    return [section("designer-empty", "Curriculum Designer", '<div class="error-box"><h2>No concepts found</h2><p>Add a concepts array to the chapter JSON.</p></div>')];
+  }
+
+  if (!state.selectedConceptId || !getConceptById(state.selectedConceptId)) {
+    state.selectedConceptId = concepts[0].id;
+  }
+
+  return [
+    section("designer-path", "Course -> Unit -> Chapter -> Concepts", renderCoursePath()),
+    section("designer-map", "Dependency Map", renderDependencyMap()),
+    section("designer-concepts", "Concept Cards", renderConceptCards()),
+    section("designer-detail", "Selected Concept Detail", renderConceptDetail(state.selectedConceptId))
+  ];
+}
+
+function renderCoursePath() {
+  const chapter = state.chapter;
+  const course = chapter.course || { code: "SPH4U", title: "Physics 12", unit: "Kinematics" };
+
+  return `
+    <div class="curriculum-path" aria-label="Curriculum hierarchy">
+      <div class="path-card"><span>Course</span><strong>${escapeHtml(course.code)} ${escapeHtml(course.title)}</strong></div>
+      <div class="path-arrow">-></div>
+      <div class="path-card"><span>Unit</span><strong>${escapeHtml(course.unit)}</strong></div>
+      <div class="path-arrow">-></div>
+      <div class="path-card"><span>Chapter</span><strong>${escapeHtml(chapter.chapterId)}: ${escapeHtml(chapter.chapterTitle)}</strong></div>
+      <div class="path-arrow">-></div>
+      <div class="path-card"><span>Concepts</span><strong>${chapter.concepts.length} mapped concepts</strong></div>
+    </div>
+  `;
+}
+
+function renderDependencyMap() {
+  const graph = state.chapter.dependencyGraph || { nodes: [], edges: [] };
+  const conceptsById = new Map((state.chapter.concepts || []).map((concept) => [concept.id, concept]));
+
+  return `
+    <div class="dependency-map">
+      ${graph.nodes.map((node) => {
+        const concept = conceptsById.get(node.id);
+        const outgoing = graph.edges.filter((edge) => edge.from === node.id);
+        const incoming = graph.edges.filter((edge) => edge.to === node.id);
+        const isActive = node.id === state.selectedConceptId;
+
+        return `
+          <button class="dependency-node ${isActive ? "active" : ""}" type="button" data-concept-id="${escapeHtml(node.id)}">
+            <span class="concept-id">${escapeHtml(node.id)}</span>
+            <strong>${escapeHtml(node.label)}</strong>
+            <span>${escapeHtml(node.type)}</span>
+            <small>${incoming.length} dependencies -> ${outgoing.length} used by</small>
+            ${concept ? `<small>${escapeHtml(concept.chapterSection)} | ${escapeHtml(concept.category)}</small>` : ""}
+          </button>
+        `;
+      }).join("")}
+    </div>
+  `;
+}
+
+function renderConceptCards() {
+  return `<div class="card-grid concept-card-grid">
+    ${state.chapter.concepts.map((concept) => {
+      const isActive = concept.id === state.selectedConceptId;
+      return `
+        <button class="concept-card ${isActive ? "active" : ""}" type="button" data-concept-id="${escapeHtml(concept.id)}">
+          <span class="concept-id">${escapeHtml(concept.id)}</span>
+          <strong>${escapeHtml(concept.title)}</strong>
+          <span>${escapeHtml(concept.shortDefinition)}</span>
+        </button>
+      `;
+    }).join("")}
+  </div>`;
+}
+
+function renderConceptDetail(conceptId) {
+  const concept = getConceptById(conceptId);
+  if (!concept) {
+    return '<div class="error-box"><h2>Concept not found</h2><p>The selected concept ID is missing from the JSON.</p></div>';
+  }
+
+  return `
+    <div class="concept-detail">
+      <div class="callout">
+        <p class="eyebrow">${escapeHtml(concept.id)}</p>
+        <h3>${escapeHtml(concept.title)}</h3>
+        <p>${escapeHtml(concept.shortDefinition)}</p>
+      </div>
+      <div class="two-column">
+        <div class="card">
+          <h3>Depends On</h3>
+          ${relationshipList(concept.dependsOn)}
+        </div>
+        <div class="card">
+          <h3>Used By</h3>
+          ${relationshipList(concept.usedBy)}
+        </div>
+      </div>
+      <div class="two-column">
+        <div class="card">
+          <h3>Chapter Section</h3>
+          <p>${escapeHtml(concept.chapterSection)}</p>
+        </div>
+        <div class="card">
+          <h3>Category</h3>
+          <p>${escapeHtml(concept.category)}</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Teaching Note</h3>
+        <p>${escapeHtml(concept.teachingNote || "Add a teaching note for this concept in the JSON.")}</p>
+      </div>
+    </div>
+  `;
+}
+
+function relationshipList(ids) {
+  if (!ids || !ids.length) return '<p class="muted-text">None listed.</p>';
+
+  return `<ul class="plain-list">
+    ${ids.map((id) => {
+      const concept = getConceptById(id);
+      const label = concept ? `${id} ${concept.title}` : `${id} (missing)`;
+      return `<li>${escapeHtml(label)}</li>`;
+    }).join("")}
+  </ul>`;
+}
+
+function getConceptById(id) {
+  return (state.chapter.concepts || []).find((concept) => concept.id === id);
+}
+
+function validateChapterData(chapter) {
+  const concepts = chapter.concepts || [];
+  const conceptIds = new Set(concepts.map((concept) => concept.id));
+
+  concepts.forEach((concept) => {
+    (concept.dependsOn || []).forEach((dependencyId) => {
+      if (!conceptIds.has(dependencyId)) {
+        console.warn(`Missing dependency concept: ${concept.id} depends on ${dependencyId}`);
+      }
+    });
+
+    (concept.usedBy || []).forEach((usedById) => {
+      if (!conceptIds.has(usedById)) {
+        console.warn(`Missing usedBy concept: ${concept.id} is used by ${usedById}`);
+      }
+    });
+  });
+
+  const graph = chapter.dependencyGraph || { nodes: [], edges: [] };
+  const nodeIds = new Set((graph.nodes || []).map((node) => node.id));
+
+  (graph.edges || []).forEach((edge) => {
+    if (!nodeIds.has(edge.from)) {
+      console.warn(`Missing dependency graph node: edge from ${edge.from} to ${edge.to}`);
+    }
+
+    if (!nodeIds.has(edge.to)) {
+      console.warn(`Missing dependency graph node: edge from ${edge.from} to ${edge.to}`);
+    }
+  });
 }
 
 function section(id, title, html) {
@@ -390,4 +571,3 @@ function escapeHtml(value) {
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#039;");
 }
-

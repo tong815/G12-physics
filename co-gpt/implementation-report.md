@@ -1,248 +1,161 @@
 ﻿# Implementation Report
 
 **Project:** SPH4U Physics 12 Teaching Prep System
-**Build or Version:** Chapter 1 JSON-Driven Teaching Visualization Architecture
+**Build or Version:** Chapter 1 Concept ID and Dependency Graph Architecture
 **Date:** 2026-07-08
 **Phase:** Implementation / Review
 
 ## Goal
 
-This was an architecture update, not just a content rewrite.
+This was a curriculum architecture upgrade for the existing JSON-driven teaching-prep site.
 
-The main goal was to make Chapter 1: Kinematics editable and reusable through a JSON-first teaching system:
+The main goal was to keep the existing JSON auto-loading behavior while adding stable concept IDs and a dependency graph:
 
 ```text
-JSON data is the single source of truth.
-The website renders Teacher Version, Student Version, and Lesson Script from that JSON.
-Future SPH4U chapters can follow the same structure.
+Chapter JSON remains the source of truth.
+The website still loads data/chapter-1-kinematics.json with fetch().
+Concepts now have stable IDs and explicit dependency relationships.
+A new Curriculum Designer tab displays the course map and dependency structure.
 ```
-
-The project should no longer depend on static Markdown handouts as the main source of teaching content.
 
 ## What Changed
 
-Created a plain HTML/CSS/JavaScript teaching-prep dashboard that loads Chapter 1 content from:
+Added a concept-ID layer to Chapter 1: Kinematics.
+
+The JSON now includes a top-level `concepts` array with stable IDs such as:
+
+- `PHY-KIN-001` Position
+- `PHY-KIN-002` Displacement
+- `PHY-KIN-003` Velocity
+- `PHY-KIN-004` Acceleration
+- `PHY-KIN-005` Motion Graphs
+- `PHY-KIN-006` Equations of Motion
+- `PHY-KIN-007` Vector Components
+- `PHY-KIN-008` Two-Dimensional Motion
+- `PHY-KIN-009` Projectile Motion
+- `PHY-KIN-010` Relative Motion
+
+Also added supporting prerequisite concepts for the dependency map:
+
+- `PHY-KIN-011` Time
+- `PHY-KIN-012` Vectors
+- `PHY-KIN-013` Trigonometry
+- `PHY-KIN-014` Acceleration due to Gravity
+- `PHY-KIN-015` Vector Addition
+- `PHY-KIN-016` Frame of Reference
+
+Each concept includes:
+
+- `id`
+- `title`
+- `shortDefinition`
+- `dependsOn`
+- `usedBy`
+- `chapterSection`
+- `category`
+- `teachingNote`
+
+## Dependency Graph Added
+
+Added a top-level `dependencyGraph` object in:
 
 - `data/chapter-1-kinematics.json`
 
-The site now displays:
+The graph includes:
+
+- `nodes`
+- `edges`
+
+Important dependency relationships now represented include:
+
+- Displacement depends on Position.
+- Velocity depends on Displacement and Time.
+- Acceleration depends on Velocity and Time.
+- Equations of Motion depend on Velocity, Acceleration, Displacement, and Time.
+- Vector Components depend on Vectors and Trigonometry.
+- Two-Dimensional Motion depends on Vector Components.
+- Projectile Motion depends on Two-Dimensional Motion, Components, Equations of Motion, and Acceleration due to Gravity.
+- Relative Motion depends on Velocity, Vector Addition, and Frame of Reference.
+
+Current data count:
+
+```text
+Concepts: 16
+Dependency graph nodes: 16
+Dependency graph edges: 32
+```
+
+## Curriculum Designer Tab Added
+
+Added a fourth website tab:
 
 - Teacher Version
 - Student Version
 - Lesson Script
-- Knowledge Tree visualization
-- Section navigation
-- Three main tabs
+- Curriculum Designer
 
-The renderer is reusable. Future chapters can be added by creating additional JSON files with the same schema and extending the chapter loader later.
+The Curriculum Designer tab shows:
 
-## Chapter Data Created
+- Course -> Unit -> Chapter -> Concepts
+- A card-based dependency map
+- Clickable concept cards
+- Selected concept detail panel
 
-Created:
+When a concept is selected, the page shows:
 
-- `data/chapter-1-kinematics.json`
+- Concept ID
+- Definition
+- Depends on
+- Used by
+- Chapter section
+- Category
+- Teaching note
 
-The JSON includes:
+No external graph library was added. The dependency map is rendered with plain HTML/CSS/JavaScript.
 
-- `chapterId`
-- `chapterTitle`
-- `sourceScope`
-- `bigQuestion`
-- `teachingPhilosophy`
-- `knowledgeTree`
-- `teacherVersion`
-- `studentVersion`
-- `lessonScript`
+## JSON Auto-Loading Preserved
 
-Chapter 1 content covers:
-
-- 1.1 Motion and Motion Graphs
-- 1.2 Equations of Motion
-- 1.3 Displacement in Two Dimensions
-- 1.4 Velocity and Acceleration in Two Dimensions
-- 1.5 Projectile Motion
-- 1.6 Relative Motion
-- Chapter 1 Summary / Review / Investigation framing
-
-The central chapter question is:
+The existing behavior was preserved:
 
 ```text
-How can two-dimensional motion be analyzed?
+app.js still loads data/chapter-1-kinematics.json with fetch().
+Chapter content is not hard-coded in index.html.
+Teacher Version, Student Version, and Lesson Script still render from JSON.
+The Knowledge Tree visualization still renders from JSON.
 ```
 
-The knowledge tree is:
+## Validation Added
 
-```text
-Motion -> Position -> Displacement -> Velocity -> Acceleration -> Equations of Motion -> Vectors -> Two-Dimensional Motion -> Projectile Motion -> Relative Motion
-```
+Added basic data validation in `app.js`.
 
-## Teacher Version Data
+The validation checks:
 
-The Teacher Version is stored in `teacherVersion` inside the JSON.
+- every ID listed in `dependsOn` exists in `concepts`
+- every ID listed in `usedBy` exists in `concepts`
+- every dependency graph edge `from` ID exists in graph nodes
+- every dependency graph edge `to` ID exists in graph nodes
 
-It includes:
+Missing data logs clear `console.warn()` messages instead of breaking the page.
 
-- Chapter Big Idea
-- Core Concepts
-- Definitions
-- Connections Between Concepts
-- Mathematical Intuition
-- Physical Intuition
-- Formula Map
-- Typical Problem Types
-- Common Student Mistakes
-- Teaching Questions
-- Suggested Demonstrations
-- Extension Ideas
-- Assessment Suggestions
+## UI Updated
 
-Important bilingual support was included:
-
-- English explanation appears first.
-- Chinese translation appears after each major teacher-facing item.
-
-The teaching philosophy emphasizes:
-
-- Physics is not formula memorization.
-- Concepts should lead formulas.
-- Components should be introduced early.
-- Scale diagrams are useful for visualization, but component method is the main physics method.
-- Projectile motion is horizontal constant velocity plus vertical constant acceleration.
-- Relative motion means changing the frame of reference.
-
-## Student Version Data
-
-The Student Version is stored in `studentVersion` inside the JSON.
-
-It includes:
-
-- Chapter Big Question
-- Knowledge Tree
-- Key Vocabulary
-- Formula Map
-- Core Ideas
-- How to Choose a Formula
-- Common Mistakes
-- Mini Practice Questions
-
-The student-facing language is concise and Grade 12 appropriate.
-
-The Student Version avoids overloading the page with teacher commentary and keeps the main focus on usable study structure.
-
-## Lesson Script Data
-
-The Lesson Script is stored in `lessonScript` inside the JSON.
-
-It includes:
-
-- lesson ID
-- lesson title
-- suggested duration
-- diagnostic plan
-- opening questions
-- board writing sequence
-- teacher dialogue
-- student checkpoints
-- example problems
-- exit ticket
-- homework
-
-The script is designed for one-on-one teaching.
-
-It guides the teacher to ask diagnostic questions first, build the chapter as a knowledge tree, introduce components early, and treat projectile motion and relative motion as applications of earlier ideas.
-
-## Website Files Created
-
-Created:
+Updated:
 
 - `index.html`
 - `style.css`
 - `app.js`
 
-The website uses plain HTML/CSS/JavaScript only.
+The new UI keeps the same clean dashboard style and adds styles for:
 
-No framework or build step is required.
-
-## Renderer Behavior
-
-`index.html` provides the page shell:
-
-- project header
-- chapter title area
-- big question area
-- knowledge tree container
-- tab buttons
-- section navigation area
-- content rendering panel
-
-`app.js` loads:
-
-- `data/chapter-1-kinematics.json`
-
-Then renders the content into three tabs:
-
-- Teacher Version
-- Student Version
-- Lesson Script
-
-The HTML does not hard-code Chapter 1 teaching content. Chapter content comes from the JSON file.
-
-## UI / Layout
-
-The interface is classroom-friendly and teacher-prep focused.
-
-It includes:
-
-- clean dashboard layout
-- top chapter overview
-- knowledge tree visualization
-- sticky tab navigation
-- left section navigation on larger screens
-- responsive layout for smaller screens
-- cards for concepts, teaching questions, demonstrations, dialogue, and examples
-- tables for definitions, formulas, mistakes, and assessment suggestions
-
-The visual style is calm and readable, suitable for lesson preparation rather than a marketing page.
-
-## Existing Markdown Files
-
-The earlier Markdown files were left in place as previous drafts:
-
-- `teacher-version-chapter-1.md`
-- `student-version-chapter-1.md`
-- `lesson-script-chapter-1.md`
-
-They are no longer the intended main source of truth.
-
-The new source of truth is:
-
-- `data/chapter-1-kinematics.json`
-
-## Tests Run
-
-Static and data checks completed:
-
-- `node --check app.js`
-- parsed `data/chapter-1-kinematics.json` as UTF-8 JSON
-- confirmed JSON fields include `chapterId`, `chapterTitle`, and `bigQuestion`
-- requested `index.html` through local HTTP
-- requested `data/chapter-1-kinematics.json` through local HTTP
-
-Local HTTP verification returned:
-
-```text
-index=200 json=200
-```
-
-The local test URL was:
-
-```text
-http://127.0.0.1:8031/index.html
-```
+- curriculum hierarchy path
+- dependency map cards
+- concept ID labels
+- active selected concept state
+- selected concept detail panel
 
 ## Files Changed
 
-Created or updated:
+Updated:
 
 - `data/chapter-1-kinematics.json`
 - `index.html`
@@ -252,39 +165,41 @@ Created or updated:
 - `co-gpt/gpt-copy-paste.md`
 - `co-gpt/implementation-report.md`
 
-Existing but not used as the main source anymore:
+Preserved existing behavior and existing static draft files.
 
-- `teacher-version-chapter-1.md`
-- `student-version-chapter-1.md`
-- `lesson-script-chapter-1.md`
+## Tests Run
 
-## Git Status
+Required checks completed:
 
-This project has now been pushed to GitHub:
+- `node --check app.js`
+- parsed `data/chapter-1-kinematics.json` as UTF-8 JSON
+- confirmed concept, node, and edge counts
+- validated all `dependsOn`, `usedBy`, and dependency graph edge IDs
+- ran local server and confirmed `index.html` returned 200
+- ran local server and confirmed `data/chapter-1-kinematics.json` returned 200
+
+Local server result:
 
 ```text
-Repository: https://github.com/tong815/G12-physics
-Branch: main
-Commit: dc9b0db Initial SPH4U teaching prep system
+index=200 json=200
 ```
 
-The local folder is initialized as a Git repository and tracks `origin/main`.
-## Risk / Note
+Current local test URL:
 
-Because the dashboard uses `fetch()` to load JSON, it should be opened through a local server instead of directly opening `index.html` through `file://`.
+```text
+http://127.0.0.1:8033/index.html
+```
 
-GitHub repository:
+## GitHub Repository
 
 ```text
 https://github.com/tong815/G12-physics
 ```
 
-The current local server URL is:
+## Risk / Note
 
-```text
-http://127.0.0.1:8031/index.html
-```
+Because the dashboard uses `fetch()` to load JSON, it should be opened through a local server or GitHub Pages.
+
+Opening `index.html` directly through `file://` will not reliably load `data/chapter-1-kinematics.json`.
 
 Future improvement: add a chapter selector when Chapter 2 and later JSON files are created.
-
-
