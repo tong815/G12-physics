@@ -22,4 +22,7 @@ Implementation Report
 
 **Project Link or Folder:**
 
-`C:\Users\chena\Desktop\G12物理讲义`
+GitHub: [https://github.com/tong815/G12-physics](https://github.com/tong815/G12-physics)
+
+Local folder: `C:\Users\chena\Desktop\G12物理讲义`
+

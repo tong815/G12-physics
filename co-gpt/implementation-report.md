@@ -260,13 +260,24 @@ Existing but not used as the main source anymore:
 
 ## Git Status
 
-No git commit or push was requested in this step.
+This project has now been pushed to GitHub:
 
-This was a local project architecture and handoff update.
+```text
+Repository: https://github.com/tong815/G12-physics
+Branch: main
+Commit: dc9b0db Initial SPH4U teaching prep system
+```
 
+The local folder is initialized as a Git repository and tracks `origin/main`.
 ## Risk / Note
 
 Because the dashboard uses `fetch()` to load JSON, it should be opened through a local server instead of directly opening `index.html` through `file://`.
+
+GitHub repository:
+
+```text
+https://github.com/tong815/G12-physics
+```
 
 The current local server URL is:
 
@@ -275,3 +286,5 @@ http://127.0.0.1:8031/index.html
 ```
 
 Future improvement: add a chapter selector when Chapter 2 and later JSON files are created.
+
+
