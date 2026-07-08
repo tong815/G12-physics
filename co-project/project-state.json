@@ -1,88 +1,97 @@
 {
-    "project":  "SPH4U Physics 12 Teaching Prep System",
-    "repository":  "https://github.com/tong815/G12-physics",
-    "localFolder":  "C:\\Users\\chena\\Desktop\\G12物理讲义",
-    "architectureVersion":  "2.2",
-    "currentPhase":  "Formula subscript rendering fix",
-    "currentSourceOfTruth":  "data/chapters.json plus active chapter JSON files",
-    "completedChapters":  [
-                              "chapter-1-kinematics",
-                              "chapter-2-dynamics"
-                          ],
-    "activeDataFiles":  [
-                            "data/chapters.json",
-                            "data/chapter-1-kinematics.json",
-                            "data/chapters/chapter-2.json"
-                        ],
-    "websiteFiles":  [
-                         "index.html",
-                         "style.css",
-                         "app.js"
-                     ],
-    "currentViews":  [
-                         "Teacher Version",
-                         "Student Version",
-                         "Lesson Script",
-                         "Curriculum Designer",
-                         "Chapter Selector"
-                     ],
-    "plannedViews":  [
-                         "Lesson Selector"
-                     ],
-    "knownFeatures":  [
-                          "JSON-driven content rendering",
-                          "Knowledge tree visualization",
-                          "Teacher Version with Chinese translation",
-                          "Student Version",
-                          "Lesson Script",
-                          "Curriculum Designer",
-                          "Stable concept IDs",
-                          "Concept dependency DAG",
-                          "Plain HTML/CSS/JS dashboard",
-                          "fetch-based JSON loading",
-                          "Basic dependency validation warnings in app.js",
-                          "Project-specific metadata in co-project",
-                          "Chapter manifest loading",
-                          "Chapter selector",
-                          "Chapter 2 Dynamics first-draft JSON",
-                          "Data validation script",
-                          "External ACP workflow from https://github.com/tong815/ACP",
-                          "Reusable formula subscript rendering helper"
-                      ],
-    "knownRisks":  [
-                       "The dashboard should be opened through a local server or GitHub Pages because fetch() may not work from file://",
-                       "Lesson-level JSON hierarchy is planned but not yet implemented",
-                       "Chapter 2 is a useful first draft based on provided section descriptions and should be reviewed against the full Nelson PDFs before classroom use",
-                       "Chapter 1 still uses the original legacy path data/chapter-1-kinematics.json while Chapter 2 uses data/chapters/chapter-2.json"
-                   ],
-    "nextExpectedTask":  "Review rendered formula formatting in future chapter data, then continue improving chapter content depth and selection workflows.",
-    "lastUpdated":  "2026-07-08",
-    "metadataFolders":  {
-                            "universalProtocol":  "external ACP repository: https://github.com/tong815/ACP",
-                            "projectMetadata":  "co-project",
-                            "deprecated":  "co-gpt removed; local co-ai is not copied into this repository"
-                        },
-    "aiStartupOrder":  [
-                           "ACP repository: https://github.com/tong815/ACP README.md",
-                           "ACP repository: co-ai/protocol.md",
-                           "ACP repository: co-ai/workflow.md",
-                           "ACP repository: co-ai/metadata-spec.md",
-                           "ACP repository: co-ai/implementation-agent-rules.md for Codex work",
-                           "co-project/context-header.md",
-                           "co-project/project-state.json",
-                           "co-project/project-map.json",
-                           "co-project/change-log.md",
-                           "co-project/implementation-report.md",
-                           "relevant source files"
-                       ],
-    "validationScripts":  [
-                              "scripts/validate-data.js"
-                          ],
-    "acpRepository":  "https://github.com/tong815/ACP",
-    "protocol":  {
-                     "name":  "ACP",
-                     "repository":  "https://github.com/tong815/ACP",
-                     "version":  "1.0.1",
-                     "mode":  "external-reference"
-                 }
+  "project": "SPH4U Physics 12 Teaching Prep System",
+  "repository": "https://github.com/tong815/G12-physics",
+  "localFolder": "C:\\Users\\chena\\Desktop\\G12物理讲义",
+  "architectureVersion": "3.0",
+  "currentPhase": "Multilingual EN/ZH dashboard architecture",
+  "currentSourceOfTruth": "data/chapters.json plus multilingual chapter JSON files",
+  "completedChapters": [
+    "chapter-1-kinematics",
+    "chapter-2-dynamics"
+  ],
+  "activeDataFiles": [
+    "data/chapters.json",
+    "data/chapter-1-kinematics.json",
+    "data/chapters/chapter-2.json"
+  ],
+  "websiteFiles": [
+    "index.html",
+    "style.css",
+    "app.js"
+  ],
+  "currentViews": [
+    "Teacher Version",
+    "Student Version",
+    "Lesson Script",
+    "Curriculum Designer",
+    "Chapter Selector"
+  ],
+  "plannedViews": [
+    "Lesson Selector"
+  ],
+  "knownFeatures": [
+    "JSON-driven content rendering",
+    "Knowledge tree visualization",
+    "Teacher Version with Chinese translation",
+    "Student Version",
+    "Lesson Script",
+    "Curriculum Designer",
+    "Stable concept IDs",
+    "Concept dependency DAG",
+    "Plain HTML/CSS/JS dashboard",
+    "fetch-based JSON loading",
+    "Basic dependency validation warnings in app.js",
+    "Project-specific metadata in co-project",
+    "Chapter manifest loading",
+    "Chapter selector",
+    "Chapter 2 Dynamics first-draft JSON",
+    "Data validation script",
+    "External ACP workflow from https://github.com/tong815/ACP",
+    "Reusable formula subscript rendering helper",
+    "Multilingual EN/ZH JSON text objects",
+    "Language mode selector: English only, Chinese only, Bilingual",
+    "Bilingual mode is the default",
+    "Formula cards render underscore variables as HTML subscripts"
+  ],
+  "knownRisks": [
+    "The dashboard should be opened through a local server or GitHub Pages because fetch() may not work from file://",
+    "Lesson-level JSON hierarchy is planned but not yet implemented",
+    "Chapter 2 is a useful first draft based on provided section descriptions and should be reviewed against the full Nelson PDFs before classroom use",
+    "Some migrated Chinese text is a first-pass draft and should be reviewed before high-stakes classroom use."
+  ],
+  "nextExpectedTask": "Review the first-pass Chinese translations in Chapter 1 and Chapter 2, then continue adding multilingual SPH4U chapter data through data/chapters.json.",
+  "lastUpdated": "2026-07-08",
+  "metadataFolders": {
+    "universalProtocol": "external ACP repository: https://github.com/tong815/ACP",
+    "projectMetadata": "co-project",
+    "deprecated": "co-gpt removed; local co-ai is not copied into this repository"
+  },
+  "aiStartupOrder": [
+    "ACP repository: https://github.com/tong815/ACP README.md",
+    "ACP repository: co-ai/protocol.md",
+    "ACP repository: co-ai/workflow.md",
+    "ACP repository: co-ai/metadata-spec.md",
+    "ACP repository: co-ai/implementation-agent-rules.md for Codex work",
+    "co-project/context-header.md",
+    "co-project/project-state.json",
+    "co-project/project-map.json",
+    "co-project/change-log.md",
+    "co-project/implementation-report.md",
+    "relevant source files"
+  ],
+  "validationScripts": [
+    "scripts/validate-data.js"
+  ],
+  "acpRepository": "https://github.com/tong815/ACP",
+  "protocol": {
+    "name": "ACP",
+    "repository": "https://github.com/tong815/ACP",
+    "version": "1.0.1",
+    "mode": "external-reference"
+  },
+  "defaultLanguageMode": "bilingual",
+  "supportedLanguages": [
+    "en",
+    "zh"
+  ]
 }

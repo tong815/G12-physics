@@ -587,3 +587,41 @@ tr:last-child td {
   outline: 2px solid rgba(31, 111, 120, 0.18);
   outline-offset: 2px;
 }
+
+.lang-block {
+  display: grid;
+  gap: 6px;
+}
+
+.lang-zh {
+  color: #3f4850;
+}
+
+.lang-inline {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35em 0.55em;
+  align-items: baseline;
+}
+
+.lang-zh-inline {
+  color: #3f4850;
+  font-weight: 600;
+}
+
+.chapter-meta .lang-inline {
+  display: inline;
+}
+
+.chapter-meta .lang-zh-inline::before,
+.tab-button .lang-zh-inline::before,
+.nav-link .lang-zh-inline::before,
+.tree-node .lang-zh-inline::before {
+  content: " / ";
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.nested-section {
+  margin-top: 14px;
+}

@@ -1,42 +1,56 @@
-﻿# G12 Physics Project Architecture
+# Architecture
 
-This repository follows ACP as an external protocol reference.
+## Protocol
 
-Protocol repository:
+G12-physics follows ACP as an external protocol repository:
+
 https://github.com/tong815/ACP
 
-## Local Metadata Boundary
+`co-project` stores project-specific metadata for G12-physics. A local `co-ai` copy is not maintained in this repository. ACP rules are read from the ACP repository when working on the project.
 
-`co-project/` stores project-specific metadata for `tong815/G12-physics`.
+## Application Shape
 
-`co-ai/` is not copied into this repository. ACP rules are read from the ACP repository when working on this project.
+The dashboard is a plain HTML/CSS/JavaScript static site.
 
-## Project Source of Truth
+- `index.html` provides stable mounting points and tabs.
+- `style.css` owns classroom-friendly layout, bilingual text display, and formula styling.
+- `app.js` loads the chapter manifest and active chapter JSON with `fetch()`.
+- `data/chapters.json` is the chapter manifest and UI-label source.
+- Chapter JSON files are the teaching-content source of truth.
 
-- Repository: `https://github.com/tong815/G12-physics`
-- Chapter manifest: `data/chapters.json`
-- Chapter 1 data: `data/chapter-1-kinematics.json`
-- Chapter 2 data: `data/chapters/chapter-2.json`
-- Renderer files: `index.html`, `style.css`, `app.js`
+## Multilingual Data Shape
 
-## Metadata Role
+User-facing text should use this reusable JSON shape:
 
-`co-project/` helps AI collaborators understand current project state without reading the entire repository first. It should summarize project state, active data files, validation expectations, risks, and recent implementation results.
+```json
+{ "en": "Velocity", "zh": "速度" }
+```
 
-## ACP Usage
+The renderer supports:
 
-When working on this repository:
+- English only
+- Chinese only
+- Bilingual
 
-1. Read ACP from `https://github.com/tong815/ACP`.
-2. Read this repository's `co-project/` metadata.
-3. Inspect only relevant source files.
-4. Implement the requested change.
-5. Validate JSON, app syntax, and any available tests.
-6. Update `co-project/` metadata.
-7. Commit and push when requested.
+Bilingual is the default mode. For compatibility during migration, the renderer also accepts legacy `{ "english": "...", "chinese": "..." }` and plain strings.
 
-## Teaching Content Architecture
+## Formula Rendering
 
-Teaching content remains JSON-driven. Do not hard-code chapter teaching content into HTML.
+Formula strings remain formula data in JSON. The renderer formats underscore notation globally:
 
-The current dashboard loads `data/chapters.json`, then loads the selected chapter JSON with `fetch()`.
+- `F_net` -> `F<sub>net</sub>`
+- `F_g` -> `F<sub>g</sub>`
+- `v_i` -> `v<sub>i</sub>`
+- `Δd_x` -> `Δd<sub>x</sub>`
+
+## Validation
+
+Use:
+
+```powershell
+node --check app.js
+node --check scripts\validate-data.js
+node scripts\validate-data.js
+```
+
+Open through a local server or GitHub Pages because browser `fetch()` is not reliable from `file://`.

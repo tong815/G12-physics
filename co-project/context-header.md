@@ -1,4 +1,4 @@
-﻿# Context Header
+# Context Header
 
 **Current Project:**
 
@@ -6,11 +6,11 @@ SPH4U Physics 12 Teaching Prep System
 
 **Current Phase:**
 
-External ACP Protocol Reference Metadata
+Multilingual EN/ZH Dashboard Architecture
 
 **Current Goal:**
 
-Record that this repository follows ACP as an external protocol source of truth while keeping only project-specific metadata locally.
+Render the teaching dashboard from multilingual JSON with English only, Chinese only, and Bilingual modes. Bilingual is the default.
 
 **Project Identity Note:**
 
@@ -31,12 +31,12 @@ https://github.com/tong815/G12-physics
 
 **Current Architecture Version:**
 
-2.2
+3.0
 
 **Current Source of Truth:**
 
-`data/chapters.json` lists active chapter data files. Chapter content lives in JSON files such as `data/chapter-1-kinematics.json` and `data/chapters/chapter-2.json`.
+`data/chapters.json` lists active chapter data files and JSON UI labels. Chapter content lives in multilingual JSON files such as `data/chapter-1-kinematics.json` and `data/chapters/chapter-2.json` using `{ en, zh }` language objects where possible.
 
 **Next Expected Task:**
 
-Use external ACP first, then local `co-project` metadata, then relevant source files. Review Chapter 2 content depth against the full Nelson Dynamics PDFs when available.
+Use external ACP first, then local `co-project` metadata, then relevant source files. Review first-pass Chinese translations before classroom use.

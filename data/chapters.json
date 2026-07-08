@@ -3,13 +3,393 @@
   "chapters": [
     {
       "id": "chapter-1",
-      "title": "Kinematics",
+      "title": {
+        "en": "Kinematics",
+        "zh": "运动学"
+      },
       "file": "data/chapter-1-kinematics.json"
     },
     {
       "id": "chapter-2",
-      "title": "Dynamics",
+      "title": {
+        "en": "Dynamics",
+        "zh": "动力学"
+      },
       "file": "data/chapters/chapter-2.json"
     }
-  ]
+  ],
+  "schemaVersion": "3.0-multilingual",
+  "defaultLanguageMode": "bilingual",
+  "languages": [
+    {
+      "id": "en",
+      "label": {
+        "en": "English",
+        "zh": "英文"
+      }
+    },
+    {
+      "id": "zh",
+      "label": {
+        "en": "Chinese",
+        "zh": "中文"
+      }
+    }
+  ],
+  "uiLabels": {
+    "teacher": {
+      "en": "Teacher",
+      "zh": "教师"
+    },
+    "student": {
+      "en": "Student Version",
+      "zh": "学生版"
+    },
+    "script": {
+      "en": "Lesson Script",
+      "zh": "课堂脚本"
+    },
+    "designer": {
+      "en": "Curriculum Designer",
+      "zh": "课程设计"
+    },
+    "languageMode": {
+      "en": "Language Mode",
+      "zh": "语言模式"
+    },
+    "language_en": {
+      "en": "English only",
+      "zh": "仅英文"
+    },
+    "language_zh": {
+      "en": "Chinese only",
+      "zh": "仅中文"
+    },
+    "language_bilingual": {
+      "en": "Bilingual",
+      "zh": "双语"
+    },
+    "chapter": {
+      "en": "Chapter",
+      "zh": "章节"
+    },
+    "sourceSections": {
+      "en": "source sections",
+      "zh": "来源小节"
+    },
+    "conceptIds": {
+      "en": "concept IDs",
+      "zh": "概念编号"
+    },
+    "minutes": {
+      "en": "min lesson script",
+      "zh": "分钟课堂脚本"
+    },
+    "knowledgeTree": {
+      "en": "Knowledge Tree",
+      "zh": "知识树"
+    },
+    "conceptFlow": {
+      "en": "Concept Flow",
+      "zh": "概念流程"
+    },
+    "sections": {
+      "en": "Sections",
+      "zh": "章节导航"
+    },
+    "lessonId": {
+      "en": "Lesson ID",
+      "zh": "课时编号"
+    },
+    "suggestedDuration": {
+      "en": "Suggested duration",
+      "zh": "建议时长"
+    },
+    "lookFor": {
+      "en": "Look for",
+      "zh": "观察重点"
+    },
+    "teacherMove": {
+      "en": "Teacher move",
+      "zh": "教师动作"
+    },
+    "studentGoal": {
+      "en": "Student goal",
+      "zh": "学生目标"
+    },
+    "teachingPurpose": {
+      "en": "Teaching purpose",
+      "zh": "教学目的"
+    },
+    "teachingPoint": {
+      "en": "Teaching point",
+      "zh": "教学重点"
+    },
+    "course": {
+      "en": "Course",
+      "zh": "课程"
+    },
+    "unit": {
+      "en": "Unit",
+      "zh": "单元"
+    },
+    "concepts": {
+      "en": "Concepts",
+      "zh": "概念"
+    },
+    "mappedConcepts": {
+      "en": "mapped concepts",
+      "zh": "已映射概念"
+    },
+    "curriculumHierarchy": {
+      "en": "Curriculum hierarchy",
+      "zh": "课程层级"
+    },
+    "dependencies": {
+      "en": "dependencies",
+      "zh": "依赖"
+    },
+    "usedBy": {
+      "en": "Used By",
+      "zh": "被用于"
+    },
+    "dependsOn": {
+      "en": "Depends On",
+      "zh": "依赖于"
+    },
+    "chapterSection": {
+      "en": "Chapter Section",
+      "zh": "章节小节"
+    },
+    "category": {
+      "en": "Category",
+      "zh": "类别"
+    },
+    "teachingNote": {
+      "en": "Teaching Note",
+      "zh": "教学备注"
+    },
+    "noneListed": {
+      "en": "None listed.",
+      "zh": "未列出。"
+    },
+    "missing": {
+      "en": "missing",
+      "zh": "缺失"
+    },
+    "noConcepts": {
+      "en": "No concepts found",
+      "zh": "未找到概念"
+    },
+    "addConcepts": {
+      "en": "Add a concepts array to the chapter JSON.",
+      "zh": "请在章节 中添加 概念数组。"
+    },
+    "conceptNotFound": {
+      "en": "Concept not found",
+      "zh": "未找到概念"
+    },
+    "selectedConceptMissing": {
+      "en": "The selected concept ID is missing from the JSON.",
+      "zh": "所选概念编号缺失。"
+    },
+    "sectionLabels": {
+      "chapterBigIdea": {
+        "en": "Chapter Big Idea",
+        "zh": "chapterBigIdea"
+      },
+      "coreConcepts": {
+        "en": "Core Concepts",
+        "zh": "coreConcepts"
+      },
+      "definitions": {
+        "en": "Definitions",
+        "zh": "definitions"
+      },
+      "connections": {
+        "en": "Connections",
+        "zh": "connections"
+      },
+      "mathematicalIntuition": {
+        "en": "Mathematical Intuition",
+        "zh": "mathematicalIntuition"
+      },
+      "physicalIntuition": {
+        "en": "Physical Intuition",
+        "zh": "physicalIntuition"
+      },
+      "formulaMap": {
+        "en": "Formula Map",
+        "zh": "formulaMap"
+      },
+      "typicalProblems": {
+        "en": "Typical Problems",
+        "zh": "typicalProblems"
+      },
+      "commonStudentMistakes": {
+        "en": "Common Student Mistakes",
+        "zh": "commonStudentMistakes"
+      },
+      "teachingQuestions": {
+        "en": "Teaching Questions",
+        "zh": "teachingQuestions"
+      },
+      "suggestedDemonstrations": {
+        "en": "Suggested Demonstrations",
+        "zh": "suggestedDemonstrations"
+      },
+      "extensionIdeas": {
+        "en": "Extension Ideas",
+        "zh": "extensionIdeas"
+      },
+      "assessmentSuggestions": {
+        "en": "Assessment Suggestions",
+        "zh": "assessmentSuggestions"
+      },
+      "chapterBigQuestion": {
+        "en": "Chapter Big Question",
+        "zh": "chapterBigQuestion"
+      },
+      "keyVocabulary": {
+        "en": "Key Vocabulary",
+        "zh": "keyVocabulary"
+      },
+      "coreIdeas": {
+        "en": "Core Ideas",
+        "zh": "coreIdeas"
+      },
+      "howToChooseFormula": {
+        "en": "How To Choose Formula",
+        "zh": "howToChooseFormula"
+      },
+      "commonMistakes": {
+        "en": "Common Mistakes",
+        "zh": "commonMistakes"
+      },
+      "miniPracticeQuestions": {
+        "en": "Mini Practice Questions",
+        "zh": "miniPracticeQuestions"
+      },
+      "lessonOverview": {
+        "en": "Lesson Overview",
+        "zh": "lessonOverview"
+      },
+      "diagnosticPlan": {
+        "en": "Diagnostic Plan",
+        "zh": "diagnosticPlan"
+      },
+      "openingQuestions": {
+        "en": "Opening Questions",
+        "zh": "openingQuestions"
+      },
+      "boardWritingSequence": {
+        "en": "Board Writing Sequence",
+        "zh": "boardWritingSequence"
+      },
+      "teacherDialogue": {
+        "en": "Teacher Dialogue",
+        "zh": "teacherDialogue"
+      },
+      "studentCheckpoints": {
+        "en": "Student Checkpoints",
+        "zh": "studentCheckpoints"
+      },
+      "exampleProblems": {
+        "en": "Example Problems",
+        "zh": "exampleProblems"
+      },
+      "exitTicket": {
+        "en": "Exit Ticket",
+        "zh": "exitTicket"
+      },
+      "homework": {
+        "en": "Homework",
+        "zh": "homework"
+      },
+      "curriculumDesigner": {
+        "en": "Curriculum Designer",
+        "zh": "curriculumDesigner"
+      },
+      "coursePath": {
+        "en": "Course Path",
+        "zh": "coursePath"
+      },
+      "dependencyMap": {
+        "en": "Dependency Map",
+        "zh": "dependencyMap"
+      },
+      "conceptCards": {
+        "en": "Concept Cards",
+        "zh": "conceptCards"
+      },
+      "selectedConceptDetail": {
+        "en": "Selected Concept Detail",
+        "zh": "selectedConceptDetail"
+      },
+      "physicalIdea": {
+        "en": "Physical Idea",
+        "zh": "physicalIdea"
+      },
+      "extension": {
+        "en": "Extension",
+        "zh": "extension"
+      },
+      "term": {
+        "en": "Term",
+        "zh": "术语"
+      },
+      "meaning": {
+        "en": "Meaning",
+        "zh": "含义"
+      },
+      "formula": {
+        "en": "Formula",
+        "zh": "公式"
+      },
+      "useWhen": {
+        "en": "Use When",
+        "zh": "useWhen"
+      },
+      "use": {
+        "en": "Use",
+        "zh": "use"
+      },
+      "connection": {
+        "en": "Connection",
+        "zh": "connection"
+      },
+      "mathematicalIdea": {
+        "en": "Mathematical Idea",
+        "zh": "mathematicalIdea"
+      },
+      "physicsMeaning": {
+        "en": "Physics Meaning",
+        "zh": "physicsMeaning"
+      },
+      "problemType": {
+        "en": "Problem Type",
+        "zh": "problemType"
+      },
+      "studentStrategy": {
+        "en": "Student Strategy",
+        "zh": "studentStrategy"
+      },
+      "mistake": {
+        "en": "Mistake",
+        "zh": "mistake"
+      },
+      "teacherResponse": {
+        "en": "Teacher Response",
+        "zh": "teacherResponse"
+      },
+      "target": {
+        "en": "Target",
+        "zh": "target"
+      },
+      "prompt": {
+        "en": "Prompt",
+        "zh": "prompt"
+      }
+    }
+  }
 }

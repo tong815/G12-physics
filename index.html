@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -19,22 +19,22 @@
 
     <section class="tree-panel" aria-labelledby="tree-title">
       <div class="section-heading">
-        <p class="eyebrow">Knowledge Tree</p>
-        <h2 id="tree-title">Concept Flow</h2>
+        <p class="eyebrow" data-ui-label="knowledgeTree">Knowledge Tree</p>
+        <h2 id="tree-title" data-ui-label="conceptFlow">Concept Flow</h2>
       </div>
       <div id="knowledge-tree" class="knowledge-tree"></div>
     </section>
 
     <nav class="tab-bar" aria-label="Version tabs">
-      <button class="tab-button active" type="button" data-tab="teacher">Teacher Version</button>
-      <button class="tab-button" type="button" data-tab="student">Student Version</button>
-      <button class="tab-button" type="button" data-tab="script">Lesson Script</button>
-      <button class="tab-button" type="button" data-tab="designer">Curriculum Designer</button>
+      <button class="tab-button active" type="button" data-tab="teacher" data-tab-label="teacher">Teacher Version</button>
+      <button class="tab-button" type="button" data-tab="student" data-tab-label="student">Student Version</button>
+      <button class="tab-button" type="button" data-tab="script" data-tab-label="script">Lesson Script</button>
+      <button class="tab-button" type="button" data-tab="designer" data-tab-label="designer">Curriculum Designer</button>
     </nav>
 
     <main class="content-layout">
       <aside class="section-nav" aria-label="Section navigation">
-        <p class="nav-title">Sections</p>
+        <p class="nav-title" data-ui-label="sections">Sections</p>
         <div id="section-nav-list"></div>
       </aside>
 
@@ -45,4 +45,3 @@
   <script src="app.js"></script>
 </body>
 </html>
-
