@@ -16,6 +16,22 @@
         "zh": "动力学"
       },
       "file": "data/chapters/chapter-2.json"
+    },
+    {
+      "id": "chapter-3",
+      "title": {
+        "en": "Uniform Circular Motion",
+        "zh": "Uniform Circular Motion"
+      },
+      "file": "data/chapters/chapter-3.json"
+    },
+    {
+      "id": "chapter-4",
+      "title": {
+        "en": "Work and Energy",
+        "zh": "Work and Energy"
+      },
+      "file": "data/chapters/chapter-4.json"
     }
   ],
   "schemaVersion": "3.0-multilingual",

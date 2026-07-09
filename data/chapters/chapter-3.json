@@ -1,0 +1,3816 @@
+{
+  "chapterId": "chapter-3",
+  "chapterTitle": {
+    "en": "Uniform Circular Motion",
+    "zh": "Uniform Circular Motion"
+  },
+  "sourceScope": [
+    {
+      "en": "3.1 Inertial and Non-Inertial Frames of Reference",
+      "zh": "3.1 Inertial and Non-Inertial Frames of Reference"
+    },
+    {
+      "en": "3.2 Centripetal Acceleration",
+      "zh": "3.2 Centripetal Acceleration"
+    },
+    {
+      "en": "3.3 Centripetal Force",
+      "zh": "3.3 Centripetal Force"
+    },
+    {
+      "en": "3.4 Rotating Frames of Reference",
+      "zh": "3.4 Rotating Frames of Reference"
+    },
+    {
+      "en": "3.5 Physics Journal: The Physics of Roller Coasters",
+      "zh": "3.5 Physics Journal: The Physics of Roller Coasters"
+    },
+    {
+      "en": "3.6 Explore an Issue in Dynamics",
+      "zh": "3.6 Explore an Issue in Dynamics"
+    },
+    {
+      "en": "Chapter 3 Summary",
+      "zh": "Chapter 3 Summary"
+    }
+  ],
+  "bigQuestion": {
+    "en": "How can forces and reference frames explain motion in a circle?",
+    "zh": "How can forces and reference frames explain motion in a circle?"
+  },
+  "course": {
+    "code": "SPH4U",
+    "title": {
+      "en": "Physics 12",
+      "zh": "Physics 12"
+    },
+    "unit": {
+      "en": "Dynamics and Uniform Circular Motion",
+      "zh": "Dynamics and Uniform Circular Motion"
+    }
+  },
+  "teachingPhilosophy": [
+    {
+      "en": "Use frames of reference before formulas.",
+      "zh": "Use frames of reference before formulas."
+    },
+    {
+      "en": "Treat centripetal force as the inward net force made by real interactions.",
+      "zh": "Treat centripetal force as the inward net force made by real interactions."
+    },
+    {
+      "en": "Connect circular motion to vehicles, rides, centrifuges, artificial gravity, and roller coaster safety.",
+      "zh": "Connect circular motion to vehicles, rides, centrifuges, artificial gravity, and roller coaster safety."
+    },
+    {
+      "en": "Keep apparent forces tied to non-inertial frames.",
+      "zh": "Keep apparent forces tied to non-inertial frames."
+    }
+  ],
+  "knowledgeTree": [
+    {
+      "en": "Reference Frames",
+      "zh": "Reference Frames"
+    },
+    {
+      "en": "Inertia",
+      "zh": "Inertia"
+    },
+    {
+      "en": "Non-Inertial Frames",
+      "zh": "Non-Inertial Frames"
+    },
+    {
+      "en": "Uniform Circular Motion",
+      "zh": "Uniform Circular Motion"
+    },
+    {
+      "en": "Centripetal Acceleration",
+      "zh": "Centripetal Acceleration"
+    },
+    {
+      "en": "Centripetal Force",
+      "zh": "Centripetal Force"
+    },
+    {
+      "en": "Rotating Frames",
+      "zh": "Rotating Frames"
+    },
+    {
+      "en": "Apparent Forces",
+      "zh": "Apparent Forces"
+    },
+    {
+      "en": "Applications",
+      "zh": "Applications"
+    }
+  ],
+  "keyConcepts": [
+    {
+      "id": "PHY-UCM-001",
+      "title": {
+        "en": "Frame of Reference",
+        "zh": "Frame of Reference"
+      },
+      "shortDefinition": {
+        "en": "The coordinate system or observer viewpoint used to describe motion.",
+        "zh": "The coordinate system or observer viewpoint used to describe motion."
+      }
+    },
+    {
+      "id": "PHY-UCM-002",
+      "title": {
+        "en": "Inertial Frame",
+        "zh": "Inertial Frame"
+      },
+      "shortDefinition": {
+        "en": "A frame at rest or moving with constant velocity where Newtons first law holds.",
+        "zh": "A frame at rest or moving with constant velocity where Newtons first law holds."
+      }
+    },
+    {
+      "id": "PHY-UCM-003",
+      "title": {
+        "en": "Non-Inertial Frame",
+        "zh": "Non-Inertial Frame"
+      },
+      "shortDefinition": {
+        "en": "An accelerating frame where motion may appear to require fictitious forces.",
+        "zh": "An accelerating frame where motion may appear to require fictitious forces."
+      }
+    },
+    {
+      "id": "PHY-UCM-004",
+      "title": {
+        "en": "Fictitious Force",
+        "zh": "Fictitious Force"
+      },
+      "shortDefinition": {
+        "en": "An apparent force introduced in a non-inertial frame.",
+        "zh": "An apparent force introduced in a non-inertial frame."
+      }
+    },
+    {
+      "id": "PHY-UCM-005",
+      "title": {
+        "en": "Uniform Circular Motion",
+        "zh": "Uniform Circular Motion"
+      },
+      "shortDefinition": {
+        "en": "Motion at constant speed around a circular path.",
+        "zh": "Motion at constant speed around a circular path."
+      }
+    },
+    {
+      "id": "PHY-UCM-006",
+      "title": {
+        "en": "Centripetal Acceleration",
+        "zh": "Centripetal Acceleration"
+      },
+      "shortDefinition": {
+        "en": "Acceleration directed toward the centre of a circular path.",
+        "zh": "Acceleration directed toward the centre of a circular path."
+      }
+    },
+    {
+      "id": "PHY-UCM-007",
+      "title": {
+        "en": "Period and Frequency",
+        "zh": "Period and Frequency"
+      },
+      "shortDefinition": {
+        "en": "Period is time per cycle; frequency is cycles per second.",
+        "zh": "Period is time per cycle; frequency is cycles per second."
+      }
+    },
+    {
+      "id": "PHY-UCM-008",
+      "title": {
+        "en": "Centripetal Force",
+        "zh": "Centripetal Force"
+      },
+      "shortDefinition": {
+        "en": "The net inward force required to produce centripetal acceleration.",
+        "zh": "The net inward force required to produce centripetal acceleration."
+      }
+    },
+    {
+      "id": "PHY-UCM-009",
+      "title": {
+        "en": "Apparent Weight",
+        "zh": "Apparent Weight"
+      },
+      "shortDefinition": {
+        "en": "The support force a person feels, often measured by a scale or seat.",
+        "zh": "The support force a person feels, often measured by a scale or seat."
+      }
+    },
+    {
+      "id": "PHY-UCM-010",
+      "title": {
+        "en": "Centrifugal Force",
+        "zh": "Centrifugal Force"
+      },
+      "shortDefinition": {
+        "en": "The outward fictitious force used in a rotating frame.",
+        "zh": "The outward fictitious force used in a rotating frame."
+      }
+    },
+    {
+      "id": "PHY-UCM-011",
+      "title": {
+        "en": "Coriolis Force",
+        "zh": "Coriolis Force"
+      },
+      "shortDefinition": {
+        "en": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways.",
+        "zh": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways."
+      }
+    },
+    {
+      "id": "PHY-UCM-012",
+      "title": {
+        "en": "Artificial Gravity",
+        "zh": "Artificial Gravity"
+      },
+      "shortDefinition": {
+        "en": "A simulated weight-like effect created by rotation and contact forces.",
+        "zh": "A simulated weight-like effect created by rotation and contact forces."
+      }
+    },
+    {
+      "id": "PHY-UCM-013",
+      "title": {
+        "en": "Rotating Frames",
+        "zh": "Rotating Frames"
+      },
+      "shortDefinition": {
+        "en": "Reference frames that rotate and are therefore non-inertial.",
+        "zh": "Reference frames that rotate and are therefore non-inertial."
+      }
+    },
+    {
+      "id": "PHY-UCM-014",
+      "title": {
+        "en": "Roller Coaster Circular Motion",
+        "zh": "Roller Coaster Circular Motion"
+      },
+      "shortDefinition": {
+        "en": "An application using centripetal force, normal force, speed, and radius.",
+        "zh": "An application using centripetal force, normal force, speed, and radius."
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": {
+        "en": "Frame of reference",
+        "zh": "Frame of reference"
+      },
+      "meaning": {
+        "en": "The observer or coordinate system used to describe motion.",
+        "zh": "The observer or coordinate system used to describe motion."
+      }
+    },
+    {
+      "term": {
+        "en": "Inertial frame",
+        "zh": "Inertial frame"
+      },
+      "meaning": {
+        "en": "A frame where Newtons first law holds without apparent forces.",
+        "zh": "A frame where Newtons first law holds without apparent forces."
+      }
+    },
+    {
+      "term": {
+        "en": "Non-inertial frame",
+        "zh": "Non-inertial frame"
+      },
+      "meaning": {
+        "en": "An accelerating frame of reference.",
+        "zh": "An accelerating frame of reference."
+      }
+    },
+    {
+      "term": {
+        "en": "Fictitious force",
+        "zh": "Fictitious force"
+      },
+      "meaning": {
+        "en": "An apparent force used in a non-inertial frame.",
+        "zh": "An apparent force used in a non-inertial frame."
+      }
+    },
+    {
+      "term": {
+        "en": "Uniform circular motion",
+        "zh": "Uniform circular motion"
+      },
+      "meaning": {
+        "en": "Constant-speed motion around a circle.",
+        "zh": "Constant-speed motion around a circle."
+      }
+    },
+    {
+      "term": {
+        "en": "Centripetal acceleration",
+        "zh": "Centripetal acceleration"
+      },
+      "meaning": {
+        "en": "Acceleration directed toward the centre.",
+        "zh": "Acceleration directed toward the centre."
+      }
+    },
+    {
+      "term": {
+        "en": "Period",
+        "zh": "Period"
+      },
+      "meaning": {
+        "en": "Time for one complete cycle.",
+        "zh": "Time for one complete cycle."
+      }
+    },
+    {
+      "term": {
+        "en": "Frequency",
+        "zh": "Frequency"
+      },
+      "meaning": {
+        "en": "Cycles per second.",
+        "zh": "Cycles per second."
+      }
+    },
+    {
+      "term": {
+        "en": "Centripetal force",
+        "zh": "Centripetal force"
+      },
+      "meaning": {
+        "en": "The net inward force for circular motion.",
+        "zh": "The net inward force for circular motion."
+      }
+    },
+    {
+      "term": {
+        "en": "Centrifugal force",
+        "zh": "Centrifugal force"
+      },
+      "meaning": {
+        "en": "An outward fictitious force in a rotating frame.",
+        "zh": "An outward fictitious force in a rotating frame."
+      }
+    },
+    {
+      "term": {
+        "en": "Coriolis force",
+        "zh": "Coriolis force"
+      },
+      "meaning": {
+        "en": "An apparent sideways deflection in a rotating frame.",
+        "zh": "An apparent sideways deflection in a rotating frame."
+      }
+    },
+    {
+      "term": {
+        "en": "Artificial gravity",
+        "zh": "Artificial gravity"
+      },
+      "meaning": {
+        "en": "A gravity-like support-force effect created by rotation.",
+        "zh": "A gravity-like support-force effect created by rotation."
+      }
+    },
+    {
+      "term": {
+        "en": "Apparent weight",
+        "zh": "Apparent weight"
+      },
+      "meaning": {
+        "en": "The support force a person feels.",
+        "zh": "The support force a person feels."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "3.1",
+      "title": {
+        "en": "Inertial and Non-Inertial Frames of Reference",
+        "zh": "Inertial and Non-Inertial Frames of Reference"
+      },
+      "summary": {
+        "en": "Students compare steady and accelerating frames, then explain apparent pushes using inertia and fictitious forces.",
+        "zh": "Students compare steady and accelerating frames, then explain apparent pushes using inertia and fictitious forces."
+      },
+      "coreIdeas": [
+        {
+          "en": "frame of reference",
+          "zh": "frame of reference"
+        },
+        {
+          "en": "inertial frame",
+          "zh": "inertial frame"
+        },
+        {
+          "en": "non-inertial frame",
+          "zh": "non-inertial frame"
+        },
+        {
+          "en": "fictitious force",
+          "zh": "fictitious force"
+        },
+        {
+          "en": "apparent weight",
+          "zh": "apparent weight"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-UCM-001",
+          "zh": "PHY-UCM-001"
+        },
+        {
+          "en": "PHY-UCM-002",
+          "zh": "PHY-UCM-002"
+        },
+        {
+          "en": "PHY-UCM-003",
+          "zh": "PHY-UCM-003"
+        },
+        {
+          "en": "PHY-UCM-004",
+          "zh": "PHY-UCM-004"
+        },
+        {
+          "en": "PHY-UCM-009",
+          "zh": "PHY-UCM-009"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "frame of reference",
+          "zh": "frame of reference"
+        },
+        {
+          "en": "inertial frame",
+          "zh": "inertial frame"
+        },
+        {
+          "en": "non-inertial frame",
+          "zh": "non-inertial frame"
+        },
+        {
+          "en": "fictitious force",
+          "zh": "fictitious force"
+        },
+        {
+          "en": "apparent weight",
+          "zh": "apparent weight"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Frame of reference",
+            "zh": "Frame of reference"
+          },
+          "meaning": {
+            "en": "The observer or coordinate system used to describe motion.",
+            "zh": "The observer or coordinate system used to describe motion."
+          }
+        },
+        {
+          "term": {
+            "en": "Inertial frame",
+            "zh": "Inertial frame"
+          },
+          "meaning": {
+            "en": "A frame where Newtons first law holds without apparent forces.",
+            "zh": "A frame where Newtons first law holds without apparent forces."
+          }
+        },
+        {
+          "term": {
+            "en": "Non-inertial frame",
+            "zh": "Non-inertial frame"
+          },
+          "meaning": {
+            "en": "An accelerating frame of reference.",
+            "zh": "An accelerating frame of reference."
+          }
+        },
+        {
+          "term": {
+            "en": "Fictitious force",
+            "zh": "Fictitious force"
+          },
+          "meaning": {
+            "en": "An apparent force used in a non-inertial frame.",
+            "zh": "An apparent force used in a non-inertial frame."
+          }
+        },
+        {
+          "term": {
+            "en": "Apparent weight",
+            "zh": "Apparent weight"
+          },
+          "meaning": {
+            "en": "The support force a person feels.",
+            "zh": "The support force a person feels."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "F_apparent = -m a_frame",
+          "meaning": {
+            "en": "A common model for apparent force opposite frame acceleration.",
+            "zh": "A common model for apparent force opposite frame acceleration."
+          },
+          "whenToUse": {
+            "en": "Use qualitatively in buses, elevators, and turning vehicles.",
+            "zh": "Use qualitatively in buses, elevators, and turning vehicles."
+          },
+          "use": {
+            "en": "Use qualitatively in buses, elevators, and turning vehicles.",
+            "zh": "Use qualitatively in buses, elevators, and turning vehicles."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Motion descriptions depend on the observer.",
+          "zh": "Motion descriptions depend on the observer."
+        },
+        {
+          "en": "A smoothly moving bus is approximately inertial; a braking or turning bus is not.",
+          "zh": "A smoothly moving bus is approximately inertial; a braking or turning bus is not."
+        },
+        {
+          "en": "Fictitious forces help describe observations inside accelerating frames.",
+          "zh": "Fictitious forces help describe observations inside accelerating frames."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Steady moving vehicles are non-inertial because they move.",
+            "zh": "Steady moving vehicles are non-inertial because they move."
+          },
+          "correction": {
+            "en": "Constant velocity frames are inertial.",
+            "zh": "Constant velocity frames are inertial."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Fictitious means the sensation is fake.",
+            "zh": "Fictitious means the sensation is fake."
+          },
+          "correction": {
+            "en": "The sensation is real; the cause is frame-based.",
+            "zh": "The sensation is real; the cause is frame-based."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Weight and apparent weight are the same.",
+            "zh": "Weight and apparent weight are the same."
+          },
+          "correction": {
+            "en": "Weight is gravity; apparent weight is support force.",
+            "zh": "Weight is gravity; apparent weight is support force."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A bus moving east brakes suddenly and a backpack slides forward. Explain from ground and bus frames.",
+            "zh": "A bus moving east brakes suddenly and a backpack slides forward. Explain from ground and bus frames."
+          },
+          "solutionStrategy": {
+            "en": "Ground frame: inertia keeps the backpack moving while the bus slows. Bus frame: use a forward apparent force.",
+            "zh": "Ground frame: inertia keeps the backpack moving while the bus slows. Bus frame: use a forward apparent force."
+          },
+          "answer": {
+            "en": "The same event has two valid descriptions when the frame is stated.",
+            "zh": "The same event has two valid descriptions when the frame is stated."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Is a train moving straight at constant speed an inertial frame?",
+          "zh": "Is a train moving straight at constant speed an inertial frame?"
+        },
+        {
+          "en": "A car turns left at constant speed. What real force changes passenger motion?",
+          "zh": "A car turns left at constant speed. What real force changes passenger motion?"
+        },
+        {
+          "en": "Why does a scale reading change in an accelerating elevator?",
+          "zh": "Why does a scale reading change in an accelerating elevator?"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": {
+        "en": "Centripetal Acceleration",
+        "zh": "Centripetal Acceleration"
+      },
+      "summary": {
+        "en": "Students learn that constant speed in a circle still involves acceleration because velocity changes direction.",
+        "zh": "Students learn that constant speed in a circle still involves acceleration because velocity changes direction."
+      },
+      "coreIdeas": [
+        {
+          "en": "uniform circular motion",
+          "zh": "uniform circular motion"
+        },
+        {
+          "en": "tangential velocity",
+          "zh": "tangential velocity"
+        },
+        {
+          "en": "centripetal acceleration",
+          "zh": "centripetal acceleration"
+        },
+        {
+          "en": "period",
+          "zh": "period"
+        },
+        {
+          "en": "frequency",
+          "zh": "frequency"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-UCM-005",
+          "zh": "PHY-UCM-005"
+        },
+        {
+          "en": "PHY-UCM-006",
+          "zh": "PHY-UCM-006"
+        },
+        {
+          "en": "PHY-UCM-007",
+          "zh": "PHY-UCM-007"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "uniform circular motion",
+          "zh": "uniform circular motion"
+        },
+        {
+          "en": "tangential velocity",
+          "zh": "tangential velocity"
+        },
+        {
+          "en": "centripetal acceleration",
+          "zh": "centripetal acceleration"
+        },
+        {
+          "en": "period",
+          "zh": "period"
+        },
+        {
+          "en": "frequency",
+          "zh": "frequency"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Uniform circular motion",
+            "zh": "Uniform circular motion"
+          },
+          "meaning": {
+            "en": "Constant-speed motion around a circle.",
+            "zh": "Constant-speed motion around a circle."
+          }
+        },
+        {
+          "term": {
+            "en": "Centripetal acceleration",
+            "zh": "Centripetal acceleration"
+          },
+          "meaning": {
+            "en": "Acceleration directed toward the centre.",
+            "zh": "Acceleration directed toward the centre."
+          }
+        },
+        {
+          "term": {
+            "en": "Period",
+            "zh": "Period"
+          },
+          "meaning": {
+            "en": "Time for one complete cycle.",
+            "zh": "Time for one complete cycle."
+          }
+        },
+        {
+          "term": {
+            "en": "Frequency",
+            "zh": "Frequency"
+          },
+          "meaning": {
+            "en": "Cycles per second.",
+            "zh": "Cycles per second."
+          }
+        },
+        {
+          "term": {
+            "en": "Tangential velocity",
+            "zh": "Tangential velocity"
+          },
+          "meaning": {
+            "en": "Velocity directed along the tangent to the path.",
+            "zh": "Velocity directed along the tangent to the path."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "a_c = v^2 / r",
+          "meaning": {
+            "en": "Inward acceleration for circular motion.",
+            "zh": "Inward acceleration for circular motion."
+          },
+          "whenToUse": {
+            "en": "Use with speed and radius.",
+            "zh": "Use with speed and radius."
+          },
+          "use": {
+            "en": "Use with speed and radius.",
+            "zh": "Use with speed and radius."
+          }
+        },
+        {
+          "formula": "v = 2 pi r / T",
+          "meaning": {
+            "en": "Speed from circumference divided by period.",
+            "zh": "Speed from circumference divided by period."
+          },
+          "whenToUse": {
+            "en": "Use when one-revolution time is known.",
+            "zh": "Use when one-revolution time is known."
+          },
+          "use": {
+            "en": "Use when one-revolution time is known.",
+            "zh": "Use when one-revolution time is known."
+          }
+        },
+        {
+          "formula": "f = 1/T",
+          "meaning": {
+            "en": "Frequency and period relationship.",
+            "zh": "Frequency and period relationship."
+          },
+          "whenToUse": {
+            "en": "Use when cycles per second or time per cycle is given.",
+            "zh": "Use when cycles per second or time per cycle is given."
+          },
+          "use": {
+            "en": "Use when cycles per second or time per cycle is given.",
+            "zh": "Use when cycles per second or time per cycle is given."
+          }
+        },
+        {
+          "formula": "a_c = 4 pi^2 r / T^2",
+          "meaning": {
+            "en": "Acceleration using period.",
+            "zh": "Acceleration using period."
+          },
+          "whenToUse": {
+            "en": "Use when speed is not directly given.",
+            "zh": "Use when speed is not directly given."
+          },
+          "use": {
+            "en": "Use when speed is not directly given.",
+            "zh": "Use when speed is not directly given."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Velocity is a vector, so changing direction means accelerating.",
+          "zh": "Velocity is a vector, so changing direction means accelerating."
+        },
+        {
+          "en": "Centripetal means centre-seeking.",
+          "zh": "Centripetal means centre-seeking."
+        },
+        {
+          "en": "Smaller radius or larger speed gives larger inward acceleration.",
+          "zh": "Smaller radius or larger speed gives larger inward acceleration."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Acceleration is zero because speed is constant.",
+            "zh": "Acceleration is zero because speed is constant."
+          },
+          "correction": {
+            "en": "Acceleration depends on velocity direction too.",
+            "zh": "Acceleration depends on velocity direction too."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Centripetal acceleration is tangent.",
+            "zh": "Centripetal acceleration is tangent."
+          },
+          "correction": {
+            "en": "Velocity is tangent; acceleration points inward.",
+            "zh": "Velocity is tangent; acceleration points inward."
+          }
+        },
+        {
+          "mistake": {
+            "en": "rpm can be used directly as hertz.",
+            "zh": "rpm can be used directly as hertz."
+          },
+          "correction": {
+            "en": "Divide rpm by 60.",
+            "zh": "Divide rpm by 60."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A 0.70 m radius wheel rotates once every 0.50 s. Find a_c at the rim.",
+            "zh": "A 0.70 m radius wheel rotates once every 0.50 s. Find a_c at the rim."
+          },
+          "solutionStrategy": {
+            "en": "Use a_c = 4 pi^2 r / T^2.",
+            "zh": "Use a_c = 4 pi^2 r / T^2."
+          },
+          "answer": {
+            "en": "a_c = 1.1e2 m/s^2 inward.",
+            "zh": "a_c = 1.1e2 m/s^2 inward."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "A runner travels at 6.0 m/s around a 25 m radius curve. Find a_c.",
+          "zh": "A runner travels at 6.0 m/s around a 25 m radius curve. Find a_c."
+        },
+        {
+          "en": "A fan blade has frequency 30 Hz and radius 0.12 m. Find tip speed.",
+          "zh": "A fan blade has frequency 30 Hz and radius 0.12 m. Find tip speed."
+        },
+        {
+          "en": "Why does a released hammer fly tangent to the circle?",
+          "zh": "Why does a released hammer fly tangent to the circle?"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": {
+        "en": "Centripetal Force",
+        "zh": "Centripetal Force"
+      },
+      "summary": {
+        "en": "Students connect inward acceleration to the net inward force produced by real forces.",
+        "zh": "Students connect inward acceleration to the net inward force produced by real forces."
+      },
+      "coreIdeas": [
+        {
+          "en": "centripetal force",
+          "zh": "centripetal force"
+        },
+        {
+          "en": "net radial force",
+          "zh": "net radial force"
+        },
+        {
+          "en": "tension",
+          "zh": "tension"
+        },
+        {
+          "en": "friction in curves",
+          "zh": "friction in curves"
+        },
+        {
+          "en": "banked curves",
+          "zh": "banked curves"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-UCM-006",
+          "zh": "PHY-UCM-006"
+        },
+        {
+          "en": "PHY-UCM-008",
+          "zh": "PHY-UCM-008"
+        },
+        {
+          "en": "PHY-UCM-009",
+          "zh": "PHY-UCM-009"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "centripetal force",
+          "zh": "centripetal force"
+        },
+        {
+          "en": "net radial force",
+          "zh": "net radial force"
+        },
+        {
+          "en": "tension",
+          "zh": "tension"
+        },
+        {
+          "en": "friction in curves",
+          "zh": "friction in curves"
+        },
+        {
+          "en": "banked curves",
+          "zh": "banked curves"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Centripetal force",
+            "zh": "Centripetal force"
+          },
+          "meaning": {
+            "en": "The net inward force for circular motion.",
+            "zh": "The net inward force for circular motion."
+          }
+        },
+        {
+          "term": {
+            "en": "Net radial force",
+            "zh": "Net radial force"
+          },
+          "meaning": {
+            "en": "The sum of force components along the radius.",
+            "zh": "The sum of force components along the radius."
+          }
+        },
+        {
+          "term": {
+            "en": "Tension",
+            "zh": "Tension"
+          },
+          "meaning": {
+            "en": "A pulling force that can provide inward force.",
+            "zh": "A pulling force that can provide inward force."
+          }
+        },
+        {
+          "term": {
+            "en": "Static friction",
+            "zh": "Static friction"
+          },
+          "meaning": {
+            "en": "Friction that can help turn a vehicle without slipping.",
+            "zh": "Friction that can help turn a vehicle without slipping."
+          }
+        },
+        {
+          "term": {
+            "en": "Banked curve",
+            "zh": "Banked curve"
+          },
+          "meaning": {
+            "en": "A tilted curve where the normal force has an inward component.",
+            "zh": "A tilted curve where the normal force has an inward component."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "F_c = m v^2 / r",
+          "meaning": {
+            "en": "Net inward force required for circular motion.",
+            "zh": "Net inward force required for circular motion."
+          },
+          "whenToUse": {
+            "en": "Use after drawing the free-body diagram.",
+            "zh": "Use after drawing the free-body diagram."
+          },
+          "use": {
+            "en": "Use after drawing the free-body diagram.",
+            "zh": "Use after drawing the free-body diagram."
+          }
+        },
+        {
+          "formula": "Sigma F_radial = m v^2 / r",
+          "meaning": {
+            "en": "Newtons second law along the radius.",
+            "zh": "Newtons second law along the radius."
+          },
+          "whenToUse": {
+            "en": "Use to combine real forces.",
+            "zh": "Use to combine real forces."
+          },
+          "use": {
+            "en": "Use to combine real forces.",
+            "zh": "Use to combine real forces."
+          }
+        },
+        {
+          "formula": "F_c = 4 pi^2 m r / T^2",
+          "meaning": {
+            "en": "Centripetal force using period.",
+            "zh": "Centripetal force using period."
+          },
+          "whenToUse": {
+            "en": "Use in rotating lab setups.",
+            "zh": "Use in rotating lab setups."
+          },
+          "use": {
+            "en": "Use in rotating lab setups.",
+            "zh": "Use in rotating lab setups."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Centripetal force is the inward net force, not an extra FBD arrow.",
+          "zh": "Centripetal force is the inward net force, not an extra FBD arrow."
+        },
+        {
+          "en": "If the inward force disappears, the object moves tangent to the path.",
+          "zh": "If the inward force disappears, the object moves tangent to the path."
+        },
+        {
+          "en": "Increasing speed has a squared effect on required inward force.",
+          "zh": "Increasing speed has a squared effect on required inward force."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Drawing centripetal force as a separate force.",
+            "zh": "Drawing centripetal force as a separate force."
+          },
+          "correction": {
+            "en": "Label real forces and set the inward net force equal to m v^2/r.",
+            "zh": "Label real forces and set the inward net force equal to m v^2/r."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Released objects move radially outward.",
+            "zh": "Released objects move radially outward."
+          },
+          "correction": {
+            "en": "They continue tangent to the circle.",
+            "zh": "They continue tangent to the circle."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Friction always opposes the direction of travel.",
+            "zh": "Friction always opposes the direction of travel."
+          },
+          "correction": {
+            "en": "Static friction can point toward the centre in a flat turn.",
+            "zh": "Static friction can point toward the centre in a flat turn."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A 0.20 kg ball moves at 4.0 m/s in a horizontal circle of radius 0.80 m. Find tension.",
+            "zh": "A 0.20 kg ball moves at 4.0 m/s in a horizontal circle of radius 0.80 m. Find tension."
+          },
+          "solutionStrategy": {
+            "en": "Use F_T = m v^2/r.",
+            "zh": "Use F_T = m v^2/r."
+          },
+          "answer": {
+            "en": "F_T = 4.0 N inward.",
+            "zh": "F_T = 4.0 N inward."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Find the required inward force for a 1200 kg car at 18 m/s around a 50 m curve.",
+          "zh": "Find the required inward force for a 1200 kg car at 18 m/s around a 50 m curve."
+        },
+        {
+          "en": "Why do wet roads make high-speed turns dangerous?",
+          "zh": "Why do wet roads make high-speed turns dangerous?"
+        },
+        {
+          "en": "A string breaks while a ball moves in a circle. Sketch the path.",
+          "zh": "A string breaks while a ball moves in a circle. Sketch the path."
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": {
+        "en": "Rotating Frames of Reference",
+        "zh": "Rotating Frames of Reference"
+      },
+      "summary": {
+        "en": "Students distinguish centrifugal and Coriolis effects from real contact and gravitational forces.",
+        "zh": "Students distinguish centrifugal and Coriolis effects from real contact and gravitational forces."
+      },
+      "coreIdeas": [
+        {
+          "en": "rotating frame",
+          "zh": "rotating frame"
+        },
+        {
+          "en": "centrifugal force",
+          "zh": "centrifugal force"
+        },
+        {
+          "en": "Coriolis force",
+          "zh": "Coriolis force"
+        },
+        {
+          "en": "centrifuge",
+          "zh": "centrifuge"
+        },
+        {
+          "en": "artificial gravity",
+          "zh": "artificial gravity"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-UCM-003",
+          "zh": "PHY-UCM-003"
+        },
+        {
+          "en": "PHY-UCM-004",
+          "zh": "PHY-UCM-004"
+        },
+        {
+          "en": "PHY-UCM-010",
+          "zh": "PHY-UCM-010"
+        },
+        {
+          "en": "PHY-UCM-011",
+          "zh": "PHY-UCM-011"
+        },
+        {
+          "en": "PHY-UCM-012",
+          "zh": "PHY-UCM-012"
+        },
+        {
+          "en": "PHY-UCM-013",
+          "zh": "PHY-UCM-013"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "rotating frame",
+          "zh": "rotating frame"
+        },
+        {
+          "en": "centrifugal force",
+          "zh": "centrifugal force"
+        },
+        {
+          "en": "Coriolis force",
+          "zh": "Coriolis force"
+        },
+        {
+          "en": "centrifuge",
+          "zh": "centrifuge"
+        },
+        {
+          "en": "artificial gravity",
+          "zh": "artificial gravity"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Centrifugal force",
+            "zh": "Centrifugal force"
+          },
+          "meaning": {
+            "en": "An outward fictitious force in a rotating frame.",
+            "zh": "An outward fictitious force in a rotating frame."
+          }
+        },
+        {
+          "term": {
+            "en": "Coriolis force",
+            "zh": "Coriolis force"
+          },
+          "meaning": {
+            "en": "An apparent sideways deflection in a rotating frame.",
+            "zh": "An apparent sideways deflection in a rotating frame."
+          }
+        },
+        {
+          "term": {
+            "en": "Artificial gravity",
+            "zh": "Artificial gravity"
+          },
+          "meaning": {
+            "en": "A gravity-like support-force effect created by rotation.",
+            "zh": "A gravity-like support-force effect created by rotation."
+          }
+        },
+        {
+          "term": {
+            "en": "Rotating frame",
+            "zh": "Rotating frame"
+          },
+          "meaning": {
+            "en": "A frame attached to a rotating object.",
+            "zh": "A frame attached to a rotating object."
+          }
+        },
+        {
+          "term": {
+            "en": "Centrifuge",
+            "zh": "Centrifuge"
+          },
+          "meaning": {
+            "en": "A rapidly rotating device used to create large apparent weight effects or separate materials.",
+            "zh": "A rapidly rotating device used to create large apparent weight effects or separate materials."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "F_c = m omega^2 r",
+          "meaning": {
+            "en": "Centripetal force with angular speed.",
+            "zh": "Centripetal force with angular speed."
+          },
+          "whenToUse": {
+            "en": "Use when angular speed is given.",
+            "zh": "Use when angular speed is given."
+          },
+          "use": {
+            "en": "Use when angular speed is given.",
+            "zh": "Use when angular speed is given."
+          }
+        },
+        {
+          "formula": "v = omega r",
+          "meaning": {
+            "en": "Tangential speed from angular speed and radius.",
+            "zh": "Tangential speed from angular speed and radius."
+          },
+          "whenToUse": {
+            "en": "Use to connect rotation rate to linear speed.",
+            "zh": "Use to connect rotation rate to linear speed."
+          },
+          "use": {
+            "en": "Use to connect rotation rate to linear speed.",
+            "zh": "Use to connect rotation rate to linear speed."
+          }
+        },
+        {
+          "formula": "a_c = omega^2 r",
+          "meaning": {
+            "en": "Centripetal acceleration using angular speed.",
+            "zh": "Centripetal acceleration using angular speed."
+          },
+          "whenToUse": {
+            "en": "Use in rotating stations or centrifuges.",
+            "zh": "Use in rotating stations or centrifuges."
+          },
+          "use": {
+            "en": "Use in rotating stations or centrifuges.",
+            "zh": "Use in rotating stations or centrifuges."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "From the ground frame, a real inward force bends the path.",
+          "zh": "From the ground frame, a real inward force bends the path."
+        },
+        {
+          "en": "From the rotating frame, an outward fictitious force may describe the sensation.",
+          "zh": "From the rotating frame, an outward fictitious force may describe the sensation."
+        },
+        {
+          "en": "Coriolis effects appear when an object moves across a rotating surface.",
+          "zh": "Coriolis effects appear when an object moves across a rotating surface."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Centrifugal force is the real force throwing riders outward.",
+            "zh": "Centrifugal force is the real force throwing riders outward."
+          },
+          "correction": {
+            "en": "The real force on the rider is inward.",
+            "zh": "The real force on the rider is inward."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Artificial gravity creates actual gravity.",
+            "zh": "Artificial gravity creates actual gravity."
+          },
+          "correction": {
+            "en": "It creates a support-force sensation.",
+            "zh": "It creates a support-force sensation."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Centrifugal and Coriolis effects are the same.",
+            "zh": "Centrifugal and Coriolis effects are the same."
+          },
+          "correction": {
+            "en": "Coriolis is a sideways deflection of moving objects in a rotating frame.",
+            "zh": "Coriolis is a sideways deflection of moving objects in a rotating frame."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A space habitat has radius 40 m and needs 9.8 m/s^2 at the rim. Find rim speed.",
+            "zh": "A space habitat has radius 40 m and needs 9.8 m/s^2 at the rim. Find rim speed."
+          },
+          "solutionStrategy": {
+            "en": "Use a_c = v^2/r.",
+            "zh": "Use a_c = v^2/r."
+          },
+          "answer": {
+            "en": "v = sqrt(9.8 x 40) = 20 m/s.",
+            "zh": "v = sqrt(9.8 x 40) = 20 m/s."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Describe forces on a rider pressed against the wall of a spinning ride.",
+          "zh": "Describe forces on a rider pressed against the wall of a spinning ride."
+        },
+        {
+          "en": "Why do pilots train in centrifuges?",
+          "zh": "Why do pilots train in centrifuges?"
+        },
+        {
+          "en": "Why does a ball rolled across a rotating platform appear to curve?",
+          "zh": "Why does a ball rolled across a rotating platform appear to curve?"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": {
+        "en": "Physics Journal: The Physics of Roller Coasters",
+        "zh": "Physics Journal: The Physics of Roller Coasters"
+      },
+      "summary": {
+        "en": "Students apply circular-motion models to loops, apparent weight, and safer clothoid design.",
+        "zh": "Students apply circular-motion models to loops, apparent weight, and safer clothoid design."
+      },
+      "coreIdeas": [
+        {
+          "en": "vertical circular motion",
+          "zh": "vertical circular motion"
+        },
+        {
+          "en": "normal force",
+          "zh": "normal force"
+        },
+        {
+          "en": "minimum top speed",
+          "zh": "minimum top speed"
+        },
+        {
+          "en": "apparent weight",
+          "zh": "apparent weight"
+        },
+        {
+          "en": "clothoid loop",
+          "zh": "clothoid loop"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-UCM-006",
+          "zh": "PHY-UCM-006"
+        },
+        {
+          "en": "PHY-UCM-008",
+          "zh": "PHY-UCM-008"
+        },
+        {
+          "en": "PHY-UCM-009",
+          "zh": "PHY-UCM-009"
+        },
+        {
+          "en": "PHY-UCM-014",
+          "zh": "PHY-UCM-014"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "vertical circular motion",
+          "zh": "vertical circular motion"
+        },
+        {
+          "en": "normal force",
+          "zh": "normal force"
+        },
+        {
+          "en": "minimum top speed",
+          "zh": "minimum top speed"
+        },
+        {
+          "en": "apparent weight",
+          "zh": "apparent weight"
+        },
+        {
+          "en": "clothoid loop",
+          "zh": "clothoid loop"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Vertical circular motion",
+            "zh": "Vertical circular motion"
+          },
+          "meaning": {
+            "en": "Circular motion where gravity changes its radial role.",
+            "zh": "Circular motion where gravity changes its radial role."
+          }
+        },
+        {
+          "term": {
+            "en": "Normal force",
+            "zh": "Normal force"
+          },
+          "meaning": {
+            "en": "The support force from a track or seat.",
+            "zh": "The support force from a track or seat."
+          }
+        },
+        {
+          "term": {
+            "en": "Minimum top speed",
+            "zh": "Minimum top speed"
+          },
+          "meaning": {
+            "en": "The least speed needed at the top to maintain contact.",
+            "zh": "The least speed needed at the top to maintain contact."
+          }
+        },
+        {
+          "term": {
+            "en": "Clothoid loop",
+            "zh": "Clothoid loop"
+          },
+          "meaning": {
+            "en": "A loop shape whose radius changes.",
+            "zh": "A loop shape whose radius changes."
+          }
+        },
+        {
+          "term": {
+            "en": "Apparent weight",
+            "zh": "Apparent weight"
+          },
+          "meaning": {
+            "en": "The support force a person feels.",
+            "zh": "The support force a person feels."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "v_min = sqrt(g r)",
+          "meaning": {
+            "en": "Minimum top speed for contact at the top.",
+            "zh": "Minimum top speed for contact at the top."
+          },
+          "whenToUse": {
+            "en": "Use when F_N = 0.",
+            "zh": "Use when F_N = 0."
+          },
+          "use": {
+            "en": "Use when F_N = 0.",
+            "zh": "Use when F_N = 0."
+          }
+        },
+        {
+          "formula": "F_N + mg = m v^2/r",
+          "meaning": {
+            "en": "Top of loop radial equation with inward downward.",
+            "zh": "Top of loop radial equation with inward downward."
+          },
+          "whenToUse": {
+            "en": "Use at the top.",
+            "zh": "Use at the top."
+          },
+          "use": {
+            "en": "Use at the top.",
+            "zh": "Use at the top."
+          }
+        },
+        {
+          "formula": "F_N - mg = m v^2/r",
+          "meaning": {
+            "en": "Bottom of loop radial equation with inward upward.",
+            "zh": "Bottom of loop radial equation with inward upward."
+          },
+          "whenToUse": {
+            "en": "Use at the bottom.",
+            "zh": "Use at the bottom."
+          },
+          "use": {
+            "en": "Use at the bottom.",
+            "zh": "Use at the bottom."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "At the top, gravity helps provide inward force.",
+          "zh": "At the top, gravity helps provide inward force."
+        },
+        {
+          "en": "At the bottom, the track must push upward more strongly than weight.",
+          "zh": "At the bottom, the track must push upward more strongly than weight."
+        },
+        {
+          "en": "Changing radius controls required speed and apparent weight.",
+          "zh": "Changing radius controls required speed and apparent weight."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Riders are weightless at the top of every loop.",
+            "zh": "Riders are weightless at the top of every loop."
+          },
+          "correction": {
+            "en": "Weight still acts; apparent weight depends on normal force.",
+            "zh": "Weight still acts; apparent weight depends on normal force."
+          }
+        },
+        {
+          "mistake": {
+            "en": "The same force equation works everywhere without sign changes.",
+            "zh": "The same force equation works everywhere without sign changes."
+          },
+          "correction": {
+            "en": "Choose inward separately at each location.",
+            "zh": "Choose inward separately at each location."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Circular loops are automatically safest.",
+            "zh": "Circular loops are automatically safest."
+          },
+          "correction": {
+            "en": "Changing radius can reduce extreme forces.",
+            "zh": "Changing radius can reduce extreme forces."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "Find the minimum speed at the top of a loop of radius 7.5 m.",
+            "zh": "Find the minimum speed at the top of a loop of radius 7.5 m."
+          },
+          "solutionStrategy": {
+            "en": "Set F_N = 0 and use v_min = sqrt(gr).",
+            "zh": "Set F_N = 0 and use v_min = sqrt(gr)."
+          },
+          "answer": {
+            "en": "v_min = 8.6 m/s.",
+            "zh": "v_min = 8.6 m/s."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Compare top speeds for radii 15 m and 7.5 m.",
+          "zh": "Compare top speeds for radii 15 m and 7.5 m."
+        },
+        {
+          "en": "Why can riders feel heavier at the bottom of a loop?",
+          "zh": "Why can riders feel heavier at the bottom of a loop?"
+        },
+        {
+          "en": "Why does changing loop radius improve safety?",
+          "zh": "Why does changing loop radius improve safety?"
+        }
+      ]
+    },
+    {
+      "id": "3.6",
+      "title": {
+        "en": "Explore an Issue in Dynamics",
+        "zh": "Explore an Issue in Dynamics"
+      },
+      "summary": {
+        "en": "Students evaluate how technology affects athletic performance, fairness, safety, and access.",
+        "zh": "Students evaluate how technology affects athletic performance, fairness, safety, and access."
+      },
+      "coreIdeas": [
+        {
+          "en": "technology and performance",
+          "zh": "technology and performance"
+        },
+        {
+          "en": "evidence-based decision",
+          "zh": "evidence-based decision"
+        },
+        {
+          "en": "fairness",
+          "zh": "fairness"
+        },
+        {
+          "en": "safety",
+          "zh": "safety"
+        },
+        {
+          "en": "circular-motion connections",
+          "zh": "circular-motion connections"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-UCM-008",
+          "zh": "PHY-UCM-008"
+        },
+        {
+          "en": "PHY-UCM-014",
+          "zh": "PHY-UCM-014"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "technology and performance",
+          "zh": "technology and performance"
+        },
+        {
+          "en": "evidence-based decision",
+          "zh": "evidence-based decision"
+        },
+        {
+          "en": "fairness",
+          "zh": "fairness"
+        },
+        {
+          "en": "safety",
+          "zh": "safety"
+        },
+        {
+          "en": "circular-motion connections",
+          "zh": "circular-motion connections"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Performance technology",
+            "zh": "Performance technology"
+          },
+          "meaning": {
+            "en": "Equipment or design changes that alter athletic outcomes.",
+            "zh": "Equipment or design changes that alter athletic outcomes."
+          }
+        },
+        {
+          "term": {
+            "en": "Evidence-based decision",
+            "zh": "Evidence-based decision"
+          },
+          "meaning": {
+            "en": "A claim supported with physics data and tradeoff analysis.",
+            "zh": "A claim supported with physics data and tradeoff analysis."
+          }
+        },
+        {
+          "term": {
+            "en": "Fairness",
+            "zh": "Fairness"
+          },
+          "meaning": {
+            "en": "Whether technology changes the meaning of competition.",
+            "zh": "Whether technology changes the meaning of competition."
+          }
+        },
+        {
+          "term": {
+            "en": "Safety",
+            "zh": "Safety"
+          },
+          "meaning": {
+            "en": "Design choices that reduce injury risk.",
+            "zh": "Design choices that reduce injury risk."
+          }
+        },
+        {
+          "term": {
+            "en": "Tradeoff",
+            "zh": "Tradeoff"
+          },
+          "meaning": {
+            "en": "A benefit balanced against a cost or risk.",
+            "zh": "A benefit balanced against a cost or risk."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "F_c = m v^2/r",
+          "meaning": {
+            "en": "Circular-motion loads rise quickly with speed.",
+            "zh": "Circular-motion loads rise quickly with speed."
+          },
+          "whenToUse": {
+            "en": "Use when equipment affects turning speed or radius.",
+            "zh": "Use when equipment affects turning speed or radius."
+          },
+          "use": {
+            "en": "Use when equipment affects turning speed or radius.",
+            "zh": "Use when equipment affects turning speed or radius."
+          }
+        },
+        {
+          "formula": "W = F d cos theta",
+          "meaning": {
+            "en": "Work-energy thinking compares energy transfer in equipment.",
+            "zh": "Work-energy thinking compares energy transfer in equipment."
+          },
+          "whenToUse": {
+            "en": "Use when technology stores, returns, or dissipates energy.",
+            "zh": "Use when technology stores, returns, or dissipates energy."
+          },
+          "use": {
+            "en": "Use when technology stores, returns, or dissipates energy.",
+            "zh": "Use when technology stores, returns, or dissipates energy."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Technology can change force, energy transfer, materials, or safety margins.",
+          "zh": "Technology can change force, energy transfer, materials, or safety margins."
+        },
+        {
+          "en": "Good issue analysis separates measurable physics from values such as fairness and cost.",
+          "zh": "Good issue analysis separates measurable physics from values such as fairness and cost."
+        },
+        {
+          "en": "Circular motion appears in turns, spins, swings, and protective equipment.",
+          "zh": "Circular motion appears in turns, spins, swings, and protective equipment."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Every performance improvement is unfair.",
+            "zh": "Every performance improvement is unfair."
+          },
+          "correction": {
+            "en": "Evaluate rule goals, access, safety, and advantage size.",
+            "zh": "Evaluate rule goals, access, safety, and advantage size."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Safety is unrelated to performance technology.",
+            "zh": "Safety is unrelated to performance technology."
+          },
+          "correction": {
+            "en": "Many technologies reduce injury as well as improve results.",
+            "zh": "Many technologies reduce injury as well as improve results."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Opinion is enough.",
+            "zh": "Opinion is enough."
+          },
+          "correction": {
+            "en": "Support claims with physics evidence.",
+            "zh": "Support claims with physics evidence."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A new shoe stores and returns elastic energy better. List two benefits and one fairness concern.",
+            "zh": "A new shoe stores and returns elastic energy better. List two benefits and one fairness concern."
+          },
+          "solutionStrategy": {
+            "en": "Connect energy return and reduced losses to performance; discuss access or rules.",
+            "zh": "Connect energy return and reduced losses to performance; discuss access or rules."
+          },
+          "answer": {
+            "en": "Better energy return can improve speed, but cost or advantage may raise fairness concerns.",
+            "zh": "Better energy return can improve speed, but cost or advantage may raise fairness concerns."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Choose one sports technology and identify its physics principle.",
+          "zh": "Choose one sports technology and identify its physics principle."
+        },
+        {
+          "en": "Should competitions limit equipment materials? Defend with evidence.",
+          "zh": "Should competitions limit equipment materials? Defend with evidence."
+        },
+        {
+          "en": "How might circular-motion forces influence helmet, skate, or bicycle design?",
+          "zh": "How might circular-motion forces influence helmet, skate, or bicycle design?"
+        }
+      ]
+    }
+  ],
+  "teacherVersion": {
+    "chapterBigIdea": {
+      "english": {
+        "en": "Chapter 3 extends dynamics into circular motion. Constant speed can still mean acceleration because velocity changes direction. Students analyze circular motion from an inertial frame first, identify real inward forces, then compare what a rider or rotating observer experiences in a non-inertial frame.",
+        "zh": "Chapter 3 extends dynamics into circular motion. Constant speed can still mean acceleration because velocity changes direction. Students analyze circular motion from an inertial frame first, identify real inward forces, then compare what a rider or rotating observer experiences in a non-inertial frame."
+      }
+    },
+    "coreConcepts": [
+      {
+        "title": {
+          "en": "Reference Frames Come First",
+          "zh": "Reference Frames Come First"
+        },
+        "english": {
+          "en": "The same event can look different to different observers.",
+          "zh": "The same event can look different to different observers."
+        }
+      },
+      {
+        "title": {
+          "en": "Centripetal Means Inward",
+          "zh": "Centripetal Means Inward"
+        },
+        "english": {
+          "en": "Centripetal acceleration and centripetal force point toward the centre.",
+          "zh": "Centripetal acceleration and centripetal force point toward the centre."
+        }
+      },
+      {
+        "title": {
+          "en": "Centripetal Force Is Net Force",
+          "zh": "Centripetal Force Is Net Force"
+        },
+        "english": {
+          "en": "Tension, friction, gravity, or normal force may provide the inward net force.",
+          "zh": "Tension, friction, gravity, or normal force may provide the inward net force."
+        }
+      },
+      {
+        "title": {
+          "en": "Rotating Frames Need Care",
+          "zh": "Rotating Frames Need Care"
+        },
+        "english": {
+          "en": "Centrifugal and Coriolis forces are useful descriptions inside rotating frames.",
+          "zh": "Centrifugal and Coriolis forces are useful descriptions inside rotating frames."
+        }
+      },
+      {
+        "title": {
+          "en": "Applications Are Design Problems",
+          "zh": "Applications Are Design Problems"
+        },
+        "english": {
+          "en": "Roller coasters, centrifuges, and artificial gravity balance speed, radius, force, and human safety.",
+          "zh": "Roller coasters, centrifuges, and artificial gravity balance speed, radius, force, and human safety."
+        }
+      }
+    ],
+    "definitions": [
+      {
+        "term": {
+          "en": "Frame of reference",
+          "zh": "Frame of reference"
+        },
+        "meaning": {
+          "en": "The observer or coordinate system used to describe motion.",
+          "zh": "The observer or coordinate system used to describe motion."
+        }
+      },
+      {
+        "term": {
+          "en": "Inertial frame",
+          "zh": "Inertial frame"
+        },
+        "meaning": {
+          "en": "A frame where Newtons first law holds without apparent forces.",
+          "zh": "A frame where Newtons first law holds without apparent forces."
+        }
+      },
+      {
+        "term": {
+          "en": "Non-inertial frame",
+          "zh": "Non-inertial frame"
+        },
+        "meaning": {
+          "en": "An accelerating frame of reference.",
+          "zh": "An accelerating frame of reference."
+        }
+      },
+      {
+        "term": {
+          "en": "Fictitious force",
+          "zh": "Fictitious force"
+        },
+        "meaning": {
+          "en": "An apparent force used in a non-inertial frame.",
+          "zh": "An apparent force used in a non-inertial frame."
+        }
+      },
+      {
+        "term": {
+          "en": "Uniform circular motion",
+          "zh": "Uniform circular motion"
+        },
+        "meaning": {
+          "en": "Constant-speed motion around a circle.",
+          "zh": "Constant-speed motion around a circle."
+        }
+      },
+      {
+        "term": {
+          "en": "Centripetal acceleration",
+          "zh": "Centripetal acceleration"
+        },
+        "meaning": {
+          "en": "Acceleration directed toward the centre.",
+          "zh": "Acceleration directed toward the centre."
+        }
+      },
+      {
+        "term": {
+          "en": "Period",
+          "zh": "Period"
+        },
+        "meaning": {
+          "en": "Time for one complete cycle.",
+          "zh": "Time for one complete cycle."
+        }
+      },
+      {
+        "term": {
+          "en": "Frequency",
+          "zh": "Frequency"
+        },
+        "meaning": {
+          "en": "Cycles per second.",
+          "zh": "Cycles per second."
+        }
+      },
+      {
+        "term": {
+          "en": "Centripetal force",
+          "zh": "Centripetal force"
+        },
+        "meaning": {
+          "en": "The net inward force for circular motion.",
+          "zh": "The net inward force for circular motion."
+        }
+      },
+      {
+        "term": {
+          "en": "Centrifugal force",
+          "zh": "Centrifugal force"
+        },
+        "meaning": {
+          "en": "An outward fictitious force in a rotating frame.",
+          "zh": "An outward fictitious force in a rotating frame."
+        }
+      },
+      {
+        "term": {
+          "en": "Coriolis force",
+          "zh": "Coriolis force"
+        },
+        "meaning": {
+          "en": "An apparent sideways deflection in a rotating frame.",
+          "zh": "An apparent sideways deflection in a rotating frame."
+        }
+      },
+      {
+        "term": {
+          "en": "Artificial gravity",
+          "zh": "Artificial gravity"
+        },
+        "meaning": {
+          "en": "A gravity-like support-force effect created by rotation.",
+          "zh": "A gravity-like support-force effect created by rotation."
+        }
+      },
+      {
+        "term": {
+          "en": "Apparent weight",
+          "zh": "Apparent weight"
+        },
+        "meaning": {
+          "en": "The support force a person feels.",
+          "zh": "The support force a person feels."
+        }
+      }
+    ],
+    "connections": [
+      {
+        "from": {
+          "en": "Frame Choice",
+          "zh": "Frame Choice"
+        },
+        "to": {
+          "en": "Fictitious Forces",
+          "zh": "Fictitious Forces"
+        },
+        "english": {
+          "en": "Fictitious forces appear when motion is described from an accelerating frame.",
+          "zh": "Fictitious forces appear when motion is described from an accelerating frame."
+        }
+      },
+      {
+        "from": {
+          "en": "Speed",
+          "zh": "Speed"
+        },
+        "to": {
+          "en": "Centripetal Acceleration",
+          "zh": "Centripetal Acceleration"
+        },
+        "english": {
+          "en": "For fixed radius, higher speed greatly increases inward acceleration.",
+          "zh": "For fixed radius, higher speed greatly increases inward acceleration."
+        }
+      },
+      {
+        "from": {
+          "en": "Centripetal Acceleration",
+          "zh": "Centripetal Acceleration"
+        },
+        "to": {
+          "en": "Centripetal Force",
+          "zh": "Centripetal Force"
+        },
+        "english": {
+          "en": "Newtons second law connects inward acceleration to inward net force.",
+          "zh": "Newtons second law connects inward acceleration to inward net force."
+        }
+      },
+      {
+        "from": {
+          "en": "Normal Force",
+          "zh": "Normal Force"
+        },
+        "to": {
+          "en": "Apparent Weight",
+          "zh": "Apparent Weight"
+        },
+        "english": {
+          "en": "The support force is what a rider feels.",
+          "zh": "The support force is what a rider feels."
+        }
+      },
+      {
+        "from": {
+          "en": "Loop Radius",
+          "zh": "Loop Radius"
+        },
+        "to": {
+          "en": "Safety",
+          "zh": "Safety"
+        },
+        "english": {
+          "en": "Changing radius changes required speed and apparent weight.",
+          "zh": "Changing radius changes required speed and apparent weight."
+        }
+      }
+    ],
+    "mathematicalIntuition": [
+      {
+        "idea": {
+          "en": "v^2/r",
+          "zh": "v^2/r"
+        },
+        "meaning": {
+          "en": "Shows why speed has a squared effect.",
+          "zh": "Shows why speed has a squared effect."
+        }
+      },
+      {
+        "idea": {
+          "en": "2 pi r / T",
+          "zh": "2 pi r / T"
+        },
+        "meaning": {
+          "en": "Connects one circumference to speed.",
+          "zh": "Connects one circumference to speed."
+        }
+      },
+      {
+        "idea": {
+          "en": "Sigma F_radial = m v^2/r",
+          "zh": "Sigma F_radial = m v^2/r"
+        },
+        "meaning": {
+          "en": "Makes circular force problems Newtons second law.",
+          "zh": "Makes circular force problems Newtons second law."
+        }
+      },
+      {
+        "idea": {
+          "en": "sqrt(gr)",
+          "zh": "sqrt(gr)"
+        },
+        "meaning": {
+          "en": "Comes from minimum contact at the top of a vertical loop.",
+          "zh": "Comes from minimum contact at the top of a vertical loop."
+        }
+      }
+    ],
+    "physicalIntuition": [
+      {
+        "english": {
+          "en": "If inward force stops, the object continues tangent to the circle.",
+          "zh": "If inward force stops, the object continues tangent to the circle."
+        }
+      },
+      {
+        "english": {
+          "en": "In a rotating ride, the rider may feel pushed outward even though the real force is inward.",
+          "zh": "In a rotating ride, the rider may feel pushed outward even though the real force is inward."
+        }
+      },
+      {
+        "english": {
+          "en": "Artificial gravity is a support-force effect created by rotation.",
+          "zh": "Artificial gravity is a support-force effect created by rotation."
+        }
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": {
+          "en": "Circular Motion Timing",
+          "zh": "Circular Motion Timing"
+        },
+        "items": [
+          {
+            "formula": "T = 1/f",
+            "meaning": {
+              "en": "Period and frequency are reciprocals.",
+              "zh": "Period and frequency are reciprocals."
+            },
+            "whenToUse": {
+              "en": "Use between time per revolution and cycles per second.",
+              "zh": "Use between time per revolution and cycles per second."
+            },
+            "use": {
+              "en": "Use between time per revolution and cycles per second.",
+              "zh": "Use between time per revolution and cycles per second."
+            }
+          },
+          {
+            "formula": "v = 2 pi r / T",
+            "meaning": {
+              "en": "Speed around one circumference per period.",
+              "zh": "Speed around one circumference per period."
+            },
+            "whenToUse": {
+              "en": "Use when radius and period are known.",
+              "zh": "Use when radius and period are known."
+            },
+            "use": {
+              "en": "Use when radius and period are known.",
+              "zh": "Use when radius and period are known."
+            }
+          },
+          {
+            "formula": "v = 2 pi r f",
+            "meaning": {
+              "en": "Speed in terms of frequency.",
+              "zh": "Speed in terms of frequency."
+            },
+            "whenToUse": {
+              "en": "Use when frequency is known.",
+              "zh": "Use when frequency is known."
+            },
+            "use": {
+              "en": "Use when frequency is known.",
+              "zh": "Use when frequency is known."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Centripetal Acceleration and Force",
+          "zh": "Centripetal Acceleration and Force"
+        },
+        "items": [
+          {
+            "formula": "a_c = v^2 / r",
+            "meaning": {
+              "en": "Magnitude of inward acceleration.",
+              "zh": "Magnitude of inward acceleration."
+            },
+            "whenToUse": {
+              "en": "Use when speed and radius are known.",
+              "zh": "Use when speed and radius are known."
+            },
+            "use": {
+              "en": "Use when speed and radius are known.",
+              "zh": "Use when speed and radius are known."
+            }
+          },
+          {
+            "formula": "a_c = 4 pi^2 r / T^2",
+            "meaning": {
+              "en": "Centripetal acceleration using period.",
+              "zh": "Centripetal acceleration using period."
+            },
+            "whenToUse": {
+              "en": "Use when timing one revolution is easier.",
+              "zh": "Use when timing one revolution is easier."
+            },
+            "use": {
+              "en": "Use when timing one revolution is easier.",
+              "zh": "Use when timing one revolution is easier."
+            }
+          },
+          {
+            "formula": "F_c = m v^2 / r",
+            "meaning": {
+              "en": "Net inward force required for circular motion.",
+              "zh": "Net inward force required for circular motion."
+            },
+            "whenToUse": {
+              "en": "Use after identifying real inward forces.",
+              "zh": "Use after identifying real inward forces."
+            },
+            "use": {
+              "en": "Use after identifying real inward forces.",
+              "zh": "Use after identifying real inward forces."
+            }
+          },
+          {
+            "formula": "F_c = 4 pi^2 m r / T^2",
+            "meaning": {
+              "en": "Net inward force using period.",
+              "zh": "Net inward force using period."
+            },
+            "whenToUse": {
+              "en": "Use for rotating systems described by period.",
+              "zh": "Use for rotating systems described by period."
+            },
+            "use": {
+              "en": "Use for rotating systems described by period.",
+              "zh": "Use for rotating systems described by period."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Vertical Circular Motion",
+          "zh": "Vertical Circular Motion"
+        },
+        "items": [
+          {
+            "formula": "F_net,c = m v^2 / r",
+            "meaning": {
+              "en": "Radial force balance changes at top, bottom, and sides.",
+              "zh": "Radial force balance changes at top, bottom, and sides."
+            },
+            "whenToUse": {
+              "en": "Choose inward as positive.",
+              "zh": "Choose inward as positive."
+            },
+            "use": {
+              "en": "Choose inward as positive.",
+              "zh": "Choose inward as positive."
+            }
+          },
+          {
+            "formula": "v_min = sqrt(g r)",
+            "meaning": {
+              "en": "Minimum top speed for an unattached object in a loop.",
+              "zh": "Minimum top speed for an unattached object in a loop."
+            },
+            "whenToUse": {
+              "en": "Use when normal force can just become zero.",
+              "zh": "Use when normal force can just become zero."
+            },
+            "use": {
+              "en": "Use when normal force can just become zero.",
+              "zh": "Use when normal force can just become zero."
+            }
+          }
+        ]
+      }
+    ],
+    "typicalProblems": [
+      {
+        "type": {
+          "en": "Frame analysis",
+          "zh": "Frame analysis"
+        },
+        "strategy": {
+          "en": "Describe one event from the ground frame and accelerating frame.",
+          "zh": "Describe one event from the ground frame and accelerating frame."
+        }
+      },
+      {
+        "type": {
+          "en": "Timing circular motion",
+          "zh": "Timing circular motion"
+        },
+        "strategy": {
+          "en": "Convert period or frequency into speed.",
+          "zh": "Convert period or frequency into speed."
+        }
+      },
+      {
+        "type": {
+          "en": "Horizontal circular motion",
+          "zh": "Horizontal circular motion"
+        },
+        "strategy": {
+          "en": "Set real inward force equal to m v^2/r.",
+          "zh": "Set real inward force equal to m v^2/r."
+        }
+      },
+      {
+        "type": {
+          "en": "Vertical loop",
+          "zh": "Vertical loop"
+        },
+        "strategy": {
+          "en": "Write a radial equation separately at top and bottom.",
+          "zh": "Write a radial equation separately at top and bottom."
+        }
+      },
+      {
+        "type": {
+          "en": "Design explanation",
+          "zh": "Design explanation"
+        },
+        "strategy": {
+          "en": "Use radius and speed to explain coaster or centrifuge choices.",
+          "zh": "Use radius and speed to explain coaster or centrifuge choices."
+        }
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": {
+          "en": "Adding centripetal force as a new FBD arrow",
+          "zh": "Adding centripetal force as a new FBD arrow"
+        },
+        "teacherResponse": {
+          "en": "Label the real inward force instead.",
+          "zh": "Label the real inward force instead."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Confusing speed with velocity",
+          "zh": "Confusing speed with velocity"
+        },
+        "teacherResponse": {
+          "en": "Use tangent velocity arrows around the circle.",
+          "zh": "Use tangent velocity arrows around the circle."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Calling centrifugal force a real outward interaction",
+          "zh": "Calling centrifugal force a real outward interaction"
+        },
+        "teacherResponse": {
+          "en": "Ask what object applies it in an inertial frame.",
+          "zh": "Ask what object applies it in an inertial frame."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Using one sign convention for all loop positions",
+          "zh": "Using one sign convention for all loop positions"
+        },
+        "teacherResponse": {
+          "en": "Reset inward direction at each point.",
+          "zh": "Reset inward direction at each point."
+        }
+      }
+    ],
+    "teachingQuestions": [
+      {
+        "question": {
+          "en": "What changes if a car takes the same curve at twice the speed?",
+          "zh": "What changes if a car takes the same curve at twice the speed?"
+        },
+        "purpose": {
+          "en": "Elicit the squared relationship.",
+          "zh": "Elicit the squared relationship."
+        }
+      },
+      {
+        "question": {
+          "en": "Why does a released hammer fly tangent?",
+          "zh": "Why does a released hammer fly tangent?"
+        },
+        "purpose": {
+          "en": "Check inertia versus apparent force.",
+          "zh": "Check inertia versus apparent force."
+        }
+      },
+      {
+        "question": {
+          "en": "Why can a rider feel heavy at the bottom of a loop?",
+          "zh": "Why can a rider feel heavy at the bottom of a loop?"
+        },
+        "purpose": {
+          "en": "Connect apparent weight to normal force.",
+          "zh": "Connect apparent weight to normal force."
+        }
+      },
+      {
+        "question": {
+          "en": "How can rotation simulate gravity in space?",
+          "zh": "How can rotation simulate gravity in space?"
+        },
+        "purpose": {
+          "en": "Connect support force and centripetal acceleration.",
+          "zh": "Connect support force and centripetal acceleration."
+        }
+      }
+    ],
+    "demonstrations": [
+      {
+        "title": {
+          "en": "Turning cup or ball demo",
+          "zh": "Turning cup or ball demo"
+        },
+        "materials": [
+          {
+            "en": "cup with string",
+            "zh": "cup with string"
+          },
+          {
+            "en": "small ball or water",
+            "zh": "small ball or water"
+          }
+        ],
+        "procedure": {
+          "en": "Rotate safely and discuss inward force.",
+          "zh": "Rotate safely and discuss inward force."
+        },
+        "lookFor": {
+          "en": "Students identify the real inward force.",
+          "zh": "Students identify the real inward force."
+        }
+      },
+      {
+        "title": {
+          "en": "Phone accelerometer on a turn",
+          "zh": "Phone accelerometer on a turn"
+        },
+        "materials": [
+          {
+            "en": "smartphone sensor app",
+            "zh": "smartphone sensor app"
+          }
+        ],
+        "procedure": {
+          "en": "Compare straight motion and turning.",
+          "zh": "Compare straight motion and turning."
+        },
+        "lookFor": {
+          "en": "Students connect acceleration to direction change.",
+          "zh": "Students connect acceleration to direction change."
+        }
+      }
+    ],
+    "extensionIdeas": [
+      {
+        "english": {
+          "en": "Compare circular and clothoid loops.",
+          "zh": "Compare circular and clothoid loops."
+        }
+      },
+      {
+        "english": {
+          "en": "Research Coriolis effects in weather systems.",
+          "zh": "Research Coriolis effects in weather systems."
+        }
+      }
+    ],
+    "assessmentSuggestions": [
+      {
+        "target": {
+          "en": "Conceptual check",
+          "zh": "Conceptual check"
+        },
+        "prompt": {
+          "en": "Explain centripetal versus centrifugal in two sentences.",
+          "zh": "Explain centripetal versus centrifugal in two sentences."
+        }
+      },
+      {
+        "target": {
+          "en": "Calculation check",
+          "zh": "Calculation check"
+        },
+        "prompt": {
+          "en": "Solve one period-to-force problem with units.",
+          "zh": "Solve one period-to-force problem with units."
+        }
+      },
+      {
+        "target": {
+          "en": "Application check",
+          "zh": "Application check"
+        },
+        "prompt": {
+          "en": "Defend a coaster design choice with circular-motion evidence.",
+          "zh": "Defend a coaster design choice with circular-motion evidence."
+        }
+      }
+    ]
+  },
+  "studentVersion": {
+    "chapterBigQuestion": {
+      "en": "Why do objects moving at constant speed in a circle still need a force?",
+      "zh": "Why do objects moving at constant speed in a circle still need a force?"
+    },
+    "knowledgeTree": [
+      {
+        "en": "Choose the frame",
+        "zh": "Choose the frame"
+      },
+      {
+        "en": "Decide if it accelerates",
+        "zh": "Decide if it accelerates"
+      },
+      {
+        "en": "Find velocity direction",
+        "zh": "Find velocity direction"
+      },
+      {
+        "en": "Find inward acceleration",
+        "zh": "Find inward acceleration"
+      },
+      {
+        "en": "Identify real inward forces",
+        "zh": "Identify real inward forces"
+      },
+      {
+        "en": "Apply to rotating systems",
+        "zh": "Apply to rotating systems"
+      }
+    ],
+    "keyVocabulary": [
+      {
+        "term": {
+          "en": "Frame of reference",
+          "zh": "Frame of reference"
+        },
+        "meaning": {
+          "en": "The observer or coordinate system used to describe motion.",
+          "zh": "The observer or coordinate system used to describe motion."
+        }
+      },
+      {
+        "term": {
+          "en": "Inertial frame",
+          "zh": "Inertial frame"
+        },
+        "meaning": {
+          "en": "A frame where Newtons first law holds without apparent forces.",
+          "zh": "A frame where Newtons first law holds without apparent forces."
+        }
+      },
+      {
+        "term": {
+          "en": "Non-inertial frame",
+          "zh": "Non-inertial frame"
+        },
+        "meaning": {
+          "en": "An accelerating frame of reference.",
+          "zh": "An accelerating frame of reference."
+        }
+      },
+      {
+        "term": {
+          "en": "Fictitious force",
+          "zh": "Fictitious force"
+        },
+        "meaning": {
+          "en": "An apparent force used in a non-inertial frame.",
+          "zh": "An apparent force used in a non-inertial frame."
+        }
+      },
+      {
+        "term": {
+          "en": "Uniform circular motion",
+          "zh": "Uniform circular motion"
+        },
+        "meaning": {
+          "en": "Constant-speed motion around a circle.",
+          "zh": "Constant-speed motion around a circle."
+        }
+      },
+      {
+        "term": {
+          "en": "Centripetal acceleration",
+          "zh": "Centripetal acceleration"
+        },
+        "meaning": {
+          "en": "Acceleration directed toward the centre.",
+          "zh": "Acceleration directed toward the centre."
+        }
+      },
+      {
+        "term": {
+          "en": "Period",
+          "zh": "Period"
+        },
+        "meaning": {
+          "en": "Time for one complete cycle.",
+          "zh": "Time for one complete cycle."
+        }
+      },
+      {
+        "term": {
+          "en": "Frequency",
+          "zh": "Frequency"
+        },
+        "meaning": {
+          "en": "Cycles per second.",
+          "zh": "Cycles per second."
+        }
+      },
+      {
+        "term": {
+          "en": "Centripetal force",
+          "zh": "Centripetal force"
+        },
+        "meaning": {
+          "en": "The net inward force for circular motion.",
+          "zh": "The net inward force for circular motion."
+        }
+      },
+      {
+        "term": {
+          "en": "Centrifugal force",
+          "zh": "Centrifugal force"
+        },
+        "meaning": {
+          "en": "An outward fictitious force in a rotating frame.",
+          "zh": "An outward fictitious force in a rotating frame."
+        }
+      },
+      {
+        "term": {
+          "en": "Coriolis force",
+          "zh": "Coriolis force"
+        },
+        "meaning": {
+          "en": "An apparent sideways deflection in a rotating frame.",
+          "zh": "An apparent sideways deflection in a rotating frame."
+        }
+      },
+      {
+        "term": {
+          "en": "Artificial gravity",
+          "zh": "Artificial gravity"
+        },
+        "meaning": {
+          "en": "A gravity-like support-force effect created by rotation.",
+          "zh": "A gravity-like support-force effect created by rotation."
+        }
+      },
+      {
+        "term": {
+          "en": "Apparent weight",
+          "zh": "Apparent weight"
+        },
+        "meaning": {
+          "en": "The support force a person feels.",
+          "zh": "The support force a person feels."
+        }
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": {
+          "en": "Circular Motion Timing",
+          "zh": "Circular Motion Timing"
+        },
+        "items": [
+          {
+            "formula": "T = 1/f",
+            "meaning": {
+              "en": "Period and frequency are reciprocals.",
+              "zh": "Period and frequency are reciprocals."
+            },
+            "whenToUse": {
+              "en": "Use between time per revolution and cycles per second.",
+              "zh": "Use between time per revolution and cycles per second."
+            },
+            "use": {
+              "en": "Use between time per revolution and cycles per second.",
+              "zh": "Use between time per revolution and cycles per second."
+            }
+          },
+          {
+            "formula": "v = 2 pi r / T",
+            "meaning": {
+              "en": "Speed around one circumference per period.",
+              "zh": "Speed around one circumference per period."
+            },
+            "whenToUse": {
+              "en": "Use when radius and period are known.",
+              "zh": "Use when radius and period are known."
+            },
+            "use": {
+              "en": "Use when radius and period are known.",
+              "zh": "Use when radius and period are known."
+            }
+          },
+          {
+            "formula": "v = 2 pi r f",
+            "meaning": {
+              "en": "Speed in terms of frequency.",
+              "zh": "Speed in terms of frequency."
+            },
+            "whenToUse": {
+              "en": "Use when frequency is known.",
+              "zh": "Use when frequency is known."
+            },
+            "use": {
+              "en": "Use when frequency is known.",
+              "zh": "Use when frequency is known."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Centripetal Acceleration and Force",
+          "zh": "Centripetal Acceleration and Force"
+        },
+        "items": [
+          {
+            "formula": "a_c = v^2 / r",
+            "meaning": {
+              "en": "Magnitude of inward acceleration.",
+              "zh": "Magnitude of inward acceleration."
+            },
+            "whenToUse": {
+              "en": "Use when speed and radius are known.",
+              "zh": "Use when speed and radius are known."
+            },
+            "use": {
+              "en": "Use when speed and radius are known.",
+              "zh": "Use when speed and radius are known."
+            }
+          },
+          {
+            "formula": "a_c = 4 pi^2 r / T^2",
+            "meaning": {
+              "en": "Centripetal acceleration using period.",
+              "zh": "Centripetal acceleration using period."
+            },
+            "whenToUse": {
+              "en": "Use when timing one revolution is easier.",
+              "zh": "Use when timing one revolution is easier."
+            },
+            "use": {
+              "en": "Use when timing one revolution is easier.",
+              "zh": "Use when timing one revolution is easier."
+            }
+          },
+          {
+            "formula": "F_c = m v^2 / r",
+            "meaning": {
+              "en": "Net inward force required for circular motion.",
+              "zh": "Net inward force required for circular motion."
+            },
+            "whenToUse": {
+              "en": "Use after identifying real inward forces.",
+              "zh": "Use after identifying real inward forces."
+            },
+            "use": {
+              "en": "Use after identifying real inward forces.",
+              "zh": "Use after identifying real inward forces."
+            }
+          },
+          {
+            "formula": "F_c = 4 pi^2 m r / T^2",
+            "meaning": {
+              "en": "Net inward force using period.",
+              "zh": "Net inward force using period."
+            },
+            "whenToUse": {
+              "en": "Use for rotating systems described by period.",
+              "zh": "Use for rotating systems described by period."
+            },
+            "use": {
+              "en": "Use for rotating systems described by period.",
+              "zh": "Use for rotating systems described by period."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Vertical Circular Motion",
+          "zh": "Vertical Circular Motion"
+        },
+        "items": [
+          {
+            "formula": "F_net,c = m v^2 / r",
+            "meaning": {
+              "en": "Radial force balance changes at top, bottom, and sides.",
+              "zh": "Radial force balance changes at top, bottom, and sides."
+            },
+            "whenToUse": {
+              "en": "Choose inward as positive.",
+              "zh": "Choose inward as positive."
+            },
+            "use": {
+              "en": "Choose inward as positive.",
+              "zh": "Choose inward as positive."
+            }
+          },
+          {
+            "formula": "v_min = sqrt(g r)",
+            "meaning": {
+              "en": "Minimum top speed for an unattached object in a loop.",
+              "zh": "Minimum top speed for an unattached object in a loop."
+            },
+            "whenToUse": {
+              "en": "Use when normal force can just become zero.",
+              "zh": "Use when normal force can just become zero."
+            },
+            "use": {
+              "en": "Use when normal force can just become zero.",
+              "zh": "Use when normal force can just become zero."
+            }
+          }
+        ]
+      }
+    ],
+    "coreIdeas": [
+      {
+        "en": "A frame of reference is the viewpoint used to describe motion.",
+        "zh": "A frame of reference is the viewpoint used to describe motion."
+      },
+      {
+        "en": "An inertial frame is not accelerating; a non-inertial frame is accelerating.",
+        "zh": "An inertial frame is not accelerating; a non-inertial frame is accelerating."
+      },
+      {
+        "en": "Uniform circular motion has constant speed but changing velocity direction.",
+        "zh": "Uniform circular motion has constant speed but changing velocity direction."
+      },
+      {
+        "en": "Centripetal acceleration and net force point toward the centre.",
+        "zh": "Centripetal acceleration and net force point toward the centre."
+      },
+      {
+        "en": "Centrifugal and Coriolis forces are apparent forces used in rotating frames.",
+        "zh": "Centrifugal and Coriolis forces are apparent forces used in rotating frames."
+      },
+      {
+        "en": "Roller coaster design uses radius and speed to control apparent weight and safety.",
+        "zh": "Roller coaster design uses radius and speed to control apparent weight and safety."
+      }
+    ],
+    "howToChooseFormula": [
+      {
+        "en": "If period or frequency is given, find speed first.",
+        "zh": "If period or frequency is given, find speed first."
+      },
+      {
+        "en": "If force is requested, draw real forces and use inward as radial direction.",
+        "zh": "If force is requested, draw real forces and use inward as radial direction."
+      },
+      {
+        "en": "If the observer accelerates or rotates, decide whether a fictitious-force description is needed.",
+        "zh": "If the observer accelerates or rotates, decide whether a fictitious-force description is needed."
+      },
+      {
+        "en": "For vertical circles, write a new radial equation at each position.",
+        "zh": "For vertical circles, write a new radial equation at each position."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "en": "Constant speed does not mean zero acceleration in a circle.",
+        "zh": "Constant speed does not mean zero acceleration in a circle."
+      },
+      {
+        "en": "Centripetal force is not a separate force on the free-body diagram.",
+        "zh": "Centripetal force is not a separate force on the free-body diagram."
+      },
+      {
+        "en": "A released object moves tangent to the circle.",
+        "zh": "A released object moves tangent to the circle."
+      },
+      {
+        "en": "Apparent weight can change while mass and gravitational force stay the same.",
+        "zh": "Apparent weight can change while mass and gravitational force stay the same."
+      }
+    ],
+    "miniPracticeQuestions": [
+      {
+        "en": "A 2.0 kg object moves at 3.0 m/s in a 1.5 m radius circle. Find F_c.",
+        "zh": "A 2.0 kg object moves at 3.0 m/s in a 1.5 m radius circle. Find F_c."
+      },
+      {
+        "en": "A ride has radius 12 m and period 4.0 s. Find speed and centripetal acceleration.",
+        "zh": "A ride has radius 12 m and period 4.0 s. Find speed and centripetal acceleration."
+      },
+      {
+        "en": "At the top of a roller coaster loop, explain why gravity helps provide centripetal force.",
+        "zh": "At the top of a roller coaster loop, explain why gravity helps provide centripetal force."
+      },
+      {
+        "en": "Describe artificial gravity using real forces.",
+        "zh": "Describe artificial gravity using real forces."
+      }
+    ]
+  },
+  "lessonScript": {
+    "lessonId": "ch3-uniform-circular-motion",
+    "title": {
+      "en": "Uniform Circular Motion and Rotating Frames",
+      "zh": "Uniform Circular Motion and Rotating Frames"
+    },
+    "durationMinutes": 75,
+    "diagnosticPlan": [
+      {
+        "en": "Ask whether constant speed always means zero acceleration.",
+        "zh": "Ask whether constant speed always means zero acceleration."
+      },
+      {
+        "en": "Describe a turning car from inside and outside.",
+        "zh": "Describe a turning car from inside and outside."
+      },
+      {
+        "en": "Check mass, weight, normal force, and net force.",
+        "zh": "Check mass, weight, normal force, and net force."
+      }
+    ],
+    "openingQuestions": [
+      {
+        "en": "What does a passenger feel when a car turns sharply?",
+        "zh": "What does a passenger feel when a car turns sharply?"
+      },
+      {
+        "en": "If a ball on a string is released, what path does it take?",
+        "zh": "If a ball on a string is released, what path does it take?"
+      },
+      {
+        "en": "Can a space station create gravity by spinning?",
+        "zh": "Can a space station create gravity by spinning?"
+      }
+    ],
+    "boardWritingSequence": [
+      {
+        "en": "1. Frame of reference: inertial or non-inertial",
+        "zh": "1. Frame of reference: inertial or non-inertial"
+      },
+      {
+        "en": "2. Uniform circular motion: velocity changes direction",
+        "zh": "2. Uniform circular motion: velocity changes direction"
+      },
+      {
+        "en": "3. a_c = v^2/r and v = 2 pi r/T",
+        "zh": "3. a_c = v^2/r and v = 2 pi r/T"
+      },
+      {
+        "en": "4. Centripetal force is Sigma F_radial",
+        "zh": "4. Centripetal force is Sigma F_radial"
+      },
+      {
+        "en": "5. Rotating frames: centrifugal and Coriolis are fictitious",
+        "zh": "5. Rotating frames: centrifugal and Coriolis are fictitious"
+      },
+      {
+        "en": "6. Applications: coaster loops and artificial gravity",
+        "zh": "6. Applications: coaster loops and artificial gravity"
+      }
+    ],
+    "teacherDialogue": [
+      {
+        "teacherMove": {
+          "en": "Start with bus and turning-car experiences.",
+          "zh": "Start with bus and turning-car experiences."
+        },
+        "studentGoal": {
+          "en": "Students connect sensations to frame choice.",
+          "zh": "Students connect sensations to frame choice."
+        }
+      },
+      {
+        "teacherMove": {
+          "en": "Draw tangent velocity arrows around a circle.",
+          "zh": "Draw tangent velocity arrows around a circle."
+        },
+        "studentGoal": {
+          "en": "Students see direction change as acceleration.",
+          "zh": "Students see direction change as acceleration."
+        }
+      },
+      {
+        "teacherMove": {
+          "en": "Build the force equation from Newtons second law.",
+          "zh": "Build the force equation from Newtons second law."
+        },
+        "studentGoal": {
+          "en": "Students treat circular motion as dynamics.",
+          "zh": "Students treat circular motion as dynamics."
+        }
+      },
+      {
+        "teacherMove": {
+          "en": "Compare ground-frame and rotating-frame explanations.",
+          "zh": "Compare ground-frame and rotating-frame explanations."
+        },
+        "studentGoal": {
+          "en": "Students separate real forces from apparent forces.",
+          "zh": "Students separate real forces from apparent forces."
+        }
+      }
+    ],
+    "studentCheckpoints": [
+      {
+        "lookFor": {
+          "en": "Students point a_c inward on diagrams.",
+          "zh": "Students point a_c inward on diagrams."
+        },
+        "teachingPoint": {
+          "en": "Velocity tangent, acceleration inward.",
+          "zh": "Velocity tangent, acceleration inward."
+        }
+      },
+      {
+        "lookFor": {
+          "en": "Students name the real force providing F_c.",
+          "zh": "Students name the real force providing F_c."
+        },
+        "teachingPoint": {
+          "en": "Centripetal force is net radial force.",
+          "zh": "Centripetal force is net radial force."
+        }
+      },
+      {
+        "lookFor": {
+          "en": "Students explain apparent weight at top and bottom of a loop.",
+          "zh": "Students explain apparent weight at top and bottom of a loop."
+        },
+        "teachingPoint": {
+          "en": "Normal force is the felt support force.",
+          "zh": "Normal force is the felt support force."
+        }
+      }
+    ],
+    "exampleProblems": [
+      {
+        "problem": {
+          "en": "A 900 kg car takes a 35 m radius curve at 14 m/s. What inward force is required?",
+          "zh": "A 900 kg car takes a 35 m radius curve at 14 m/s. What inward force is required?"
+        },
+        "solutionStrategy": {
+          "en": "Use F_c = m v^2/r.",
+          "zh": "Use F_c = m v^2/r."
+        },
+        "answer": {
+          "en": "5.0e3 N inward.",
+          "zh": "5.0e3 N inward."
+        }
+      },
+      {
+        "problem": {
+          "en": "A rotating habitat radius 55 m needs a_c = 9.8 m/s^2. Find rim speed.",
+          "zh": "A rotating habitat radius 55 m needs a_c = 9.8 m/s^2. Find rim speed."
+        },
+        "solutionStrategy": {
+          "en": "Use v = sqrt(a_c r).",
+          "zh": "Use v = sqrt(a_c r)."
+        },
+        "answer": {
+          "en": "23 m/s approximately.",
+          "zh": "23 m/s approximately."
+        }
+      }
+    ],
+    "exitTicket": [
+      {
+        "en": "Explain why an object in uniform circular motion accelerates.",
+        "zh": "Explain why an object in uniform circular motion accelerates."
+      },
+      {
+        "en": "Name one real force that can provide centripetal force.",
+        "zh": "Name one real force that can provide centripetal force."
+      },
+      {
+        "en": "Describe centrifugal force in one accurate sentence.",
+        "zh": "Describe centrifugal force in one accurate sentence."
+      }
+    ],
+    "homework": [
+      {
+        "en": "Complete period-to-acceleration, force-in-a-turn, and top-of-loop practice.",
+        "zh": "Complete period-to-acceleration, force-in-a-turn, and top-of-loop practice."
+      },
+      {
+        "en": "Write why clothoid loops are safer than circular loops.",
+        "zh": "Write why clothoid loops are safer than circular loops."
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "id": "PHY-UCM-001",
+      "title": {
+        "en": "Frame of Reference",
+        "zh": "Frame of Reference"
+      },
+      "shortDefinition": {
+        "en": "The coordinate system or observer viewpoint used to describe motion.",
+        "zh": "The coordinate system or observer viewpoint used to describe motion."
+      },
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-UCM-002",
+        "PHY-UCM-003"
+      ],
+      "chapterSection": {
+        "en": "3.1",
+        "zh": "3.1"
+      },
+      "category": {
+        "en": "conceptual-tool",
+        "zh": "conceptual-tool"
+      },
+      "teachingNote": {
+        "en": "Name the observer before interpreting motion.",
+        "zh": "Name the observer before interpreting motion."
+      }
+    },
+    {
+      "id": "PHY-UCM-002",
+      "title": {
+        "en": "Inertial Frame",
+        "zh": "Inertial Frame"
+      },
+      "shortDefinition": {
+        "en": "A frame at rest or moving with constant velocity where Newtons first law holds.",
+        "zh": "A frame at rest or moving with constant velocity where Newtons first law holds."
+      },
+      "dependsOn": [
+        "PHY-UCM-001"
+      ],
+      "usedBy": [
+        "PHY-UCM-003",
+        "PHY-UCM-005"
+      ],
+      "chapterSection": {
+        "en": "3.1",
+        "zh": "3.1"
+      },
+      "category": {
+        "en": "reference-frame",
+        "zh": "reference-frame"
+      },
+      "teachingNote": {
+        "en": "Constant velocity is inertial; acceleration is the issue.",
+        "zh": "Constant velocity is inertial; acceleration is the issue."
+      }
+    },
+    {
+      "id": "PHY-UCM-003",
+      "title": {
+        "en": "Non-Inertial Frame",
+        "zh": "Non-Inertial Frame"
+      },
+      "shortDefinition": {
+        "en": "An accelerating frame where motion may appear to require fictitious forces.",
+        "zh": "An accelerating frame where motion may appear to require fictitious forces."
+      },
+      "dependsOn": [
+        "PHY-UCM-001",
+        "PHY-UCM-002"
+      ],
+      "usedBy": [
+        "PHY-UCM-004",
+        "PHY-UCM-010",
+        "PHY-UCM-011"
+      ],
+      "chapterSection": {
+        "en": "3.1, 3.4",
+        "zh": "3.1, 3.4"
+      },
+      "category": {
+        "en": "reference-frame",
+        "zh": "reference-frame"
+      },
+      "teachingNote": {
+        "en": "Connect buses, elevators, and rotating rides.",
+        "zh": "Connect buses, elevators, and rotating rides."
+      }
+    },
+    {
+      "id": "PHY-UCM-004",
+      "title": {
+        "en": "Fictitious Force",
+        "zh": "Fictitious Force"
+      },
+      "shortDefinition": {
+        "en": "An apparent force introduced in a non-inertial frame.",
+        "zh": "An apparent force introduced in a non-inertial frame."
+      },
+      "dependsOn": [
+        "PHY-UCM-003"
+      ],
+      "usedBy": [
+        "PHY-UCM-010",
+        "PHY-UCM-011"
+      ],
+      "chapterSection": {
+        "en": "3.1, 3.4",
+        "zh": "3.1, 3.4"
+      },
+      "category": {
+        "en": "conceptual-tool",
+        "zh": "conceptual-tool"
+      },
+      "teachingNote": {
+        "en": "The sensation can be real even when no interaction force causes it.",
+        "zh": "The sensation can be real even when no interaction force causes it."
+      }
+    },
+    {
+      "id": "PHY-UCM-005",
+      "title": {
+        "en": "Uniform Circular Motion",
+        "zh": "Uniform Circular Motion"
+      },
+      "shortDefinition": {
+        "en": "Motion at constant speed around a circular path.",
+        "zh": "Motion at constant speed around a circular path."
+      },
+      "dependsOn": [
+        "PHY-UCM-002"
+      ],
+      "usedBy": [
+        "PHY-UCM-006",
+        "PHY-UCM-008"
+      ],
+      "chapterSection": {
+        "en": "3.2",
+        "zh": "3.2"
+      },
+      "category": {
+        "en": "motion",
+        "zh": "motion"
+      },
+      "teachingNote": {
+        "en": "Constant speed is not constant velocity.",
+        "zh": "Constant speed is not constant velocity."
+      }
+    },
+    {
+      "id": "PHY-UCM-006",
+      "title": {
+        "en": "Centripetal Acceleration",
+        "zh": "Centripetal Acceleration"
+      },
+      "shortDefinition": {
+        "en": "Acceleration directed toward the centre of a circular path.",
+        "zh": "Acceleration directed toward the centre of a circular path."
+      },
+      "dependsOn": [
+        "PHY-UCM-005"
+      ],
+      "usedBy": [
+        "PHY-UCM-008",
+        "PHY-UCM-014"
+      ],
+      "chapterSection": {
+        "en": "3.2",
+        "zh": "3.2"
+      },
+      "category": {
+        "en": "kinematics",
+        "zh": "kinematics"
+      },
+      "teachingNote": {
+        "en": "Velocity arrows show why inward acceleration exists.",
+        "zh": "Velocity arrows show why inward acceleration exists."
+      }
+    },
+    {
+      "id": "PHY-UCM-007",
+      "title": {
+        "en": "Period and Frequency",
+        "zh": "Period and Frequency"
+      },
+      "shortDefinition": {
+        "en": "Period is time per cycle; frequency is cycles per second.",
+        "zh": "Period is time per cycle; frequency is cycles per second."
+      },
+      "dependsOn": [
+        "PHY-UCM-005"
+      ],
+      "usedBy": [
+        "PHY-UCM-006",
+        "PHY-UCM-008"
+      ],
+      "chapterSection": {
+        "en": "3.2",
+        "zh": "3.2"
+      },
+      "category": {
+        "en": "measurement",
+        "zh": "measurement"
+      },
+      "teachingNote": {
+        "en": "Convert rpm to hertz before substituting.",
+        "zh": "Convert rpm to hertz before substituting."
+      }
+    },
+    {
+      "id": "PHY-UCM-008",
+      "title": {
+        "en": "Centripetal Force",
+        "zh": "Centripetal Force"
+      },
+      "shortDefinition": {
+        "en": "The net inward force required to produce centripetal acceleration.",
+        "zh": "The net inward force required to produce centripetal acceleration."
+      },
+      "dependsOn": [
+        "PHY-UCM-006"
+      ],
+      "usedBy": [
+        "PHY-UCM-009",
+        "PHY-UCM-014"
+      ],
+      "chapterSection": {
+        "en": "3.3",
+        "zh": "3.3"
+      },
+      "category": {
+        "en": "dynamics",
+        "zh": "dynamics"
+      },
+      "teachingNote": {
+        "en": "It is a role played by real forces, not a separate force type.",
+        "zh": "It is a role played by real forces, not a separate force type."
+      }
+    },
+    {
+      "id": "PHY-UCM-009",
+      "title": {
+        "en": "Apparent Weight",
+        "zh": "Apparent Weight"
+      },
+      "shortDefinition": {
+        "en": "The support force a person feels, often measured by a scale or seat.",
+        "zh": "The support force a person feels, often measured by a scale or seat."
+      },
+      "dependsOn": [
+        "PHY-UCM-008"
+      ],
+      "usedBy": [
+        "PHY-UCM-014"
+      ],
+      "chapterSection": {
+        "en": "3.3, 3.5",
+        "zh": "3.3, 3.5"
+      },
+      "category": {
+        "en": "application",
+        "zh": "application"
+      },
+      "teachingNote": {
+        "en": "Separate gravitational weight from normal force.",
+        "zh": "Separate gravitational weight from normal force."
+      }
+    },
+    {
+      "id": "PHY-UCM-010",
+      "title": {
+        "en": "Centrifugal Force",
+        "zh": "Centrifugal Force"
+      },
+      "shortDefinition": {
+        "en": "The outward fictitious force used in a rotating frame.",
+        "zh": "The outward fictitious force used in a rotating frame."
+      },
+      "dependsOn": [
+        "PHY-UCM-003",
+        "PHY-UCM-004"
+      ],
+      "usedBy": [
+        "PHY-UCM-012"
+      ],
+      "chapterSection": {
+        "en": "3.4",
+        "zh": "3.4"
+      },
+      "category": {
+        "en": "fictitious-force",
+        "zh": "fictitious-force"
+      },
+      "teachingNote": {
+        "en": "Compare ground-frame inward force with rider-frame outward apparent force.",
+        "zh": "Compare ground-frame inward force with rider-frame outward apparent force."
+      }
+    },
+    {
+      "id": "PHY-UCM-011",
+      "title": {
+        "en": "Coriolis Force",
+        "zh": "Coriolis Force"
+      },
+      "shortDefinition": {
+        "en": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways.",
+        "zh": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways."
+      },
+      "dependsOn": [
+        "PHY-UCM-003",
+        "PHY-UCM-004"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "3.4",
+        "zh": "3.4"
+      },
+      "category": {
+        "en": "fictitious-force",
+        "zh": "fictitious-force"
+      },
+      "teachingNote": {
+        "en": "Use rotating platforms and Earth examples.",
+        "zh": "Use rotating platforms and Earth examples."
+      }
+    },
+    {
+      "id": "PHY-UCM-012",
+      "title": {
+        "en": "Artificial Gravity",
+        "zh": "Artificial Gravity"
+      },
+      "shortDefinition": {
+        "en": "A simulated weight-like effect created by rotation and contact forces.",
+        "zh": "A simulated weight-like effect created by rotation and contact forces."
+      },
+      "dependsOn": [
+        "PHY-UCM-010"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "3.4",
+        "zh": "3.4"
+      },
+      "category": {
+        "en": "technology-application",
+        "zh": "technology-application"
+      },
+      "teachingNote": {
+        "en": "Rotation simulates weight; it does not create gravitational attraction.",
+        "zh": "Rotation simulates weight; it does not create gravitational attraction."
+      }
+    },
+    {
+      "id": "PHY-UCM-013",
+      "title": {
+        "en": "Rotating Frames",
+        "zh": "Rotating Frames"
+      },
+      "shortDefinition": {
+        "en": "Reference frames that rotate and are therefore non-inertial.",
+        "zh": "Reference frames that rotate and are therefore non-inertial."
+      },
+      "dependsOn": [
+        "PHY-UCM-003"
+      ],
+      "usedBy": [
+        "PHY-UCM-010",
+        "PHY-UCM-011",
+        "PHY-UCM-012"
+      ],
+      "chapterSection": {
+        "en": "3.4",
+        "zh": "3.4"
+      },
+      "category": {
+        "en": "reference-frame",
+        "zh": "reference-frame"
+      },
+      "teachingNote": {
+        "en": "A rotating observer needs apparent forces.",
+        "zh": "A rotating observer needs apparent forces."
+      }
+    },
+    {
+      "id": "PHY-UCM-014",
+      "title": {
+        "en": "Roller Coaster Circular Motion",
+        "zh": "Roller Coaster Circular Motion"
+      },
+      "shortDefinition": {
+        "en": "An application using centripetal force, normal force, speed, and radius.",
+        "zh": "An application using centripetal force, normal force, speed, and radius."
+      },
+      "dependsOn": [
+        "PHY-UCM-006",
+        "PHY-UCM-008",
+        "PHY-UCM-009"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "3.5",
+        "zh": "3.5"
+      },
+      "category": {
+        "en": "application",
+        "zh": "application"
+      },
+      "teachingNote": {
+        "en": "Clothoid loops manage required speed and apparent weight.",
+        "zh": "Clothoid loops manage required speed and apparent weight."
+      }
+    }
+  ],
+  "dependencyGraph": {
+    "nodes": [
+      {
+        "id": "PHY-UCM-001",
+        "label": {
+          "en": "Frame of Reference",
+          "zh": "Frame of Reference"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-002",
+        "label": {
+          "en": "Inertial Frame",
+          "zh": "Inertial Frame"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-003",
+        "label": {
+          "en": "Non-Inertial Frame",
+          "zh": "Non-Inertial Frame"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-004",
+        "label": {
+          "en": "Fictitious Force",
+          "zh": "Fictitious Force"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-005",
+        "label": {
+          "en": "Uniform Circular Motion",
+          "zh": "Uniform Circular Motion"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-006",
+        "label": {
+          "en": "Centripetal Acceleration",
+          "zh": "Centripetal Acceleration"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-007",
+        "label": {
+          "en": "Period and Frequency",
+          "zh": "Period and Frequency"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-008",
+        "label": {
+          "en": "Centripetal Force",
+          "zh": "Centripetal Force"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-009",
+        "label": {
+          "en": "Apparent Weight",
+          "zh": "Apparent Weight"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-010",
+        "label": {
+          "en": "Centrifugal Force",
+          "zh": "Centrifugal Force"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-011",
+        "label": {
+          "en": "Coriolis Force",
+          "zh": "Coriolis Force"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-012",
+        "label": {
+          "en": "Artificial Gravity",
+          "zh": "Artificial Gravity"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-013",
+        "label": {
+          "en": "Rotating Frames",
+          "zh": "Rotating Frames"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-UCM-014",
+        "label": {
+          "en": "Roller Coaster Circular Motion",
+          "zh": "Roller Coaster Circular Motion"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "PHY-UCM-001",
+        "to": "PHY-UCM-002",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-002",
+        "to": "PHY-UCM-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-003",
+        "to": "PHY-UCM-004",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-005",
+        "to": "PHY-UCM-006",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-005",
+        "to": "PHY-UCM-007",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-006",
+        "to": "PHY-UCM-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-007",
+        "to": "PHY-UCM-008",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-008",
+        "to": "PHY-UCM-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-003",
+        "to": "PHY-UCM-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-013",
+        "to": "PHY-UCM-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-013",
+        "to": "PHY-UCM-011",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-010",
+        "to": "PHY-UCM-012",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-008",
+        "to": "PHY-UCM-014",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-UCM-009",
+        "to": "PHY-UCM-014",
+        "relationship": "supports"
+      }
+    ]
+  },
+  "schemaVersion": "3.0-multilingual",
+  "languages": {
+    "defaultMode": "bilingual",
+    "supported": [
+      "en",
+      "zh"
+    ]
+  }
+}

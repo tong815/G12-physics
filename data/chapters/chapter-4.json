@@ -1,0 +1,4369 @@
+{
+  "chapterId": "chapter-4",
+  "chapterTitle": {
+    "en": "Work and Energy",
+    "zh": "Work and Energy"
+  },
+  "sourceScope": [
+    {
+      "en": "4.1 Work Done by a Constant Force",
+      "zh": "4.1 Work Done by a Constant Force"
+    },
+    {
+      "en": "4.2 Kinetic Energy and the Work-Energy Theorem",
+      "zh": "4.2 Kinetic Energy and the Work-Energy Theorem"
+    },
+    {
+      "en": "4.3 Gravitational Potential Energy",
+      "zh": "4.3 Gravitational Potential Energy"
+    },
+    {
+      "en": "4.4 Explore an Issue in Energy Generation",
+      "zh": "4.4 Explore an Issue in Energy Generation"
+    },
+    {
+      "en": "4.5 The Law of Conservation of Energy",
+      "zh": "4.5 The Law of Conservation of Energy"
+    },
+    {
+      "en": "4.6 Elastic Potential Energy and Simple Harmonic Motion",
+      "zh": "4.6 Elastic Potential Energy and Simple Harmonic Motion"
+    },
+    {
+      "en": "4.7 Springs and Conservation of Energy",
+      "zh": "4.7 Springs and Conservation of Energy"
+    },
+    {
+      "en": "Chapter 4 Summary",
+      "zh": "Chapter 4 Summary"
+    }
+  ],
+  "bigQuestion": {
+    "en": "How does energy help us analyze motion, systems, and technology?",
+    "zh": "How does energy help us analyze motion, systems, and technology?"
+  },
+  "course": {
+    "code": "SPH4U",
+    "title": {
+      "en": "Physics 12",
+      "zh": "Physics 12"
+    },
+    "unit": {
+      "en": "Work, Energy, and Mechanical Systems",
+      "zh": "Work, Energy, and Mechanical Systems"
+    }
+  },
+  "teachingPhilosophy": [
+    {
+      "en": "Use work as energy transfer, not just a formula.",
+      "zh": "Use work as energy transfer, not just a formula."
+    },
+    {
+      "en": "Make system boundaries explicit before conservation.",
+      "zh": "Make system boundaries explicit before conservation."
+    },
+    {
+      "en": "Use energy bar charts for kinetic, gravitational, and elastic forms.",
+      "zh": "Use energy bar charts for kinetic, gravitational, and elastic forms."
+    },
+    {
+      "en": "Connect power and energy to hydroelectricity, vehicles, and springs.",
+      "zh": "Connect power and energy to hydroelectricity, vehicles, and springs."
+    }
+  ],
+  "knowledgeTree": [
+    {
+      "en": "Work",
+      "zh": "Work"
+    },
+    {
+      "en": "Energy Transfer",
+      "zh": "Energy Transfer"
+    },
+    {
+      "en": "Kinetic Energy",
+      "zh": "Kinetic Energy"
+    },
+    {
+      "en": "Potential Energy",
+      "zh": "Potential Energy"
+    },
+    {
+      "en": "Conservation of Energy",
+      "zh": "Conservation of Energy"
+    },
+    {
+      "en": "Power",
+      "zh": "Power"
+    },
+    {
+      "en": "Hookes Law",
+      "zh": "Hookes Law"
+    },
+    {
+      "en": "Elastic Energy",
+      "zh": "Elastic Energy"
+    },
+    {
+      "en": "Oscillation",
+      "zh": "Oscillation"
+    },
+    {
+      "en": "Damping",
+      "zh": "Damping"
+    }
+  ],
+  "keyConcepts": [
+    {
+      "id": "PHY-ENE-001",
+      "title": {
+        "en": "Work by a Constant Force",
+        "zh": "Work by a Constant Force"
+      },
+      "shortDefinition": {
+        "en": "Energy transfer calculated from the force component along displacement.",
+        "zh": "Energy transfer calculated from the force component along displacement."
+      }
+    },
+    {
+      "id": "PHY-ENE-002",
+      "title": {
+        "en": "Joule",
+        "zh": "Joule"
+      },
+      "shortDefinition": {
+        "en": "The SI unit shared by work and energy.",
+        "zh": "The SI unit shared by work and energy."
+      }
+    },
+    {
+      "id": "PHY-ENE-003",
+      "title": {
+        "en": "Positive, Negative, and Zero Work",
+        "zh": "Positive, Negative, and Zero Work"
+      },
+      "shortDefinition": {
+        "en": "The sign of work depends on the angle between force and displacement.",
+        "zh": "The sign of work depends on the angle between force and displacement."
+      }
+    },
+    {
+      "id": "PHY-ENE-004",
+      "title": {
+        "en": "Kinetic Energy",
+        "zh": "Kinetic Energy"
+      },
+      "shortDefinition": {
+        "en": "Energy due to motion, proportional to mass and speed squared.",
+        "zh": "Energy due to motion, proportional to mass and speed squared."
+      }
+    },
+    {
+      "id": "PHY-ENE-005",
+      "title": {
+        "en": "Work-Energy Theorem",
+        "zh": "Work-Energy Theorem"
+      },
+      "shortDefinition": {
+        "en": "The net work done on an object equals its change in kinetic energy.",
+        "zh": "The net work done on an object equals its change in kinetic energy."
+      }
+    },
+    {
+      "id": "PHY-ENE-006",
+      "title": {
+        "en": "Gravitational Potential Energy",
+        "zh": "Gravitational Potential Energy"
+      },
+      "shortDefinition": {
+        "en": "Stored energy associated with height in the Earth-object system.",
+        "zh": "Stored energy associated with height in the Earth-object system."
+      }
+    },
+    {
+      "id": "PHY-ENE-007",
+      "title": {
+        "en": "Power",
+        "zh": "Power"
+      },
+      "shortDefinition": {
+        "en": "Rate of doing work or transferring energy.",
+        "zh": "Rate of doing work or transferring energy."
+      }
+    },
+    {
+      "id": "PHY-ENE-008",
+      "title": {
+        "en": "Conservation of Energy",
+        "zh": "Conservation of Energy"
+      },
+      "shortDefinition": {
+        "en": "Energy changes form but is not created or destroyed.",
+        "zh": "Energy changes form but is not created or destroyed."
+      }
+    },
+    {
+      "id": "PHY-ENE-009",
+      "title": {
+        "en": "Mechanical Energy",
+        "zh": "Mechanical Energy"
+      },
+      "shortDefinition": {
+        "en": "The sum of kinetic and potential energies in a mechanical system.",
+        "zh": "The sum of kinetic and potential energies in a mechanical system."
+      }
+    },
+    {
+      "id": "PHY-ENE-010",
+      "title": {
+        "en": "Isolated and Open Systems",
+        "zh": "Isolated and Open Systems"
+      },
+      "shortDefinition": {
+        "en": "System boundaries determine whether energy is conserved within the chosen system.",
+        "zh": "System boundaries determine whether energy is conserved within the chosen system."
+      }
+    },
+    {
+      "id": "PHY-ENE-011",
+      "title": {
+        "en": "Hookes Law",
+        "zh": "Hookes Law"
+      },
+      "shortDefinition": {
+        "en": "Ideal spring force is proportional to displacement and opposite its direction.",
+        "zh": "Ideal spring force is proportional to displacement and opposite its direction."
+      }
+    },
+    {
+      "id": "PHY-ENE-012",
+      "title": {
+        "en": "Spring Constant",
+        "zh": "Spring Constant"
+      },
+      "shortDefinition": {
+        "en": "A stiffness value k measured in N/m.",
+        "zh": "A stiffness value k measured in N/m."
+      }
+    },
+    {
+      "id": "PHY-ENE-013",
+      "title": {
+        "en": "Elastic Potential Energy",
+        "zh": "Elastic Potential Energy"
+      },
+      "shortDefinition": {
+        "en": "Energy stored in a stretched or compressed elastic object.",
+        "zh": "Energy stored in a stretched or compressed elastic object."
+      }
+    },
+    {
+      "id": "PHY-ENE-014",
+      "title": {
+        "en": "Springs and Conservation of Energy",
+        "zh": "Springs and Conservation of Energy"
+      },
+      "shortDefinition": {
+        "en": "Mechanical energy can transform among kinetic, gravitational, and elastic forms.",
+        "zh": "Mechanical energy can transform among kinetic, gravitational, and elastic forms."
+      }
+    },
+    {
+      "id": "PHY-ENE-015",
+      "title": {
+        "en": "Simple and Damped Harmonic Motion",
+        "zh": "Simple and Damped Harmonic Motion"
+      },
+      "shortDefinition": {
+        "en": "Oscillation from a restoring force, with damping when energy is dissipated.",
+        "zh": "Oscillation from a restoring force, with damping when energy is dissipated."
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": {
+        "en": "Work",
+        "zh": "Work"
+      },
+      "meaning": {
+        "en": "Energy transferred by a force acting through a displacement.",
+        "zh": "Energy transferred by a force acting through a displacement."
+      }
+    },
+    {
+      "term": {
+        "en": "Joule",
+        "zh": "Joule"
+      },
+      "meaning": {
+        "en": "The SI unit of work and energy; 1 J = 1 N m.",
+        "zh": "The SI unit of work and energy; 1 J = 1 N m."
+      }
+    },
+    {
+      "term": {
+        "en": "Positive work",
+        "zh": "Positive work"
+      },
+      "meaning": {
+        "en": "Work that increases energy when force has a component with displacement.",
+        "zh": "Work that increases energy when force has a component with displacement."
+      }
+    },
+    {
+      "term": {
+        "en": "Negative work",
+        "zh": "Negative work"
+      },
+      "meaning": {
+        "en": "Work that removes energy when force has a component opposite displacement.",
+        "zh": "Work that removes energy when force has a component opposite displacement."
+      }
+    },
+    {
+      "term": {
+        "en": "Zero work",
+        "zh": "Zero work"
+      },
+      "meaning": {
+        "en": "Work equal to zero when there is no displacement or no force component along displacement.",
+        "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+      }
+    },
+    {
+      "term": {
+        "en": "Kinetic energy",
+        "zh": "Kinetic energy"
+      },
+      "meaning": {
+        "en": "Energy an object has because of motion.",
+        "zh": "Energy an object has because of motion."
+      }
+    },
+    {
+      "term": {
+        "en": "Work-energy theorem",
+        "zh": "Work-energy theorem"
+      },
+      "meaning": {
+        "en": "The net work done on an object equals its change in kinetic energy.",
+        "zh": "The net work done on an object equals its change in kinetic energy."
+      }
+    },
+    {
+      "term": {
+        "en": "Potential energy",
+        "zh": "Potential energy"
+      },
+      "meaning": {
+        "en": "Stored energy that can be converted into another form.",
+        "zh": "Stored energy that can be converted into another form."
+      }
+    },
+    {
+      "term": {
+        "en": "Gravitational potential energy",
+        "zh": "Gravitational potential energy"
+      },
+      "meaning": {
+        "en": "Energy associated with height in a gravitational field near Earth.",
+        "zh": "Energy associated with height in a gravitational field near Earth."
+      }
+    },
+    {
+      "term": {
+        "en": "Mechanical energy",
+        "zh": "Mechanical energy"
+      },
+      "meaning": {
+        "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
+        "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+      }
+    },
+    {
+      "term": {
+        "en": "Isolated system",
+        "zh": "Isolated system"
+      },
+      "meaning": {
+        "en": "A system with no energy transfer across its boundary.",
+        "zh": "A system with no energy transfer across its boundary."
+      }
+    },
+    {
+      "term": {
+        "en": "Open system",
+        "zh": "Open system"
+      },
+      "meaning": {
+        "en": "A system that exchanges energy with its surroundings.",
+        "zh": "A system that exchanges energy with its surroundings."
+      }
+    },
+    {
+      "term": {
+        "en": "Power",
+        "zh": "Power"
+      },
+      "meaning": {
+        "en": "The rate at which work is done or energy is transferred.",
+        "zh": "The rate at which work is done or energy is transferred."
+      }
+    },
+    {
+      "term": {
+        "en": "Hookes law",
+        "zh": "Hookes law"
+      },
+      "meaning": {
+        "en": "The spring force is proportional to displacement and opposite in direction.",
+        "zh": "The spring force is proportional to displacement and opposite in direction."
+      }
+    },
+    {
+      "term": {
+        "en": "Spring constant",
+        "zh": "Spring constant"
+      },
+      "meaning": {
+        "en": "A measure of spring stiffness.",
+        "zh": "A measure of spring stiffness."
+      }
+    },
+    {
+      "term": {
+        "en": "Elastic potential energy",
+        "zh": "Elastic potential energy"
+      },
+      "meaning": {
+        "en": "Energy stored when an elastic object is stretched or compressed.",
+        "zh": "Energy stored when an elastic object is stretched or compressed."
+      }
+    },
+    {
+      "term": {
+        "en": "Simple harmonic motion",
+        "zh": "Simple harmonic motion"
+      },
+      "meaning": {
+        "en": "Repeating motion caused by a restoring force proportional to displacement.",
+        "zh": "Repeating motion caused by a restoring force proportional to displacement."
+      }
+    },
+    {
+      "term": {
+        "en": "Damped harmonic motion",
+        "zh": "Damped harmonic motion"
+      },
+      "meaning": {
+        "en": "Oscillation that loses mechanical energy over time.",
+        "zh": "Oscillation that loses mechanical energy over time."
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "4.1",
+      "title": {
+        "en": "Work Done by a Constant Force",
+        "zh": "Work Done by a Constant Force"
+      },
+      "summary": {
+        "en": "Students define work as energy transfer by a force through displacement and classify positive, negative, and zero work.",
+        "zh": "Students define work as energy transfer by a force through displacement and classify positive, negative, and zero work."
+      },
+      "coreIdeas": [
+        {
+          "en": "work",
+          "zh": "work"
+        },
+        {
+          "en": "force component",
+          "zh": "force component"
+        },
+        {
+          "en": "displacement",
+          "zh": "displacement"
+        },
+        {
+          "en": "joule",
+          "zh": "joule"
+        },
+        {
+          "en": "positive work",
+          "zh": "positive work"
+        },
+        {
+          "en": "negative work",
+          "zh": "negative work"
+        },
+        {
+          "en": "zero work",
+          "zh": "zero work"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-001",
+          "zh": "PHY-ENE-001"
+        },
+        {
+          "en": "PHY-ENE-002",
+          "zh": "PHY-ENE-002"
+        },
+        {
+          "en": "PHY-ENE-003",
+          "zh": "PHY-ENE-003"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "work",
+          "zh": "work"
+        },
+        {
+          "en": "force component",
+          "zh": "force component"
+        },
+        {
+          "en": "displacement",
+          "zh": "displacement"
+        },
+        {
+          "en": "joule",
+          "zh": "joule"
+        },
+        {
+          "en": "positive work",
+          "zh": "positive work"
+        },
+        {
+          "en": "negative work",
+          "zh": "negative work"
+        },
+        {
+          "en": "zero work",
+          "zh": "zero work"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Work",
+            "zh": "Work"
+          },
+          "meaning": {
+            "en": "Energy transferred by a force acting through a displacement.",
+            "zh": "Energy transferred by a force acting through a displacement."
+          }
+        },
+        {
+          "term": {
+            "en": "Joule",
+            "zh": "Joule"
+          },
+          "meaning": {
+            "en": "The SI unit of work and energy; 1 J = 1 N m.",
+            "zh": "The SI unit of work and energy; 1 J = 1 N m."
+          }
+        },
+        {
+          "term": {
+            "en": "Positive work",
+            "zh": "Positive work"
+          },
+          "meaning": {
+            "en": "Work that increases energy when force has a component with displacement.",
+            "zh": "Work that increases energy when force has a component with displacement."
+          }
+        },
+        {
+          "term": {
+            "en": "Negative work",
+            "zh": "Negative work"
+          },
+          "meaning": {
+            "en": "Work that removes energy when force has a component opposite displacement.",
+            "zh": "Work that removes energy when force has a component opposite displacement."
+          }
+        },
+        {
+          "term": {
+            "en": "Zero work",
+            "zh": "Zero work"
+          },
+          "meaning": {
+            "en": "Work equal to zero when there is no displacement or no force component along displacement.",
+            "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "W = F d cos theta",
+          "meaning": {
+            "en": "Work by a constant force.",
+            "zh": "Work by a constant force."
+          },
+          "whenToUse": {
+            "en": "Use when force and displacement are at an angle.",
+            "zh": "Use when force and displacement are at an angle."
+          },
+          "use": {
+            "en": "Use when force and displacement are at an angle.",
+            "zh": "Use when force and displacement are at an angle."
+          }
+        },
+        {
+          "formula": "1 J = 1 N m",
+          "meaning": {
+            "en": "Unit relationship for work and energy.",
+            "zh": "Unit relationship for work and energy."
+          },
+          "whenToUse": {
+            "en": "Use to check units.",
+            "zh": "Use to check units."
+          },
+          "use": {
+            "en": "Use to check units.",
+            "zh": "Use to check units."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Only the component of force parallel to displacement does work.",
+          "zh": "Only the component of force parallel to displacement does work."
+        },
+        {
+          "en": "Work is a scalar, but it can be positive, negative, or zero.",
+          "zh": "Work is a scalar, but it can be positive, negative, or zero."
+        },
+        {
+          "en": "A force perpendicular to motion does zero work.",
+          "zh": "A force perpendicular to motion does zero work."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Effort always means physics work.",
+            "zh": "Effort always means physics work."
+          },
+          "correction": {
+            "en": "Physics work requires force and displacement with a parallel component.",
+            "zh": "Physics work requires force and displacement with a parallel component."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Forgetting the angle.",
+            "zh": "Forgetting the angle."
+          },
+          "correction": {
+            "en": "Use cos theta to keep only the parallel component.",
+            "zh": "Use cos theta to keep only the parallel component."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Perpendicular forces do work.",
+            "zh": "Perpendicular forces do work."
+          },
+          "correction": {
+            "en": "At 90 degrees, cos theta = 0.",
+            "zh": "At 90 degrees, cos theta = 0."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A student pushes a mower with 48 N over 7.5 m at 32 degrees. Find the work.",
+            "zh": "A student pushes a mower with 48 N over 7.5 m at 32 degrees. Find the work."
+          },
+          "solutionStrategy": {
+            "en": "Use W = Fd cos theta.",
+            "zh": "Use W = Fd cos theta."
+          },
+          "answer": {
+            "en": "W = 3.1e2 J.",
+            "zh": "W = 3.1e2 J."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Find work by a 20 N force over 3.0 m when theta = 0 degrees.",
+          "zh": "Find work by a 20 N force over 3.0 m when theta = 0 degrees."
+        },
+        {
+          "en": "A person carries a 30 N bag horizontally for 5.0 m. What work does the upward hand force do?",
+          "zh": "A person carries a 30 N bag horizontally for 5.0 m. What work does the upward hand force do?"
+        },
+        {
+          "en": "Describe a case where friction does negative work.",
+          "zh": "Describe a case where friction does negative work."
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": {
+        "en": "Kinetic Energy and the Work-Energy Theorem",
+        "zh": "Kinetic Energy and the Work-Energy Theorem"
+      },
+      "summary": {
+        "en": "Students calculate kinetic energy and use net work to predict changes in speed.",
+        "zh": "Students calculate kinetic energy and use net work to predict changes in speed."
+      },
+      "coreIdeas": [
+        {
+          "en": "kinetic energy",
+          "zh": "kinetic energy"
+        },
+        {
+          "en": "speed squared",
+          "zh": "speed squared"
+        },
+        {
+          "en": "net work",
+          "zh": "net work"
+        },
+        {
+          "en": "work-energy theorem",
+          "zh": "work-energy theorem"
+        },
+        {
+          "en": "change in kinetic energy",
+          "zh": "change in kinetic energy"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-004",
+          "zh": "PHY-ENE-004"
+        },
+        {
+          "en": "PHY-ENE-005",
+          "zh": "PHY-ENE-005"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "kinetic energy",
+          "zh": "kinetic energy"
+        },
+        {
+          "en": "speed squared",
+          "zh": "speed squared"
+        },
+        {
+          "en": "net work",
+          "zh": "net work"
+        },
+        {
+          "en": "work-energy theorem",
+          "zh": "work-energy theorem"
+        },
+        {
+          "en": "change in kinetic energy",
+          "zh": "change in kinetic energy"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Kinetic energy",
+            "zh": "Kinetic energy"
+          },
+          "meaning": {
+            "en": "Energy an object has because of motion.",
+            "zh": "Energy an object has because of motion."
+          }
+        },
+        {
+          "term": {
+            "en": "Work-energy theorem",
+            "zh": "Work-energy theorem"
+          },
+          "meaning": {
+            "en": "The net work done on an object equals its change in kinetic energy.",
+            "zh": "The net work done on an object equals its change in kinetic energy."
+          }
+        },
+        {
+          "term": {
+            "en": "Potential energy",
+            "zh": "Potential energy"
+          },
+          "meaning": {
+            "en": "Stored energy that can be converted into another form.",
+            "zh": "Stored energy that can be converted into another form."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "E_k = 1/2 m v^2",
+          "meaning": {
+            "en": "Kinetic energy.",
+            "zh": "Kinetic energy."
+          },
+          "whenToUse": {
+            "en": "Use when mass and speed are known.",
+            "zh": "Use when mass and speed are known."
+          },
+          "use": {
+            "en": "Use when mass and speed are known.",
+            "zh": "Use when mass and speed are known."
+          }
+        },
+        {
+          "formula": "W_net = Delta E_k",
+          "meaning": {
+            "en": "Work-energy theorem.",
+            "zh": "Work-energy theorem."
+          },
+          "whenToUse": {
+            "en": "Use when net work changes speed.",
+            "zh": "Use when net work changes speed."
+          },
+          "use": {
+            "en": "Use when net work changes speed.",
+            "zh": "Use when net work changes speed."
+          }
+        },
+        {
+          "formula": "W_net = 1/2 m v_f^2 - 1/2 m v_i^2",
+          "meaning": {
+            "en": "Expanded theorem.",
+            "zh": "Expanded theorem."
+          },
+          "whenToUse": {
+            "en": "Use with initial and final speeds.",
+            "zh": "Use with initial and final speeds."
+          },
+          "use": {
+            "en": "Use with initial and final speeds.",
+            "zh": "Use with initial and final speeds."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Kinetic energy depends on speed, not direction.",
+          "zh": "Kinetic energy depends on speed, not direction."
+        },
+        {
+          "en": "Doubling speed quadruples kinetic energy.",
+          "zh": "Doubling speed quadruples kinetic energy."
+        },
+        {
+          "en": "Work-energy can be easier than kinematics when forces and distances are known.",
+          "zh": "Work-energy can be easier than kinematics when forces and distances are known."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Using velocity sign to make kinetic energy negative.",
+            "zh": "Using velocity sign to make kinetic energy negative."
+          },
+          "correction": {
+            "en": "Kinetic energy uses speed squared and is never negative.",
+            "zh": "Kinetic energy uses speed squared and is never negative."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Using one force instead of net work.",
+            "zh": "Using one force instead of net work."
+          },
+          "correction": {
+            "en": "Add work from all forces.",
+            "zh": "Add work from all forces."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Forgetting km/h conversion.",
+            "zh": "Forgetting km/h conversion."
+          },
+          "correction": {
+            "en": "Convert speed to m/s.",
+            "zh": "Convert speed to m/s."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A 1.50e3 kg car travels at 23.6 m/s. Find kinetic energy.",
+            "zh": "A 1.50e3 kg car travels at 23.6 m/s. Find kinetic energy."
+          },
+          "solutionStrategy": {
+            "en": "Use E_k = 1/2mv^2.",
+            "zh": "Use E_k = 1/2mv^2."
+          },
+          "answer": {
+            "en": "E_k = 4.18e5 J.",
+            "zh": "E_k = 4.18e5 J."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "By what factor does kinetic energy change if speed triples?",
+          "zh": "By what factor does kinetic energy change if speed triples?"
+        },
+        {
+          "en": "A 0.060 kg tennis ball travels at 35 m/s. Find E_k.",
+          "zh": "A 0.060 kg tennis ball travels at 35 m/s. Find E_k."
+        },
+        {
+          "en": "A net work of 500 J is done on a 10 kg object initially at rest. Find final speed.",
+          "zh": "A net work of 500 J is done on a 10 kg object initially at rest. Find final speed."
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": {
+        "en": "Gravitational Potential Energy",
+        "zh": "Gravitational Potential Energy"
+      },
+      "summary": {
+        "en": "Students model gravitational potential energy as energy of the Earth-object system that depends on reference height.",
+        "zh": "Students model gravitational potential energy as energy of the Earth-object system that depends on reference height."
+      },
+      "coreIdeas": [
+        {
+          "en": "potential energy",
+          "zh": "potential energy"
+        },
+        {
+          "en": "gravitational potential energy",
+          "zh": "gravitational potential energy"
+        },
+        {
+          "en": "mechanical energy",
+          "zh": "mechanical energy"
+        },
+        {
+          "en": "reference level",
+          "zh": "reference level"
+        },
+        {
+          "en": "height change",
+          "zh": "height change"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-006",
+          "zh": "PHY-ENE-006"
+        },
+        {
+          "en": "PHY-ENE-009",
+          "zh": "PHY-ENE-009"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "potential energy",
+          "zh": "potential energy"
+        },
+        {
+          "en": "gravitational potential energy",
+          "zh": "gravitational potential energy"
+        },
+        {
+          "en": "mechanical energy",
+          "zh": "mechanical energy"
+        },
+        {
+          "en": "reference level",
+          "zh": "reference level"
+        },
+        {
+          "en": "height change",
+          "zh": "height change"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Gravitational potential energy",
+            "zh": "Gravitational potential energy"
+          },
+          "meaning": {
+            "en": "Energy associated with height in a gravitational field near Earth.",
+            "zh": "Energy associated with height in a gravitational field near Earth."
+          }
+        },
+        {
+          "term": {
+            "en": "Mechanical energy",
+            "zh": "Mechanical energy"
+          },
+          "meaning": {
+            "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
+            "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+          }
+        },
+        {
+          "term": {
+            "en": "Isolated system",
+            "zh": "Isolated system"
+          },
+          "meaning": {
+            "en": "A system with no energy transfer across its boundary.",
+            "zh": "A system with no energy transfer across its boundary."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "Delta E_g = m g Delta y",
+          "meaning": {
+            "en": "Change in gravitational potential energy.",
+            "zh": "Change in gravitational potential energy."
+          },
+          "whenToUse": {
+            "en": "Use for near-Earth height changes.",
+            "zh": "Use for near-Earth height changes."
+          },
+          "use": {
+            "en": "Use for near-Earth height changes.",
+            "zh": "Use for near-Earth height changes."
+          }
+        },
+        {
+          "formula": "E_g = m g h",
+          "meaning": {
+            "en": "Gravitational potential energy relative to a chosen zero level.",
+            "zh": "Gravitational potential energy relative to a chosen zero level."
+          },
+          "whenToUse": {
+            "en": "Use after choosing a reference height.",
+            "zh": "Use after choosing a reference height."
+          },
+          "use": {
+            "en": "Use after choosing a reference height.",
+            "zh": "Use after choosing a reference height."
+          }
+        },
+        {
+          "formula": "E_mech = E_k + E_g",
+          "meaning": {
+            "en": "Mechanical energy without springs.",
+            "zh": "Mechanical energy without springs."
+          },
+          "whenToUse": {
+            "en": "Use when tracking motion and height.",
+            "zh": "Use when tracking motion and height."
+          },
+          "use": {
+            "en": "Use when tracking motion and height.",
+            "zh": "Use when tracking motion and height."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Gravitational potential energy belongs to the Earth-object system.",
+          "zh": "Gravitational potential energy belongs to the Earth-object system."
+        },
+        {
+          "en": "Only changes in height matter; the path taken does not change Delta E_g.",
+          "zh": "Only changes in height matter; the path taken does not change Delta E_g."
+        },
+        {
+          "en": "The zero level is a choice, but energy changes must be consistent.",
+          "zh": "The zero level is a choice, but energy changes must be consistent."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Potential energy is absolute.",
+            "zh": "Potential energy is absolute."
+          },
+          "correction": {
+            "en": "Only differences matter physically.",
+            "zh": "Only differences matter physically."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Horizontal distance matters for E_g.",
+            "zh": "Horizontal distance matters for E_g."
+          },
+          "correction": {
+            "en": "Near Earth, E_g depends on vertical height.",
+            "zh": "Near Earth, E_g depends on vertical height."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Forgetting the sign of Delta y.",
+            "zh": "Forgetting the sign of Delta y."
+          },
+          "correction": {
+            "en": "Moving upward increases E_g; downward decreases it.",
+            "zh": "Moving upward increases E_g; downward decreases it."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A 12 kg box is lifted 1.4 m. Find the increase in gravitational potential energy.",
+            "zh": "A 12 kg box is lifted 1.4 m. Find the increase in gravitational potential energy."
+          },
+          "solutionStrategy": {
+            "en": "Use Delta E_g = mg Delta y.",
+            "zh": "Use Delta E_g = mg Delta y."
+          },
+          "answer": {
+            "en": "Delta E_g = 1.6e2 J.",
+            "zh": "Delta E_g = 1.6e2 J."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "A 60 kg student climbs 2.5 m. Find Delta E_g.",
+          "zh": "A 60 kg student climbs 2.5 m. Find Delta E_g."
+        },
+        {
+          "en": "What is E_g for a 0.50 kg ball on a 1.2 m table if the ground is zero?",
+          "zh": "What is E_g for a 0.50 kg ball on a 1.2 m table if the ground is zero?"
+        },
+        {
+          "en": "Explain why two different zero levels can both be valid.",
+          "zh": "Explain why two different zero levels can both be valid."
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": {
+        "en": "Explore an Issue in Energy Generation",
+        "zh": "Explore an Issue in Energy Generation"
+      },
+      "summary": {
+        "en": "Students connect gravitational potential energy to hydroelectric generation and evaluate benefits, limitations, and community tradeoffs.",
+        "zh": "Students connect gravitational potential energy to hydroelectric generation and evaluate benefits, limitations, and community tradeoffs."
+      },
+      "coreIdeas": [
+        {
+          "en": "hydroelectricity",
+          "zh": "hydroelectricity"
+        },
+        {
+          "en": "energy transformation",
+          "zh": "energy transformation"
+        },
+        {
+          "en": "renewable energy",
+          "zh": "renewable energy"
+        },
+        {
+          "en": "environmental impact",
+          "zh": "environmental impact"
+        },
+        {
+          "en": "evidence-based decision",
+          "zh": "evidence-based decision"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-006",
+          "zh": "PHY-ENE-006"
+        },
+        {
+          "en": "PHY-ENE-008",
+          "zh": "PHY-ENE-008"
+        },
+        {
+          "en": "PHY-ENE-010",
+          "zh": "PHY-ENE-010"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "hydroelectricity",
+          "zh": "hydroelectricity"
+        },
+        {
+          "en": "energy transformation",
+          "zh": "energy transformation"
+        },
+        {
+          "en": "renewable energy",
+          "zh": "renewable energy"
+        },
+        {
+          "en": "environmental impact",
+          "zh": "environmental impact"
+        },
+        {
+          "en": "evidence-based decision",
+          "zh": "evidence-based decision"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Hydroelectricity",
+            "zh": "Hydroelectricity"
+          },
+          "meaning": {
+            "en": "Electricity generated using moving water.",
+            "zh": "Electricity generated using moving water."
+          }
+        },
+        {
+          "term": {
+            "en": "Reservoir",
+            "zh": "Reservoir"
+          },
+          "meaning": {
+            "en": "Stored water at height.",
+            "zh": "Stored water at height."
+          }
+        },
+        {
+          "term": {
+            "en": "Turbine",
+            "zh": "Turbine"
+          },
+          "meaning": {
+            "en": "A rotating device driven by moving water.",
+            "zh": "A rotating device driven by moving water."
+          }
+        },
+        {
+          "term": {
+            "en": "Environmental impact",
+            "zh": "Environmental impact"
+          },
+          "meaning": {
+            "en": "A change to ecosystems, land use, or communities.",
+            "zh": "A change to ecosystems, land use, or communities."
+          }
+        },
+        {
+          "term": {
+            "en": "Stakeholder",
+            "zh": "Stakeholder"
+          },
+          "meaning": {
+            "en": "A person or group affected by a decision.",
+            "zh": "A person or group affected by a decision."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "Delta E_g = m g Delta y",
+          "meaning": {
+            "en": "Available gravitational energy from falling water.",
+            "zh": "Available gravitational energy from falling water."
+          },
+          "whenToUse": {
+            "en": "Use for water height changes.",
+            "zh": "Use for water height changes."
+          },
+          "use": {
+            "en": "Use for water height changes.",
+            "zh": "Use for water height changes."
+          }
+        },
+        {
+          "formula": "P = E / Delta t",
+          "meaning": {
+            "en": "Power from energy transfer rate.",
+            "zh": "Power from energy transfer rate."
+          },
+          "whenToUse": {
+            "en": "Use to compare generation rates.",
+            "zh": "Use to compare generation rates."
+          },
+          "use": {
+            "en": "Use to compare generation rates.",
+            "zh": "Use to compare generation rates."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Water stored at height can transform gravitational potential energy into kinetic and electrical energy.",
+          "zh": "Water stored at height can transform gravitational potential energy into kinetic and electrical energy."
+        },
+        {
+          "en": "Renewable does not mean impact-free.",
+          "zh": "Renewable does not mean impact-free."
+        },
+        {
+          "en": "A strong issue response uses physics plus social, economic, and environmental evidence.",
+          "zh": "A strong issue response uses physics plus social, economic, and environmental evidence."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Clean energy has no drawbacks.",
+            "zh": "Clean energy has no drawbacks."
+          },
+          "correction": {
+            "en": "Evaluate emissions and local impacts.",
+            "zh": "Evaluate emissions and local impacts."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Power delivery does not matter.",
+            "zh": "Power delivery does not matter."
+          },
+          "correction": {
+            "en": "Generated energy must be transmitted to users.",
+            "zh": "Generated energy must be transmitted to users."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Opinion is enough.",
+            "zh": "Opinion is enough."
+          },
+          "correction": {
+            "en": "Support a decision with evidence.",
+            "zh": "Support a decision with evidence."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A community considers a hydro project. Name two physics advantages and two concerns.",
+            "zh": "A community considers a hydro project. Name two physics advantages and two concerns."
+          },
+          "solutionStrategy": {
+            "en": "Connect falling water energy to reliable electricity, then identify ecological or social costs.",
+            "zh": "Connect falling water energy to reliable electricity, then identify ecological or social costs."
+          },
+          "answer": {
+            "en": "Renewable stored-water energy and high output; concerns include habitat disruption and land use.",
+            "zh": "Renewable stored-water energy and high output; concerns include habitat disruption and land use."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Explain energy transformations in a hydroelectric dam.",
+          "zh": "Explain energy transformations in a hydroelectric dam."
+        },
+        {
+          "en": "What data would you request before voting on a hydro project?",
+          "zh": "What data would you request before voting on a hydro project?"
+        },
+        {
+          "en": "Compare dam hydro with run-of-the-river generation.",
+          "zh": "Compare dam hydro with run-of-the-river generation."
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": {
+        "en": "The Law of Conservation of Energy",
+        "zh": "The Law of Conservation of Energy"
+      },
+      "summary": {
+        "en": "Students use conservation of energy to track transformations and distinguish isolated from open systems, including power.",
+        "zh": "Students use conservation of energy to track transformations and distinguish isolated from open systems, including power."
+      },
+      "coreIdeas": [
+        {
+          "en": "energy transformation",
+          "zh": "energy transformation"
+        },
+        {
+          "en": "law of conservation of energy",
+          "zh": "law of conservation of energy"
+        },
+        {
+          "en": "isolated system",
+          "zh": "isolated system"
+        },
+        {
+          "en": "open system",
+          "zh": "open system"
+        },
+        {
+          "en": "power",
+          "zh": "power"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-007",
+          "zh": "PHY-ENE-007"
+        },
+        {
+          "en": "PHY-ENE-008",
+          "zh": "PHY-ENE-008"
+        },
+        {
+          "en": "PHY-ENE-009",
+          "zh": "PHY-ENE-009"
+        },
+        {
+          "en": "PHY-ENE-010",
+          "zh": "PHY-ENE-010"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "energy transformation",
+          "zh": "energy transformation"
+        },
+        {
+          "en": "law of conservation of energy",
+          "zh": "law of conservation of energy"
+        },
+        {
+          "en": "isolated system",
+          "zh": "isolated system"
+        },
+        {
+          "en": "open system",
+          "zh": "open system"
+        },
+        {
+          "en": "power",
+          "zh": "power"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Isolated system",
+            "zh": "Isolated system"
+          },
+          "meaning": {
+            "en": "A system with no energy transfer across its boundary.",
+            "zh": "A system with no energy transfer across its boundary."
+          }
+        },
+        {
+          "term": {
+            "en": "Open system",
+            "zh": "Open system"
+          },
+          "meaning": {
+            "en": "A system that exchanges energy with its surroundings.",
+            "zh": "A system that exchanges energy with its surroundings."
+          }
+        },
+        {
+          "term": {
+            "en": "Power",
+            "zh": "Power"
+          },
+          "meaning": {
+            "en": "The rate at which work is done or energy is transferred.",
+            "zh": "The rate at which work is done or energy is transferred."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "E_i = E_f",
+          "meaning": {
+            "en": "Mechanical energy conservation in an ideal isolated system.",
+            "zh": "Mechanical energy conservation in an ideal isolated system."
+          },
+          "whenToUse": {
+            "en": "Use when losses are negligible.",
+            "zh": "Use when losses are negligible."
+          },
+          "use": {
+            "en": "Use when losses are negligible.",
+            "zh": "Use when losses are negligible."
+          }
+        },
+        {
+          "formula": "E_k + E_g = constant",
+          "meaning": {
+            "en": "Kinetic and gravitational energy exchange.",
+            "zh": "Kinetic and gravitational energy exchange."
+          },
+          "whenToUse": {
+            "en": "Use for falling, sliding, or coaster problems.",
+            "zh": "Use for falling, sliding, or coaster problems."
+          },
+          "use": {
+            "en": "Use for falling, sliding, or coaster problems.",
+            "zh": "Use for falling, sliding, or coaster problems."
+          }
+        },
+        {
+          "formula": "P = W/Delta t",
+          "meaning": {
+            "en": "Average power.",
+            "zh": "Average power."
+          },
+          "whenToUse": {
+            "en": "Use for rate of energy transfer.",
+            "zh": "Use for rate of energy transfer."
+          },
+          "use": {
+            "en": "Use for rate of energy transfer.",
+            "zh": "Use for rate of energy transfer."
+          }
+        },
+        {
+          "formula": "P = Fv",
+          "meaning": {
+            "en": "Power at constant speed.",
+            "zh": "Power at constant speed."
+          },
+          "whenToUse": {
+            "en": "Use for engines, lifts, or steady pulling.",
+            "zh": "Use for engines, lifts, or steady pulling."
+          },
+          "use": {
+            "en": "Use for engines, lifts, or steady pulling.",
+            "zh": "Use for engines, lifts, or steady pulling."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Energy changes form or moves between system and surroundings.",
+          "zh": "Energy changes form or moves between system and surroundings."
+        },
+        {
+          "en": "Mechanical energy can remain constant when dissipative effects are negligible.",
+          "zh": "Mechanical energy can remain constant when dissipative effects are negligible."
+        },
+        {
+          "en": "An open system may gain or lose energy through work, heat, sound, or other transfers.",
+          "zh": "An open system may gain or lose energy through work, heat, sound, or other transfers."
+        },
+        {
+          "en": "Power tells how fast energy is transferred.",
+          "zh": "Power tells how fast energy is transferred."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Energy is lost when friction acts.",
+            "zh": "Energy is lost when friction acts."
+          },
+          "correction": {
+            "en": "Mechanical energy transforms into thermal energy and sound.",
+            "zh": "Mechanical energy transforms into thermal energy and sound."
+          }
+        },
+        {
+          "mistake": {
+            "en": "System boundaries do not matter.",
+            "zh": "System boundaries do not matter."
+          },
+          "correction": {
+            "en": "Choose what objects are inside the system.",
+            "zh": "Choose what objects are inside the system."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Energy and power are the same.",
+            "zh": "Energy and power are the same."
+          },
+          "correction": {
+            "en": "Energy is an amount; power is a rate.",
+            "zh": "Energy is an amount; power is a rate."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A 2.0 kg object falls from rest through 3.0 m. Find speed before impact.",
+            "zh": "A 2.0 kg object falls from rest through 3.0 m. Find speed before impact."
+          },
+          "solutionStrategy": {
+            "en": "Set mgh = 1/2mv^2.",
+            "zh": "Set mgh = 1/2mv^2."
+          },
+          "answer": {
+            "en": "v = 7.7 m/s.",
+            "zh": "v = 7.7 m/s."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "A coaster starts from rest at 40 m. Find speed at 15 m ignoring friction.",
+          "zh": "A coaster starts from rest at 40 m. Find speed at 15 m ignoring friction."
+        },
+        {
+          "en": "Give one example of an open system and identify energy entering or leaving.",
+          "zh": "Give one example of an open system and identify energy entering or leaving."
+        },
+        {
+          "en": "A motor does 6000 J in 12 s. Find average power.",
+          "zh": "A motor does 6000 J in 12 s. Find average power."
+        }
+      ]
+    },
+    {
+      "id": "4.6",
+      "title": {
+        "en": "Elastic Potential Energy and Simple Harmonic Motion",
+        "zh": "Elastic Potential Energy and Simple Harmonic Motion"
+      },
+      "summary": {
+        "en": "Students model springs with Hookes law, calculate elastic potential energy, and connect restoring force to simple harmonic motion.",
+        "zh": "Students model springs with Hookes law, calculate elastic potential energy, and connect restoring force to simple harmonic motion."
+      },
+      "coreIdeas": [
+        {
+          "en": "Hookes law",
+          "zh": "Hookes law"
+        },
+        {
+          "en": "spring constant",
+          "zh": "spring constant"
+        },
+        {
+          "en": "restoring force",
+          "zh": "restoring force"
+        },
+        {
+          "en": "elastic potential energy",
+          "zh": "elastic potential energy"
+        },
+        {
+          "en": "simple harmonic motion",
+          "zh": "simple harmonic motion"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-011",
+          "zh": "PHY-ENE-011"
+        },
+        {
+          "en": "PHY-ENE-012",
+          "zh": "PHY-ENE-012"
+        },
+        {
+          "en": "PHY-ENE-013",
+          "zh": "PHY-ENE-013"
+        },
+        {
+          "en": "PHY-ENE-015",
+          "zh": "PHY-ENE-015"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "Hookes law",
+          "zh": "Hookes law"
+        },
+        {
+          "en": "spring constant",
+          "zh": "spring constant"
+        },
+        {
+          "en": "restoring force",
+          "zh": "restoring force"
+        },
+        {
+          "en": "elastic potential energy",
+          "zh": "elastic potential energy"
+        },
+        {
+          "en": "simple harmonic motion",
+          "zh": "simple harmonic motion"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Hookes law",
+            "zh": "Hookes law"
+          },
+          "meaning": {
+            "en": "The spring force is proportional to displacement and opposite in direction.",
+            "zh": "The spring force is proportional to displacement and opposite in direction."
+          }
+        },
+        {
+          "term": {
+            "en": "Spring constant",
+            "zh": "Spring constant"
+          },
+          "meaning": {
+            "en": "A measure of spring stiffness.",
+            "zh": "A measure of spring stiffness."
+          }
+        },
+        {
+          "term": {
+            "en": "Elastic potential energy",
+            "zh": "Elastic potential energy"
+          },
+          "meaning": {
+            "en": "Energy stored when an elastic object is stretched or compressed.",
+            "zh": "Energy stored when an elastic object is stretched or compressed."
+          }
+        },
+        {
+          "term": {
+            "en": "Simple harmonic motion",
+            "zh": "Simple harmonic motion"
+          },
+          "meaning": {
+            "en": "Repeating motion caused by a restoring force proportional to displacement.",
+            "zh": "Repeating motion caused by a restoring force proportional to displacement."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "F_s = -kx",
+          "meaning": {
+            "en": "Hookes law.",
+            "zh": "Hookes law."
+          },
+          "whenToUse": {
+            "en": "Use for ideal springs within the elastic limit.",
+            "zh": "Use for ideal springs within the elastic limit."
+          },
+          "use": {
+            "en": "Use for ideal springs within the elastic limit.",
+            "zh": "Use for ideal springs within the elastic limit."
+          }
+        },
+        {
+          "formula": "E_el = 1/2kx^2",
+          "meaning": {
+            "en": "Elastic potential energy.",
+            "zh": "Elastic potential energy."
+          },
+          "whenToUse": {
+            "en": "Use when a spring is stretched or compressed.",
+            "zh": "Use when a spring is stretched or compressed."
+          },
+          "use": {
+            "en": "Use when a spring is stretched or compressed.",
+            "zh": "Use when a spring is stretched or compressed."
+          }
+        },
+        {
+          "formula": "T = 2 pi sqrt(m/k)",
+          "meaning": {
+            "en": "Ideal mass-spring period.",
+            "zh": "Ideal mass-spring period."
+          },
+          "whenToUse": {
+            "en": "Use as an extension for simple harmonic motion.",
+            "zh": "Use as an extension for simple harmonic motion."
+          },
+          "use": {
+            "en": "Use as an extension for simple harmonic motion.",
+            "zh": "Use as an extension for simple harmonic motion."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "A spring force points back toward equilibrium.",
+          "zh": "A spring force points back toward equilibrium."
+        },
+        {
+          "en": "The spring constant measures stiffness.",
+          "zh": "The spring constant measures stiffness."
+        },
+        {
+          "en": "Elastic potential energy depends on displacement squared.",
+          "zh": "Elastic potential energy depends on displacement squared."
+        },
+        {
+          "en": "Simple harmonic motion occurs when restoring force is proportional to displacement.",
+          "zh": "Simple harmonic motion occurs when restoring force is proportional to displacement."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "The minus sign means negative magnitude.",
+            "zh": "The minus sign means negative magnitude."
+          },
+          "correction": {
+            "en": "It shows direction opposite displacement.",
+            "zh": "It shows direction opposite displacement."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Elastic energy is kx.",
+            "zh": "Elastic energy is kx."
+          },
+          "correction": {
+            "en": "Elastic energy is 1/2kx^2.",
+            "zh": "Elastic energy is 1/2kx^2."
+          }
+        },
+        {
+          "mistake": {
+            "en": "All oscillations continue forever.",
+            "zh": "All oscillations continue forever."
+          },
+          "correction": {
+            "en": "Real systems lose mechanical energy unless energy is added.",
+            "zh": "Real systems lose mechanical energy unless energy is added."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A spring with k = 240 N/m is compressed 0.15 m. Find E_el.",
+            "zh": "A spring with k = 240 N/m is compressed 0.15 m. Find E_el."
+          },
+          "solutionStrategy": {
+            "en": "Use E_el = 1/2kx^2.",
+            "zh": "Use E_el = 1/2kx^2."
+          },
+          "answer": {
+            "en": "E_el = 2.7 J.",
+            "zh": "E_el = 2.7 J."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "Find the force from a 500 N/m spring stretched 0.040 m.",
+          "zh": "Find the force from a 500 N/m spring stretched 0.040 m."
+        },
+        {
+          "en": "A spring stores 8.0 J when compressed 0.20 m. Find k.",
+          "zh": "A spring stores 8.0 J when compressed 0.20 m. Find k."
+        },
+        {
+          "en": "Explain why spring force is called restoring force.",
+          "zh": "Explain why spring force is called restoring force."
+        }
+      ]
+    },
+    {
+      "id": "4.7",
+      "title": {
+        "en": "Springs and Conservation of Energy",
+        "zh": "Springs and Conservation of Energy"
+      },
+      "summary": {
+        "en": "Students solve energy problems where kinetic, gravitational, and elastic potential energy transform, then describe damping.",
+        "zh": "Students solve energy problems where kinetic, gravitational, and elastic potential energy transform, then describe damping."
+      },
+      "coreIdeas": [
+        {
+          "en": "mechanical energy with springs",
+          "zh": "mechanical energy with springs"
+        },
+        {
+          "en": "spring launch",
+          "zh": "spring launch"
+        },
+        {
+          "en": "energy storage",
+          "zh": "energy storage"
+        },
+        {
+          "en": "damped harmonic motion",
+          "zh": "damped harmonic motion"
+        },
+        {
+          "en": "non-conservative losses",
+          "zh": "non-conservative losses"
+        }
+      ],
+      "conceptIds": [
+        {
+          "en": "PHY-ENE-008",
+          "zh": "PHY-ENE-008"
+        },
+        {
+          "en": "PHY-ENE-009",
+          "zh": "PHY-ENE-009"
+        },
+        {
+          "en": "PHY-ENE-013",
+          "zh": "PHY-ENE-013"
+        },
+        {
+          "en": "PHY-ENE-014",
+          "zh": "PHY-ENE-014"
+        },
+        {
+          "en": "PHY-ENE-015",
+          "zh": "PHY-ENE-015"
+        }
+      ],
+      "keyConcepts": [
+        {
+          "en": "mechanical energy with springs",
+          "zh": "mechanical energy with springs"
+        },
+        {
+          "en": "spring launch",
+          "zh": "spring launch"
+        },
+        {
+          "en": "energy storage",
+          "zh": "energy storage"
+        },
+        {
+          "en": "damped harmonic motion",
+          "zh": "damped harmonic motion"
+        },
+        {
+          "en": "non-conservative losses",
+          "zh": "non-conservative losses"
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": {
+            "en": "Simple harmonic motion",
+            "zh": "Simple harmonic motion"
+          },
+          "meaning": {
+            "en": "Repeating motion caused by a restoring force proportional to displacement.",
+            "zh": "Repeating motion caused by a restoring force proportional to displacement."
+          }
+        },
+        {
+          "term": {
+            "en": "Damped harmonic motion",
+            "zh": "Damped harmonic motion"
+          },
+          "meaning": {
+            "en": "Oscillation that loses mechanical energy over time.",
+            "zh": "Oscillation that loses mechanical energy over time."
+          }
+        },
+        {
+          "term": {
+            "en": "Mechanical energy",
+            "zh": "Mechanical energy"
+          },
+          "meaning": {
+            "en": "The sum of kinetic, gravitational, and elastic potential energy.",
+            "zh": "The sum of kinetic, gravitational, and elastic potential energy."
+          }
+        },
+        {
+          "term": {
+            "en": "Non-conservative force",
+            "zh": "Non-conservative force"
+          },
+          "meaning": {
+            "en": "A force such as friction that transforms mechanical energy into other forms.",
+            "zh": "A force such as friction that transforms mechanical energy into other forms."
+          }
+        }
+      ],
+      "formulas": [
+        {
+          "formula": "E_k + E_g + E_el = constant",
+          "meaning": {
+            "en": "Mechanical energy conservation with springs.",
+            "zh": "Mechanical energy conservation with springs."
+          },
+          "whenToUse": {
+            "en": "Use when losses are negligible.",
+            "zh": "Use when losses are negligible."
+          },
+          "use": {
+            "en": "Use when losses are negligible.",
+            "zh": "Use when losses are negligible."
+          }
+        },
+        {
+          "formula": "1/2kx^2 = 1/2mv^2",
+          "meaning": {
+            "en": "Spring energy to kinetic energy on level ground.",
+            "zh": "Spring energy to kinetic energy on level ground."
+          },
+          "whenToUse": {
+            "en": "Use for spring launches without height change.",
+            "zh": "Use for spring launches without height change."
+          },
+          "use": {
+            "en": "Use for spring launches without height change.",
+            "zh": "Use for spring launches without height change."
+          }
+        },
+        {
+          "formula": "1/2kx^2 = mg Delta y",
+          "meaning": {
+            "en": "Spring energy to gravitational potential energy.",
+            "zh": "Spring energy to gravitational potential energy."
+          },
+          "whenToUse": {
+            "en": "Use for vertical launches at maximum height.",
+            "zh": "Use for vertical launches at maximum height."
+          },
+          "use": {
+            "en": "Use for vertical launches at maximum height.",
+            "zh": "Use for vertical launches at maximum height."
+          }
+        }
+      ],
+      "conceptualExplanations": [
+        {
+          "en": "Springs store energy during compression or stretch and later transfer it into motion or height.",
+          "zh": "Springs store energy during compression or stretch and later transfer it into motion or height."
+        },
+        {
+          "en": "Energy bar charts help track where energy is at each moment.",
+          "zh": "Energy bar charts help track where energy is at each moment."
+        },
+        {
+          "en": "Damping reduces mechanical energy and amplitude by transforming energy into other forms.",
+          "zh": "Damping reduces mechanical energy and amplitude by transforming energy into other forms."
+        }
+      ],
+      "commonMisconceptions": [
+        {
+          "mistake": {
+            "en": "Mechanical energy is conserved when friction is important.",
+            "zh": "Mechanical energy is conserved when friction is important."
+          },
+          "correction": {
+            "en": "Include dissipated energy or external work.",
+            "zh": "Include dissipated energy or external work."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Maximum compression still has high speed.",
+            "zh": "Maximum compression still has high speed."
+          },
+          "correction": {
+            "en": "Turning points often have v = 0.",
+            "zh": "Turning points often have v = 0."
+          }
+        },
+        {
+          "mistake": {
+            "en": "Spring displacement and height are always the same.",
+            "zh": "Spring displacement and height are always the same."
+          },
+          "correction": {
+            "en": "They may be different variables.",
+            "zh": "They may be different variables."
+          }
+        }
+      ],
+      "representativeExampleProblems": [
+        {
+          "problem": {
+            "en": "A 0.50 kg cart is launched by a 200 N/m spring compressed 0.10 m. Find launch speed.",
+            "zh": "A 0.50 kg cart is launched by a 200 N/m spring compressed 0.10 m. Find launch speed."
+          },
+          "solutionStrategy": {
+            "en": "Set 1/2kx^2 = 1/2mv^2.",
+            "zh": "Set 1/2kx^2 = 1/2mv^2."
+          },
+          "answer": {
+            "en": "v = 2.0 m/s.",
+            "zh": "v = 2.0 m/s."
+          }
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "en": "A spring stores 12 J and launches a 0.75 kg cart. Find speed.",
+          "zh": "A spring stores 12 J and launches a 0.75 kg cart. Find speed."
+        },
+        {
+          "en": "Explain why a bouncing system eventually stops.",
+          "zh": "Explain why a bouncing system eventually stops."
+        },
+        {
+          "en": "A vertical spring launches a 0.20 kg mass upward. What energy forms are included?",
+          "zh": "A vertical spring launches a 0.20 kg mass upward. What energy forms are included?"
+        }
+      ]
+    }
+  ],
+  "teacherVersion": {
+    "chapterBigIdea": {
+      "english": {
+        "en": "Chapter 4 shifts students from force-by-force motion analysis to energy analysis. Work describes energy transfer, kinetic and potential energies describe system states, and conservation of energy solves problems when motion details are not needed.",
+        "zh": "Chapter 4 shifts students from force-by-force motion analysis to energy analysis. Work describes energy transfer, kinetic and potential energies describe system states, and conservation of energy solves problems when motion details are not needed."
+      }
+    },
+    "coreConcepts": [
+      {
+        "title": {
+          "en": "Work Is Energy Transfer",
+          "zh": "Work Is Energy Transfer"
+        },
+        "english": {
+          "en": "A force does work only through the component parallel to displacement.",
+          "zh": "A force does work only through the component parallel to displacement."
+        }
+      },
+      {
+        "title": {
+          "en": "Energy Methods Complement Forces",
+          "zh": "Energy Methods Complement Forces"
+        },
+        "english": {
+          "en": "Work-energy and conservation can solve motion problems efficiently.",
+          "zh": "Work-energy and conservation can solve motion problems efficiently."
+        }
+      },
+      {
+        "title": {
+          "en": "Systems Matter",
+          "zh": "Systems Matter"
+        },
+        "english": {
+          "en": "Energy conservation depends on what crosses the boundary.",
+          "zh": "Energy conservation depends on what crosses the boundary."
+        }
+      },
+      {
+        "title": {
+          "en": "Springs Store Energy",
+          "zh": "Springs Store Energy"
+        },
+        "english": {
+          "en": "Hookes law leads to elastic potential energy and simple harmonic motion.",
+          "zh": "Hookes law leads to elastic potential energy and simple harmonic motion."
+        }
+      },
+      {
+        "title": {
+          "en": "Real Systems Dissipate Mechanical Energy",
+          "zh": "Real Systems Dissipate Mechanical Energy"
+        },
+        "english": {
+          "en": "Damping and friction transform mechanical energy into other forms.",
+          "zh": "Damping and friction transform mechanical energy into other forms."
+        }
+      }
+    ],
+    "definitions": [
+      {
+        "term": {
+          "en": "Work",
+          "zh": "Work"
+        },
+        "meaning": {
+          "en": "Energy transferred by a force acting through a displacement.",
+          "zh": "Energy transferred by a force acting through a displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Joule",
+          "zh": "Joule"
+        },
+        "meaning": {
+          "en": "The SI unit of work and energy; 1 J = 1 N m.",
+          "zh": "The SI unit of work and energy; 1 J = 1 N m."
+        }
+      },
+      {
+        "term": {
+          "en": "Positive work",
+          "zh": "Positive work"
+        },
+        "meaning": {
+          "en": "Work that increases energy when force has a component with displacement.",
+          "zh": "Work that increases energy when force has a component with displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Negative work",
+          "zh": "Negative work"
+        },
+        "meaning": {
+          "en": "Work that removes energy when force has a component opposite displacement.",
+          "zh": "Work that removes energy when force has a component opposite displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Zero work",
+          "zh": "Zero work"
+        },
+        "meaning": {
+          "en": "Work equal to zero when there is no displacement or no force component along displacement.",
+          "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Kinetic energy",
+          "zh": "Kinetic energy"
+        },
+        "meaning": {
+          "en": "Energy an object has because of motion.",
+          "zh": "Energy an object has because of motion."
+        }
+      },
+      {
+        "term": {
+          "en": "Work-energy theorem",
+          "zh": "Work-energy theorem"
+        },
+        "meaning": {
+          "en": "The net work done on an object equals its change in kinetic energy.",
+          "zh": "The net work done on an object equals its change in kinetic energy."
+        }
+      },
+      {
+        "term": {
+          "en": "Potential energy",
+          "zh": "Potential energy"
+        },
+        "meaning": {
+          "en": "Stored energy that can be converted into another form.",
+          "zh": "Stored energy that can be converted into another form."
+        }
+      },
+      {
+        "term": {
+          "en": "Gravitational potential energy",
+          "zh": "Gravitational potential energy"
+        },
+        "meaning": {
+          "en": "Energy associated with height in a gravitational field near Earth.",
+          "zh": "Energy associated with height in a gravitational field near Earth."
+        }
+      },
+      {
+        "term": {
+          "en": "Mechanical energy",
+          "zh": "Mechanical energy"
+        },
+        "meaning": {
+          "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
+          "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+        }
+      },
+      {
+        "term": {
+          "en": "Isolated system",
+          "zh": "Isolated system"
+        },
+        "meaning": {
+          "en": "A system with no energy transfer across its boundary.",
+          "zh": "A system with no energy transfer across its boundary."
+        }
+      },
+      {
+        "term": {
+          "en": "Open system",
+          "zh": "Open system"
+        },
+        "meaning": {
+          "en": "A system that exchanges energy with its surroundings.",
+          "zh": "A system that exchanges energy with its surroundings."
+        }
+      },
+      {
+        "term": {
+          "en": "Power",
+          "zh": "Power"
+        },
+        "meaning": {
+          "en": "The rate at which work is done or energy is transferred.",
+          "zh": "The rate at which work is done or energy is transferred."
+        }
+      },
+      {
+        "term": {
+          "en": "Hookes law",
+          "zh": "Hookes law"
+        },
+        "meaning": {
+          "en": "The spring force is proportional to displacement and opposite in direction.",
+          "zh": "The spring force is proportional to displacement and opposite in direction."
+        }
+      },
+      {
+        "term": {
+          "en": "Spring constant",
+          "zh": "Spring constant"
+        },
+        "meaning": {
+          "en": "A measure of spring stiffness.",
+          "zh": "A measure of spring stiffness."
+        }
+      },
+      {
+        "term": {
+          "en": "Elastic potential energy",
+          "zh": "Elastic potential energy"
+        },
+        "meaning": {
+          "en": "Energy stored when an elastic object is stretched or compressed.",
+          "zh": "Energy stored when an elastic object is stretched or compressed."
+        }
+      },
+      {
+        "term": {
+          "en": "Simple harmonic motion",
+          "zh": "Simple harmonic motion"
+        },
+        "meaning": {
+          "en": "Repeating motion caused by a restoring force proportional to displacement.",
+          "zh": "Repeating motion caused by a restoring force proportional to displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Damped harmonic motion",
+          "zh": "Damped harmonic motion"
+        },
+        "meaning": {
+          "en": "Oscillation that loses mechanical energy over time.",
+          "zh": "Oscillation that loses mechanical energy over time."
+        }
+      }
+    ],
+    "connections": [
+      {
+        "from": {
+          "en": "Work",
+          "zh": "Work"
+        },
+        "to": {
+          "en": "Kinetic Energy",
+          "zh": "Kinetic Energy"
+        },
+        "english": {
+          "en": "Net work changes kinetic energy.",
+          "zh": "Net work changes kinetic energy."
+        }
+      },
+      {
+        "from": {
+          "en": "Height",
+          "zh": "Height"
+        },
+        "to": {
+          "en": "Gravitational Potential Energy",
+          "zh": "Gravitational Potential Energy"
+        },
+        "english": {
+          "en": "Changing vertical position changes energy in the Earth-object system.",
+          "zh": "Changing vertical position changes energy in the Earth-object system."
+        }
+      },
+      {
+        "from": {
+          "en": "System Boundary",
+          "zh": "System Boundary"
+        },
+        "to": {
+          "en": "Conservation",
+          "zh": "Conservation"
+        },
+        "english": {
+          "en": "Closed systems let students track internal energy transformations.",
+          "zh": "Closed systems let students track internal energy transformations."
+        }
+      },
+      {
+        "from": {
+          "en": "Hookes Law",
+          "zh": "Hookes Law"
+        },
+        "to": {
+          "en": "Elastic Potential Energy",
+          "zh": "Elastic Potential Energy"
+        },
+        "english": {
+          "en": "A linear spring force stores energy proportional to x squared.",
+          "zh": "A linear spring force stores energy proportional to x squared."
+        }
+      },
+      {
+        "from": {
+          "en": "Damping",
+          "zh": "Damping"
+        },
+        "to": {
+          "en": "Energy Transformation",
+          "zh": "Energy Transformation"
+        },
+        "english": {
+          "en": "Mechanical energy decreases when it becomes thermal energy or sound.",
+          "zh": "Mechanical energy decreases when it becomes thermal energy or sound."
+        }
+      }
+    ],
+    "mathematicalIntuition": [
+      {
+        "idea": {
+          "en": "cos theta",
+          "zh": "cos theta"
+        },
+        "meaning": {
+          "en": "Selects the force component along displacement.",
+          "zh": "Selects the force component along displacement."
+        }
+      },
+      {
+        "idea": {
+          "en": "speed squared",
+          "zh": "speed squared"
+        },
+        "meaning": {
+          "en": "Explains why kinetic energy rises rapidly with speed.",
+          "zh": "Explains why kinetic energy rises rapidly with speed."
+        }
+      },
+      {
+        "idea": {
+          "en": "area under F-x graph",
+          "zh": "area under F-x graph"
+        },
+        "meaning": {
+          "en": "Explains elastic potential energy for a spring.",
+          "zh": "Explains elastic potential energy for a spring."
+        }
+      },
+      {
+        "idea": {
+          "en": "rate",
+          "zh": "rate"
+        },
+        "meaning": {
+          "en": "Power is energy per unit time.",
+          "zh": "Power is energy per unit time."
+        }
+      }
+    ],
+    "physicalIntuition": [
+      {
+        "english": {
+          "en": "A force can be large and still do zero work if it is perpendicular to displacement.",
+          "zh": "A force can be large and still do zero work if it is perpendicular to displacement."
+        }
+      },
+      {
+        "english": {
+          "en": "Choosing a different zero height changes E_g values but not energy changes.",
+          "zh": "Choosing a different zero height changes E_g values but not energy changes."
+        }
+      },
+      {
+        "english": {
+          "en": "Energy conservation depends on defining the system and accounting for transfers.",
+          "zh": "Energy conservation depends on defining the system and accounting for transfers."
+        }
+      },
+      {
+        "english": {
+          "en": "A spring at maximum compression or stretch may have maximum elastic energy and zero speed.",
+          "zh": "A spring at maximum compression or stretch may have maximum elastic energy and zero speed."
+        }
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": {
+          "en": "Work and Power",
+          "zh": "Work and Power"
+        },
+        "items": [
+          {
+            "formula": "W = F d cos theta",
+            "meaning": {
+              "en": "Work done by a constant force.",
+              "zh": "Work done by a constant force."
+            },
+            "whenToUse": {
+              "en": "Use when force, displacement, and angle are known.",
+              "zh": "Use when force, displacement, and angle are known."
+            },
+            "use": {
+              "en": "Use when force, displacement, and angle are known.",
+              "zh": "Use when force, displacement, and angle are known."
+            }
+          },
+          {
+            "formula": "W_net = Delta E_k",
+            "meaning": {
+              "en": "Net work changes kinetic energy.",
+              "zh": "Net work changes kinetic energy."
+            },
+            "whenToUse": {
+              "en": "Use when forces change speed.",
+              "zh": "Use when forces change speed."
+            },
+            "use": {
+              "en": "Use when forces change speed.",
+              "zh": "Use when forces change speed."
+            }
+          },
+          {
+            "formula": "P = W / Delta t",
+            "meaning": {
+              "en": "Average power.",
+              "zh": "Average power."
+            },
+            "whenToUse": {
+              "en": "Use when transfer happens over time.",
+              "zh": "Use when transfer happens over time."
+            },
+            "use": {
+              "en": "Use when transfer happens over time.",
+              "zh": "Use when transfer happens over time."
+            }
+          },
+          {
+            "formula": "P = F v",
+            "meaning": {
+              "en": "Power for a force parallel to velocity.",
+              "zh": "Power for a force parallel to velocity."
+            },
+            "whenToUse": {
+              "en": "Use when force and speed are known.",
+              "zh": "Use when force and speed are known."
+            },
+            "use": {
+              "en": "Use when force and speed are known.",
+              "zh": "Use when force and speed are known."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Mechanical Energy",
+          "zh": "Mechanical Energy"
+        },
+        "items": [
+          {
+            "formula": "E_k = 1/2 m v^2",
+            "meaning": {
+              "en": "Kinetic energy.",
+              "zh": "Kinetic energy."
+            },
+            "whenToUse": {
+              "en": "Use for moving objects.",
+              "zh": "Use for moving objects."
+            },
+            "use": {
+              "en": "Use for moving objects.",
+              "zh": "Use for moving objects."
+            }
+          },
+          {
+            "formula": "Delta E_g = m g Delta y",
+            "meaning": {
+              "en": "Change in gravitational potential energy.",
+              "zh": "Change in gravitational potential energy."
+            },
+            "whenToUse": {
+              "en": "Use near Earth for height changes.",
+              "zh": "Use near Earth for height changes."
+            },
+            "use": {
+              "en": "Use near Earth for height changes.",
+              "zh": "Use near Earth for height changes."
+            }
+          },
+          {
+            "formula": "E_mech = E_k + E_g + E_el",
+            "meaning": {
+              "en": "Total mechanical energy.",
+              "zh": "Total mechanical energy."
+            },
+            "whenToUse": {
+              "en": "Use to track transformations.",
+              "zh": "Use to track transformations."
+            },
+            "use": {
+              "en": "Use to track transformations.",
+              "zh": "Use to track transformations."
+            }
+          },
+          {
+            "formula": "E_i = E_f",
+            "meaning": {
+              "en": "Conservation in an ideal isolated system.",
+              "zh": "Conservation in an ideal isolated system."
+            },
+            "whenToUse": {
+              "en": "Use when losses are negligible.",
+              "zh": "Use when losses are negligible."
+            },
+            "use": {
+              "en": "Use when losses are negligible.",
+              "zh": "Use when losses are negligible."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Springs and Oscillation",
+          "zh": "Springs and Oscillation"
+        },
+        "items": [
+          {
+            "formula": "F_s = -k x",
+            "meaning": {
+              "en": "Hookes law for spring force.",
+              "zh": "Hookes law for spring force."
+            },
+            "whenToUse": {
+              "en": "Use for ideal springs.",
+              "zh": "Use for ideal springs."
+            },
+            "use": {
+              "en": "Use for ideal springs.",
+              "zh": "Use for ideal springs."
+            }
+          },
+          {
+            "formula": "E_el = 1/2 k x^2",
+            "meaning": {
+              "en": "Elastic potential energy.",
+              "zh": "Elastic potential energy."
+            },
+            "whenToUse": {
+              "en": "Use for stretched or compressed springs.",
+              "zh": "Use for stretched or compressed springs."
+            },
+            "use": {
+              "en": "Use for stretched or compressed springs.",
+              "zh": "Use for stretched or compressed springs."
+            }
+          },
+          {
+            "formula": "E_k + E_g + E_el = constant",
+            "meaning": {
+              "en": "Mechanical energy with springs.",
+              "zh": "Mechanical energy with springs."
+            },
+            "whenToUse": {
+              "en": "Use when spring, gravity, and motion exchange energy.",
+              "zh": "Use when spring, gravity, and motion exchange energy."
+            },
+            "use": {
+              "en": "Use when spring, gravity, and motion exchange energy.",
+              "zh": "Use when spring, gravity, and motion exchange energy."
+            }
+          },
+          {
+            "formula": "T = 2 pi sqrt(m/k)",
+            "meaning": {
+              "en": "Ideal mass-spring period.",
+              "zh": "Ideal mass-spring period."
+            },
+            "whenToUse": {
+              "en": "Use as an extension for simple harmonic motion.",
+              "zh": "Use as an extension for simple harmonic motion."
+            },
+            "use": {
+              "en": "Use as an extension for simple harmonic motion.",
+              "zh": "Use as an extension for simple harmonic motion."
+            }
+          }
+        ]
+      }
+    ],
+    "typicalProblems": [
+      {
+        "type": {
+          "en": "Work sign",
+          "zh": "Work sign"
+        },
+        "strategy": {
+          "en": "Classify work by the angle between force and displacement.",
+          "zh": "Classify work by the angle between force and displacement."
+        }
+      },
+      {
+        "type": {
+          "en": "Work-energy theorem",
+          "zh": "Work-energy theorem"
+        },
+        "strategy": {
+          "en": "Use net work to find final speed or stopping distance.",
+          "zh": "Use net work to find final speed or stopping distance."
+        }
+      },
+      {
+        "type": {
+          "en": "Gravitational energy",
+          "zh": "Gravitational energy"
+        },
+        "strategy": {
+          "en": "Use height changes and reference levels consistently.",
+          "zh": "Use height changes and reference levels consistently."
+        }
+      },
+      {
+        "type": {
+          "en": "Conservation problems",
+          "zh": "Conservation problems"
+        },
+        "strategy": {
+          "en": "Set initial total mechanical energy equal to final total mechanical energy.",
+          "zh": "Set initial total mechanical energy equal to final total mechanical energy."
+        }
+      },
+      {
+        "type": {
+          "en": "Spring energy",
+          "zh": "Spring energy"
+        },
+        "strategy": {
+          "en": "Convert elastic potential energy to kinetic or gravitational potential energy.",
+          "zh": "Convert elastic potential energy to kinetic or gravitational potential energy."
+        }
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": {
+          "en": "Treating work as effort",
+          "zh": "Treating work as effort"
+        },
+        "teacherResponse": {
+          "en": "Require force, displacement, and a parallel component.",
+          "zh": "Require force, displacement, and a parallel component."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Confusing force with energy",
+          "zh": "Confusing force with energy"
+        },
+        "teacherResponse": {
+          "en": "Forces cause interactions; energy tracks transfer or storage.",
+          "zh": "Forces cause interactions; energy tracks transfer or storage."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Forgetting net work",
+          "zh": "Forgetting net work"
+        },
+        "teacherResponse": {
+          "en": "The theorem uses the sum of work by all forces.",
+          "zh": "The theorem uses the sum of work by all forces."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Believing energy disappears with friction",
+          "zh": "Believing energy disappears with friction"
+        },
+        "teacherResponse": {
+          "en": "Mechanical energy becomes thermal energy or sound.",
+          "zh": "Mechanical energy becomes thermal energy or sound."
+        }
+      },
+      {
+        "mistake": {
+          "en": "Using Hookes law outside the elastic limit",
+          "zh": "Using Hookes law outside the elastic limit"
+        },
+        "teacherResponse": {
+          "en": "Ideal spring equations apply only where force is proportional to displacement.",
+          "zh": "Ideal spring equations apply only where force is proportional to displacement."
+        }
+      }
+    ],
+    "teachingQuestions": [
+      {
+        "question": {
+          "en": "When does carrying a backpack count as zero work by the upward hand force?",
+          "zh": "When does carrying a backpack count as zero work by the upward hand force?"
+        },
+        "purpose": {
+          "en": "Check angle.",
+          "zh": "Check angle."
+        }
+      },
+      {
+        "question": {
+          "en": "Why does doubling speed matter for collisions?",
+          "zh": "Why does doubling speed matter for collisions?"
+        },
+        "purpose": {
+          "en": "Use kinetic energy proportional to v squared.",
+          "zh": "Use kinetic energy proportional to v squared."
+        }
+      },
+      {
+        "question": {
+          "en": "What system would you choose for a falling-object problem?",
+          "zh": "What system would you choose for a falling-object problem?"
+        },
+        "purpose": {
+          "en": "Develop system-boundary habits.",
+          "zh": "Develop system-boundary habits."
+        }
+      },
+      {
+        "question": {
+          "en": "Where is energy stored in a compressed spring?",
+          "zh": "Where is energy stored in a compressed spring?"
+        },
+        "purpose": {
+          "en": "Connect force, displacement, and elastic energy.",
+          "zh": "Connect force, displacement, and elastic energy."
+        }
+      }
+    ],
+    "demonstrations": [
+      {
+        "title": {
+          "en": "Work angle demo",
+          "zh": "Work angle demo"
+        },
+        "materials": [
+          {
+            "en": "cart",
+            "zh": "cart"
+          },
+          {
+            "en": "spring scale",
+            "zh": "spring scale"
+          },
+          {
+            "en": "string",
+            "zh": "string"
+          }
+        ],
+        "procedure": {
+          "en": "Pull at different angles and compare forward motion.",
+          "zh": "Pull at different angles and compare forward motion."
+        },
+        "lookFor": {
+          "en": "Students see why only the parallel component does work.",
+          "zh": "Students see why only the parallel component does work."
+        }
+      },
+      {
+        "title": {
+          "en": "Spring energy demo",
+          "zh": "Spring energy demo"
+        },
+        "materials": [
+          {
+            "en": "spring",
+            "zh": "spring"
+          },
+          {
+            "en": "cart",
+            "zh": "cart"
+          },
+          {
+            "en": "meter stick",
+            "zh": "meter stick"
+          }
+        ],
+        "procedure": {
+          "en": "Compress a spring by different amounts and compare launch distance.",
+          "zh": "Compress a spring by different amounts and compare launch distance."
+        },
+        "lookFor": {
+          "en": "Students notice the squared effect of compression.",
+          "zh": "Students notice the squared effect of compression."
+        }
+      }
+    ],
+    "extensionIdeas": [
+      {
+        "english": {
+          "en": "Use hydroelectric generation as an energy-system case study.",
+          "zh": "Use hydroelectric generation as an energy-system case study."
+        }
+      },
+      {
+        "english": {
+          "en": "Compare car stopping distance using work-energy reasoning.",
+          "zh": "Compare car stopping distance using work-energy reasoning."
+        }
+      },
+      {
+        "english": {
+          "en": "Model damped oscillation with energy bar charts over time.",
+          "zh": "Model damped oscillation with energy bar charts over time."
+        }
+      }
+    ],
+    "assessmentSuggestions": [
+      {
+        "target": {
+          "en": "Conceptual check",
+          "zh": "Conceptual check"
+        },
+        "prompt": {
+          "en": "Classify three forces as positive, negative, or zero work.",
+          "zh": "Classify three forces as positive, negative, or zero work."
+        }
+      },
+      {
+        "target": {
+          "en": "Calculation check",
+          "zh": "Calculation check"
+        },
+        "prompt": {
+          "en": "Solve one conservation problem and one spring-energy problem.",
+          "zh": "Solve one conservation problem and one spring-energy problem."
+        }
+      },
+      {
+        "target": {
+          "en": "Application check",
+          "zh": "Application check"
+        },
+        "prompt": {
+          "en": "Defend an energy-generation choice using physics evidence.",
+          "zh": "Defend an energy-generation choice using physics evidence."
+        }
+      }
+    ]
+  },
+  "studentVersion": {
+    "chapterBigQuestion": {
+      "en": "How can energy explain motion without tracking every force during every instant?",
+      "zh": "How can energy explain motion without tracking every force during every instant?"
+    },
+    "knowledgeTree": [
+      {
+        "en": "Work transfers energy",
+        "zh": "Work transfers energy"
+      },
+      {
+        "en": "Motion has kinetic energy",
+        "zh": "Motion has kinetic energy"
+      },
+      {
+        "en": "Height stores gravitational energy",
+        "zh": "Height stores gravitational energy"
+      },
+      {
+        "en": "Systems conserve total energy",
+        "zh": "Systems conserve total energy"
+      },
+      {
+        "en": "Power is transfer rate",
+        "zh": "Power is transfer rate"
+      },
+      {
+        "en": "Springs store elastic energy",
+        "zh": "Springs store elastic energy"
+      },
+      {
+        "en": "Damping transforms mechanical energy",
+        "zh": "Damping transforms mechanical energy"
+      }
+    ],
+    "keyVocabulary": [
+      {
+        "term": {
+          "en": "Work",
+          "zh": "Work"
+        },
+        "meaning": {
+          "en": "Energy transferred by a force acting through a displacement.",
+          "zh": "Energy transferred by a force acting through a displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Joule",
+          "zh": "Joule"
+        },
+        "meaning": {
+          "en": "The SI unit of work and energy; 1 J = 1 N m.",
+          "zh": "The SI unit of work and energy; 1 J = 1 N m."
+        }
+      },
+      {
+        "term": {
+          "en": "Positive work",
+          "zh": "Positive work"
+        },
+        "meaning": {
+          "en": "Work that increases energy when force has a component with displacement.",
+          "zh": "Work that increases energy when force has a component with displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Negative work",
+          "zh": "Negative work"
+        },
+        "meaning": {
+          "en": "Work that removes energy when force has a component opposite displacement.",
+          "zh": "Work that removes energy when force has a component opposite displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Zero work",
+          "zh": "Zero work"
+        },
+        "meaning": {
+          "en": "Work equal to zero when there is no displacement or no force component along displacement.",
+          "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Kinetic energy",
+          "zh": "Kinetic energy"
+        },
+        "meaning": {
+          "en": "Energy an object has because of motion.",
+          "zh": "Energy an object has because of motion."
+        }
+      },
+      {
+        "term": {
+          "en": "Work-energy theorem",
+          "zh": "Work-energy theorem"
+        },
+        "meaning": {
+          "en": "The net work done on an object equals its change in kinetic energy.",
+          "zh": "The net work done on an object equals its change in kinetic energy."
+        }
+      },
+      {
+        "term": {
+          "en": "Potential energy",
+          "zh": "Potential energy"
+        },
+        "meaning": {
+          "en": "Stored energy that can be converted into another form.",
+          "zh": "Stored energy that can be converted into another form."
+        }
+      },
+      {
+        "term": {
+          "en": "Gravitational potential energy",
+          "zh": "Gravitational potential energy"
+        },
+        "meaning": {
+          "en": "Energy associated with height in a gravitational field near Earth.",
+          "zh": "Energy associated with height in a gravitational field near Earth."
+        }
+      },
+      {
+        "term": {
+          "en": "Mechanical energy",
+          "zh": "Mechanical energy"
+        },
+        "meaning": {
+          "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
+          "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+        }
+      },
+      {
+        "term": {
+          "en": "Isolated system",
+          "zh": "Isolated system"
+        },
+        "meaning": {
+          "en": "A system with no energy transfer across its boundary.",
+          "zh": "A system with no energy transfer across its boundary."
+        }
+      },
+      {
+        "term": {
+          "en": "Open system",
+          "zh": "Open system"
+        },
+        "meaning": {
+          "en": "A system that exchanges energy with its surroundings.",
+          "zh": "A system that exchanges energy with its surroundings."
+        }
+      },
+      {
+        "term": {
+          "en": "Power",
+          "zh": "Power"
+        },
+        "meaning": {
+          "en": "The rate at which work is done or energy is transferred.",
+          "zh": "The rate at which work is done or energy is transferred."
+        }
+      },
+      {
+        "term": {
+          "en": "Hookes law",
+          "zh": "Hookes law"
+        },
+        "meaning": {
+          "en": "The spring force is proportional to displacement and opposite in direction.",
+          "zh": "The spring force is proportional to displacement and opposite in direction."
+        }
+      },
+      {
+        "term": {
+          "en": "Spring constant",
+          "zh": "Spring constant"
+        },
+        "meaning": {
+          "en": "A measure of spring stiffness.",
+          "zh": "A measure of spring stiffness."
+        }
+      },
+      {
+        "term": {
+          "en": "Elastic potential energy",
+          "zh": "Elastic potential energy"
+        },
+        "meaning": {
+          "en": "Energy stored when an elastic object is stretched or compressed.",
+          "zh": "Energy stored when an elastic object is stretched or compressed."
+        }
+      },
+      {
+        "term": {
+          "en": "Simple harmonic motion",
+          "zh": "Simple harmonic motion"
+        },
+        "meaning": {
+          "en": "Repeating motion caused by a restoring force proportional to displacement.",
+          "zh": "Repeating motion caused by a restoring force proportional to displacement."
+        }
+      },
+      {
+        "term": {
+          "en": "Damped harmonic motion",
+          "zh": "Damped harmonic motion"
+        },
+        "meaning": {
+          "en": "Oscillation that loses mechanical energy over time.",
+          "zh": "Oscillation that loses mechanical energy over time."
+        }
+      }
+    ],
+    "formulaMap": [
+      {
+        "group": {
+          "en": "Work and Power",
+          "zh": "Work and Power"
+        },
+        "items": [
+          {
+            "formula": "W = F d cos theta",
+            "meaning": {
+              "en": "Work done by a constant force.",
+              "zh": "Work done by a constant force."
+            },
+            "whenToUse": {
+              "en": "Use when force, displacement, and angle are known.",
+              "zh": "Use when force, displacement, and angle are known."
+            },
+            "use": {
+              "en": "Use when force, displacement, and angle are known.",
+              "zh": "Use when force, displacement, and angle are known."
+            }
+          },
+          {
+            "formula": "W_net = Delta E_k",
+            "meaning": {
+              "en": "Net work changes kinetic energy.",
+              "zh": "Net work changes kinetic energy."
+            },
+            "whenToUse": {
+              "en": "Use when forces change speed.",
+              "zh": "Use when forces change speed."
+            },
+            "use": {
+              "en": "Use when forces change speed.",
+              "zh": "Use when forces change speed."
+            }
+          },
+          {
+            "formula": "P = W / Delta t",
+            "meaning": {
+              "en": "Average power.",
+              "zh": "Average power."
+            },
+            "whenToUse": {
+              "en": "Use when transfer happens over time.",
+              "zh": "Use when transfer happens over time."
+            },
+            "use": {
+              "en": "Use when transfer happens over time.",
+              "zh": "Use when transfer happens over time."
+            }
+          },
+          {
+            "formula": "P = F v",
+            "meaning": {
+              "en": "Power for a force parallel to velocity.",
+              "zh": "Power for a force parallel to velocity."
+            },
+            "whenToUse": {
+              "en": "Use when force and speed are known.",
+              "zh": "Use when force and speed are known."
+            },
+            "use": {
+              "en": "Use when force and speed are known.",
+              "zh": "Use when force and speed are known."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Mechanical Energy",
+          "zh": "Mechanical Energy"
+        },
+        "items": [
+          {
+            "formula": "E_k = 1/2 m v^2",
+            "meaning": {
+              "en": "Kinetic energy.",
+              "zh": "Kinetic energy."
+            },
+            "whenToUse": {
+              "en": "Use for moving objects.",
+              "zh": "Use for moving objects."
+            },
+            "use": {
+              "en": "Use for moving objects.",
+              "zh": "Use for moving objects."
+            }
+          },
+          {
+            "formula": "Delta E_g = m g Delta y",
+            "meaning": {
+              "en": "Change in gravitational potential energy.",
+              "zh": "Change in gravitational potential energy."
+            },
+            "whenToUse": {
+              "en": "Use near Earth for height changes.",
+              "zh": "Use near Earth for height changes."
+            },
+            "use": {
+              "en": "Use near Earth for height changes.",
+              "zh": "Use near Earth for height changes."
+            }
+          },
+          {
+            "formula": "E_mech = E_k + E_g + E_el",
+            "meaning": {
+              "en": "Total mechanical energy.",
+              "zh": "Total mechanical energy."
+            },
+            "whenToUse": {
+              "en": "Use to track transformations.",
+              "zh": "Use to track transformations."
+            },
+            "use": {
+              "en": "Use to track transformations.",
+              "zh": "Use to track transformations."
+            }
+          },
+          {
+            "formula": "E_i = E_f",
+            "meaning": {
+              "en": "Conservation in an ideal isolated system.",
+              "zh": "Conservation in an ideal isolated system."
+            },
+            "whenToUse": {
+              "en": "Use when losses are negligible.",
+              "zh": "Use when losses are negligible."
+            },
+            "use": {
+              "en": "Use when losses are negligible.",
+              "zh": "Use when losses are negligible."
+            }
+          }
+        ]
+      },
+      {
+        "group": {
+          "en": "Springs and Oscillation",
+          "zh": "Springs and Oscillation"
+        },
+        "items": [
+          {
+            "formula": "F_s = -k x",
+            "meaning": {
+              "en": "Hookes law for spring force.",
+              "zh": "Hookes law for spring force."
+            },
+            "whenToUse": {
+              "en": "Use for ideal springs.",
+              "zh": "Use for ideal springs."
+            },
+            "use": {
+              "en": "Use for ideal springs.",
+              "zh": "Use for ideal springs."
+            }
+          },
+          {
+            "formula": "E_el = 1/2 k x^2",
+            "meaning": {
+              "en": "Elastic potential energy.",
+              "zh": "Elastic potential energy."
+            },
+            "whenToUse": {
+              "en": "Use for stretched or compressed springs.",
+              "zh": "Use for stretched or compressed springs."
+            },
+            "use": {
+              "en": "Use for stretched or compressed springs.",
+              "zh": "Use for stretched or compressed springs."
+            }
+          },
+          {
+            "formula": "E_k + E_g + E_el = constant",
+            "meaning": {
+              "en": "Mechanical energy with springs.",
+              "zh": "Mechanical energy with springs."
+            },
+            "whenToUse": {
+              "en": "Use when spring, gravity, and motion exchange energy.",
+              "zh": "Use when spring, gravity, and motion exchange energy."
+            },
+            "use": {
+              "en": "Use when spring, gravity, and motion exchange energy.",
+              "zh": "Use when spring, gravity, and motion exchange energy."
+            }
+          },
+          {
+            "formula": "T = 2 pi sqrt(m/k)",
+            "meaning": {
+              "en": "Ideal mass-spring period.",
+              "zh": "Ideal mass-spring period."
+            },
+            "whenToUse": {
+              "en": "Use as an extension for simple harmonic motion.",
+              "zh": "Use as an extension for simple harmonic motion."
+            },
+            "use": {
+              "en": "Use as an extension for simple harmonic motion.",
+              "zh": "Use as an extension for simple harmonic motion."
+            }
+          }
+        ]
+      }
+    ],
+    "coreIdeas": [
+      {
+        "en": "Work is done when a force has a component in the direction of displacement.",
+        "zh": "Work is done when a force has a component in the direction of displacement."
+      },
+      {
+        "en": "Kinetic energy depends on mass and speed squared.",
+        "zh": "Kinetic energy depends on mass and speed squared."
+      },
+      {
+        "en": "Gravitational potential energy depends on height relative to a chosen zero level.",
+        "zh": "Gravitational potential energy depends on height relative to a chosen zero level."
+      },
+      {
+        "en": "Energy is conserved in an isolated system, but mechanical energy can transform into other forms.",
+        "zh": "Energy is conserved in an isolated system, but mechanical energy can transform into other forms."
+      },
+      {
+        "en": "Power measures how quickly energy is transferred.",
+        "zh": "Power measures how quickly energy is transferred."
+      },
+      {
+        "en": "Hookes law describes ideal springs, and spring energy depends on x squared.",
+        "zh": "Hookes law describes ideal springs, and spring energy depends on x squared."
+      },
+      {
+        "en": "Damped motion loses mechanical energy to thermal energy, sound, or internal energy.",
+        "zh": "Damped motion loses mechanical energy to thermal energy, sound, or internal energy."
+      }
+    ],
+    "howToChooseFormula": [
+      {
+        "en": "For work, start with the angle between force and displacement.",
+        "zh": "For work, start with the angle between force and displacement."
+      },
+      {
+        "en": "For speed changes caused by work, use W_net = Delta E_k.",
+        "zh": "For speed changes caused by work, use W_net = Delta E_k."
+      },
+      {
+        "en": "For height changes, use Delta E_g = mg Delta y.",
+        "zh": "For height changes, use Delta E_g = mg Delta y."
+      },
+      {
+        "en": "For ideal conservation problems, write total initial energy equals total final energy.",
+        "zh": "For ideal conservation problems, write total initial energy equals total final energy."
+      },
+      {
+        "en": "For springs, include E_el = 1/2kx^2 along with E_k and E_g.",
+        "zh": "For springs, include E_el = 1/2kx^2 along with E_k and E_g."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "en": "Effort is not always physics work.",
+        "zh": "Effort is not always physics work."
+      },
+      {
+        "en": "Kinetic energy is never negative.",
+        "zh": "Kinetic energy is never negative."
+      },
+      {
+        "en": "The zero level for gravitational potential energy is chosen.",
+        "zh": "The zero level for gravitational potential energy is chosen."
+      },
+      {
+        "en": "Energy is not lost when friction acts; it changes into less organized forms.",
+        "zh": "Energy is not lost when friction acts; it changes into less organized forms."
+      },
+      {
+        "en": "Hookes law only applies to ideal elastic behavior.",
+        "zh": "Hookes law only applies to ideal elastic behavior."
+      }
+    ],
+    "miniPracticeQuestions": [
+      {
+        "en": "A 35 N force pulls a box 4.0 m at 25 degrees. Find the work.",
+        "zh": "A 35 N force pulls a box 4.0 m at 25 degrees. Find the work."
+      },
+      {
+        "en": "A 3.0 kg object speeds up from 2.0 m/s to 6.0 m/s. Find the net work.",
+        "zh": "A 3.0 kg object speeds up from 2.0 m/s to 6.0 m/s. Find the net work."
+      },
+      {
+        "en": "A 0.80 kg ball drops 1.5 m. Find the loss in gravitational potential energy.",
+        "zh": "A 0.80 kg ball drops 1.5 m. Find the loss in gravitational potential energy."
+      },
+      {
+        "en": "A 150 N/m spring is compressed 0.20 m. Find stored elastic energy.",
+        "zh": "A 150 N/m spring is compressed 0.20 m. Find stored elastic energy."
+      },
+      {
+        "en": "A motor transfers 9000 J in 30 s. Find average power.",
+        "zh": "A motor transfers 9000 J in 30 s. Find average power."
+      }
+    ]
+  },
+  "lessonScript": {
+    "lessonId": "ch4-work-energy",
+    "title": {
+      "en": "Work, Energy, Conservation, and Springs",
+      "zh": "Work, Energy, Conservation, and Springs"
+    },
+    "durationMinutes": 80,
+    "diagnosticPlan": [
+      {
+        "en": "Ask for everyday work examples and test whether physics work is done.",
+        "zh": "Ask for everyday work examples and test whether physics work is done."
+      },
+      {
+        "en": "Check that kinetic energy depends on speed squared.",
+        "zh": "Check that kinetic energy depends on speed squared."
+      },
+      {
+        "en": "Have students identify system boundaries in a falling-object example.",
+        "zh": "Have students identify system boundaries in a falling-object example."
+      }
+    ],
+    "openingQuestions": [
+      {
+        "en": "Can you get tired while doing zero physics work?",
+        "zh": "Can you get tired while doing zero physics work?"
+      },
+      {
+        "en": "Why are high-speed crashes so serious?",
+        "zh": "Why are high-speed crashes so serious?"
+      },
+      {
+        "en": "Where does energy go when a bouncing ball stops bouncing?",
+        "zh": "Where does energy go when a bouncing ball stops bouncing?"
+      }
+    ],
+    "boardWritingSequence": [
+      {
+        "en": "1. Work: W = Fd cos theta",
+        "zh": "1. Work: W = Fd cos theta"
+      },
+      {
+        "en": "2. Kinetic energy and W_net = Delta E_k",
+        "zh": "2. Kinetic energy and W_net = Delta E_k"
+      },
+      {
+        "en": "3. Gravitational potential energy and reference level",
+        "zh": "3. Gravitational potential energy and reference level"
+      },
+      {
+        "en": "4. Conservation: define the system",
+        "zh": "4. Conservation: define the system"
+      },
+      {
+        "en": "5. Power: energy transfer per time",
+        "zh": "5. Power: energy transfer per time"
+      },
+      {
+        "en": "6. Springs: F = -kx and E_el = 1/2kx^2",
+        "zh": "6. Springs: F = -kx and E_el = 1/2kx^2"
+      },
+      {
+        "en": "7. Damping: mechanical energy changes form",
+        "zh": "7. Damping: mechanical energy changes form"
+      }
+    ],
+    "teacherDialogue": [
+      {
+        "teacherMove": {
+          "en": "Begin with work examples and non-examples.",
+          "zh": "Begin with work examples and non-examples."
+        },
+        "studentGoal": {
+          "en": "Students separate effort from physics work.",
+          "zh": "Students separate effort from physics work."
+        }
+      },
+      {
+        "teacherMove": {
+          "en": "Move from work to kinetic energy.",
+          "zh": "Move from work to kinetic energy."
+        },
+        "studentGoal": {
+          "en": "Students connect transfer to speed change.",
+          "zh": "Students connect transfer to speed change."
+        }
+      },
+      {
+        "teacherMove": {
+          "en": "Use energy bar charts for falling objects and coasters.",
+          "zh": "Use energy bar charts for falling objects and coasters."
+        },
+        "studentGoal": {
+          "en": "Students visualize conservation.",
+          "zh": "Students visualize conservation."
+        }
+      },
+      {
+        "teacherMove": {
+          "en": "End with spring compression and damping.",
+          "zh": "End with spring compression and damping."
+        },
+        "studentGoal": {
+          "en": "Students include elastic energy and real losses.",
+          "zh": "Students include elastic energy and real losses."
+        }
+      }
+    ],
+    "studentCheckpoints": [
+      {
+        "lookFor": {
+          "en": "Students include cos theta in work problems.",
+          "zh": "Students include cos theta in work problems."
+        },
+        "teachingPoint": {
+          "en": "The parallel component matters.",
+          "zh": "The parallel component matters."
+        }
+      },
+      {
+        "lookFor": {
+          "en": "Students use net work for speed changes.",
+          "zh": "Students use net work for speed changes."
+        },
+        "teachingPoint": {
+          "en": "All work contributions must be counted.",
+          "zh": "All work contributions must be counted."
+        }
+      },
+      {
+        "lookFor": {
+          "en": "Students state their zero height.",
+          "zh": "Students state their zero height."
+        },
+        "teachingPoint": {
+          "en": "Reference levels are choices.",
+          "zh": "Reference levels are choices."
+        }
+      },
+      {
+        "lookFor": {
+          "en": "Students include E_el for spring systems.",
+          "zh": "Students include E_el for spring systems."
+        },
+        "teachingPoint": {
+          "en": "Springs store mechanical energy.",
+          "zh": "Springs store mechanical energy."
+        }
+      }
+    ],
+    "exampleProblems": [
+      {
+        "problem": {
+          "en": "A 60 N force pulls a sled 8.0 m at 20 degrees. Find work.",
+          "zh": "A 60 N force pulls a sled 8.0 m at 20 degrees. Find work."
+        },
+        "solutionStrategy": {
+          "en": "Use W=Fdcos theta.",
+          "zh": "Use W=Fdcos theta."
+        },
+        "answer": {
+          "en": "4.5e2 J.",
+          "zh": "4.5e2 J."
+        }
+      },
+      {
+        "problem": {
+          "en": "A 0.40 kg cart is launched by a 300 N/m spring compressed 0.12 m. Find speed.",
+          "zh": "A 0.40 kg cart is launched by a 300 N/m spring compressed 0.12 m. Find speed."
+        },
+        "solutionStrategy": {
+          "en": "Set spring energy equal to kinetic energy.",
+          "zh": "Set spring energy equal to kinetic energy."
+        },
+        "answer": {
+          "en": "3.3 m/s.",
+          "zh": "3.3 m/s."
+        }
+      }
+    ],
+    "exitTicket": [
+      {
+        "en": "Give one example each of positive, negative, and zero work.",
+        "zh": "Give one example each of positive, negative, and zero work."
+      },
+      {
+        "en": "State the work-energy theorem.",
+        "zh": "State the work-energy theorem."
+      },
+      {
+        "en": "Name the three mechanical energy terms used in spring problems.",
+        "zh": "Name the three mechanical energy terms used in spring problems."
+      }
+    ],
+    "homework": [
+      {
+        "en": "Complete mixed practice on work angle, conservation, power, and spring energy.",
+        "zh": "Complete mixed practice on work angle, conservation, power, and spring energy."
+      },
+      {
+        "en": "Write how a hydroelectric dam uses gravitational potential energy.",
+        "zh": "Write how a hydroelectric dam uses gravitational potential energy."
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "id": "PHY-ENE-001",
+      "title": {
+        "en": "Work by a Constant Force",
+        "zh": "Work by a Constant Force"
+      },
+      "shortDefinition": {
+        "en": "Energy transfer calculated from the force component along displacement.",
+        "zh": "Energy transfer calculated from the force component along displacement."
+      },
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-ENE-002",
+        "PHY-ENE-004"
+      ],
+      "chapterSection": {
+        "en": "4.1",
+        "zh": "4.1"
+      },
+      "category": {
+        "en": "energy-transfer",
+        "zh": "energy-transfer"
+      },
+      "teachingNote": {
+        "en": "Check the angle between force and displacement.",
+        "zh": "Check the angle between force and displacement."
+      }
+    },
+    {
+      "id": "PHY-ENE-002",
+      "title": {
+        "en": "Joule",
+        "zh": "Joule"
+      },
+      "shortDefinition": {
+        "en": "The SI unit shared by work and energy.",
+        "zh": "The SI unit shared by work and energy."
+      },
+      "dependsOn": [
+        "PHY-ENE-001"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "4.1",
+        "zh": "4.1"
+      },
+      "category": {
+        "en": "unit",
+        "zh": "unit"
+      },
+      "teachingNote": {
+        "en": "Use unit analysis to connect N m and kg m^2/s^2.",
+        "zh": "Use unit analysis to connect N m and kg m^2/s^2."
+      }
+    },
+    {
+      "id": "PHY-ENE-003",
+      "title": {
+        "en": "Positive, Negative, and Zero Work",
+        "zh": "Positive, Negative, and Zero Work"
+      },
+      "shortDefinition": {
+        "en": "The sign of work depends on the angle between force and displacement.",
+        "zh": "The sign of work depends on the angle between force and displacement."
+      },
+      "dependsOn": [
+        "PHY-ENE-001"
+      ],
+      "usedBy": [
+        "PHY-ENE-004"
+      ],
+      "chapterSection": {
+        "en": "4.1",
+        "zh": "4.1"
+      },
+      "category": {
+        "en": "conceptual-tool",
+        "zh": "conceptual-tool"
+      },
+      "teachingNote": {
+        "en": "Use pushing, braking, and carrying examples.",
+        "zh": "Use pushing, braking, and carrying examples."
+      }
+    },
+    {
+      "id": "PHY-ENE-004",
+      "title": {
+        "en": "Kinetic Energy",
+        "zh": "Kinetic Energy"
+      },
+      "shortDefinition": {
+        "en": "Energy due to motion, proportional to mass and speed squared.",
+        "zh": "Energy due to motion, proportional to mass and speed squared."
+      },
+      "dependsOn": [
+        "PHY-ENE-001"
+      ],
+      "usedBy": [
+        "PHY-ENE-005",
+        "PHY-ENE-009"
+      ],
+      "chapterSection": {
+        "en": "4.2",
+        "zh": "4.2"
+      },
+      "category": {
+        "en": "energy",
+        "zh": "energy"
+      },
+      "teachingNote": {
+        "en": "Emphasize speed squared, not direction.",
+        "zh": "Emphasize speed squared, not direction."
+      }
+    },
+    {
+      "id": "PHY-ENE-005",
+      "title": {
+        "en": "Work-Energy Theorem",
+        "zh": "Work-Energy Theorem"
+      },
+      "shortDefinition": {
+        "en": "The net work done on an object equals its change in kinetic energy.",
+        "zh": "The net work done on an object equals its change in kinetic energy."
+      },
+      "dependsOn": [
+        "PHY-ENE-001",
+        "PHY-ENE-004"
+      ],
+      "usedBy": [
+        "PHY-ENE-009"
+      ],
+      "chapterSection": {
+        "en": "4.2",
+        "zh": "4.2"
+      },
+      "category": {
+        "en": "principle",
+        "zh": "principle"
+      },
+      "teachingNote": {
+        "en": "Net work includes all forces.",
+        "zh": "Net work includes all forces."
+      }
+    },
+    {
+      "id": "PHY-ENE-006",
+      "title": {
+        "en": "Gravitational Potential Energy",
+        "zh": "Gravitational Potential Energy"
+      },
+      "shortDefinition": {
+        "en": "Stored energy associated with height in the Earth-object system.",
+        "zh": "Stored energy associated with height in the Earth-object system."
+      },
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-ENE-008",
+        "PHY-ENE-009"
+      ],
+      "chapterSection": {
+        "en": "4.3",
+        "zh": "4.3"
+      },
+      "category": {
+        "en": "energy",
+        "zh": "energy"
+      },
+      "teachingNote": {
+        "en": "Stress reference level and change in height.",
+        "zh": "Stress reference level and change in height."
+      }
+    },
+    {
+      "id": "PHY-ENE-007",
+      "title": {
+        "en": "Power",
+        "zh": "Power"
+      },
+      "shortDefinition": {
+        "en": "Rate of doing work or transferring energy.",
+        "zh": "Rate of doing work or transferring energy."
+      },
+      "dependsOn": [
+        "PHY-ENE-001"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "4.5",
+        "zh": "4.5"
+      },
+      "category": {
+        "en": "rate",
+        "zh": "rate"
+      },
+      "teachingNote": {
+        "en": "Separate total energy from how quickly it is transferred.",
+        "zh": "Separate total energy from how quickly it is transferred."
+      }
+    },
+    {
+      "id": "PHY-ENE-008",
+      "title": {
+        "en": "Conservation of Energy",
+        "zh": "Conservation of Energy"
+      },
+      "shortDefinition": {
+        "en": "Energy changes form but is not created or destroyed.",
+        "zh": "Energy changes form but is not created or destroyed."
+      },
+      "dependsOn": [
+        "PHY-ENE-004",
+        "PHY-ENE-006"
+      ],
+      "usedBy": [
+        "PHY-ENE-009",
+        "PHY-ENE-014"
+      ],
+      "chapterSection": {
+        "en": "4.5",
+        "zh": "4.5"
+      },
+      "category": {
+        "en": "principle",
+        "zh": "principle"
+      },
+      "teachingNote": {
+        "en": "Start with isolated systems, then add transfers.",
+        "zh": "Start with isolated systems, then add transfers."
+      }
+    },
+    {
+      "id": "PHY-ENE-009",
+      "title": {
+        "en": "Mechanical Energy",
+        "zh": "Mechanical Energy"
+      },
+      "shortDefinition": {
+        "en": "The sum of kinetic and potential energies in a mechanical system.",
+        "zh": "The sum of kinetic and potential energies in a mechanical system."
+      },
+      "dependsOn": [
+        "PHY-ENE-004",
+        "PHY-ENE-006",
+        "PHY-ENE-008"
+      ],
+      "usedBy": [
+        "PHY-ENE-014"
+      ],
+      "chapterSection": {
+        "en": "4.5",
+        "zh": "4.5"
+      },
+      "category": {
+        "en": "energy",
+        "zh": "energy"
+      },
+      "teachingNote": {
+        "en": "Track E_k, E_g, and E_el as parts of one total.",
+        "zh": "Track E_k, E_g, and E_el as parts of one total."
+      }
+    },
+    {
+      "id": "PHY-ENE-010",
+      "title": {
+        "en": "Isolated and Open Systems",
+        "zh": "Isolated and Open Systems"
+      },
+      "shortDefinition": {
+        "en": "System boundaries determine whether energy is conserved within the chosen system.",
+        "zh": "System boundaries determine whether energy is conserved within the chosen system."
+      },
+      "dependsOn": [
+        "PHY-ENE-008"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "4.5",
+        "zh": "4.5"
+      },
+      "category": {
+        "en": "system-model",
+        "zh": "system-model"
+      },
+      "teachingNote": {
+        "en": "Draw the system boundary before solving.",
+        "zh": "Draw the system boundary before solving."
+      }
+    },
+    {
+      "id": "PHY-ENE-011",
+      "title": {
+        "en": "Hookes Law",
+        "zh": "Hookes Law"
+      },
+      "shortDefinition": {
+        "en": "Ideal spring force is proportional to displacement and opposite its direction.",
+        "zh": "Ideal spring force is proportional to displacement and opposite its direction."
+      },
+      "dependsOn": [],
+      "usedBy": [
+        "PHY-ENE-012",
+        "PHY-ENE-013"
+      ],
+      "chapterSection": {
+        "en": "4.6",
+        "zh": "4.6"
+      },
+      "category": {
+        "en": "spring",
+        "zh": "spring"
+      },
+      "teachingNote": {
+        "en": "The minus sign gives direction, not negative magnitude.",
+        "zh": "The minus sign gives direction, not negative magnitude."
+      }
+    },
+    {
+      "id": "PHY-ENE-012",
+      "title": {
+        "en": "Spring Constant",
+        "zh": "Spring Constant"
+      },
+      "shortDefinition": {
+        "en": "A stiffness value k measured in N/m.",
+        "zh": "A stiffness value k measured in N/m."
+      },
+      "dependsOn": [
+        "PHY-ENE-011"
+      ],
+      "usedBy": [
+        "PHY-ENE-013"
+      ],
+      "chapterSection": {
+        "en": "4.6",
+        "zh": "4.6"
+      },
+      "category": {
+        "en": "measurement",
+        "zh": "measurement"
+      },
+      "teachingNote": {
+        "en": "Higher k means more force for the same stretch.",
+        "zh": "Higher k means more force for the same stretch."
+      }
+    },
+    {
+      "id": "PHY-ENE-013",
+      "title": {
+        "en": "Elastic Potential Energy",
+        "zh": "Elastic Potential Energy"
+      },
+      "shortDefinition": {
+        "en": "Energy stored in a stretched or compressed elastic object.",
+        "zh": "Energy stored in a stretched or compressed elastic object."
+      },
+      "dependsOn": [
+        "PHY-ENE-011",
+        "PHY-ENE-012"
+      ],
+      "usedBy": [
+        "PHY-ENE-014",
+        "PHY-ENE-015"
+      ],
+      "chapterSection": {
+        "en": "4.6",
+        "zh": "4.6"
+      },
+      "category": {
+        "en": "energy",
+        "zh": "energy"
+      },
+      "teachingNote": {
+        "en": "Use area under the F-x graph to justify the 1/2 factor.",
+        "zh": "Use area under the F-x graph to justify the 1/2 factor."
+      }
+    },
+    {
+      "id": "PHY-ENE-014",
+      "title": {
+        "en": "Springs and Conservation of Energy",
+        "zh": "Springs and Conservation of Energy"
+      },
+      "shortDefinition": {
+        "en": "Mechanical energy can transform among kinetic, gravitational, and elastic forms.",
+        "zh": "Mechanical energy can transform among kinetic, gravitational, and elastic forms."
+      },
+      "dependsOn": [
+        "PHY-ENE-008",
+        "PHY-ENE-009",
+        "PHY-ENE-013"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "4.7",
+        "zh": "4.7"
+      },
+      "category": {
+        "en": "application",
+        "zh": "application"
+      },
+      "teachingNote": {
+        "en": "Choose zero levels and spring equilibrium carefully.",
+        "zh": "Choose zero levels and spring equilibrium carefully."
+      }
+    },
+    {
+      "id": "PHY-ENE-015",
+      "title": {
+        "en": "Simple and Damped Harmonic Motion",
+        "zh": "Simple and Damped Harmonic Motion"
+      },
+      "shortDefinition": {
+        "en": "Oscillation from a restoring force, with damping when energy is dissipated.",
+        "zh": "Oscillation from a restoring force, with damping when energy is dissipated."
+      },
+      "dependsOn": [
+        "PHY-ENE-011",
+        "PHY-ENE-013"
+      ],
+      "usedBy": [],
+      "chapterSection": {
+        "en": "4.6, 4.7",
+        "zh": "4.6, 4.7"
+      },
+      "category": {
+        "en": "motion",
+        "zh": "motion"
+      },
+      "teachingNote": {
+        "en": "Use energy charts to show why amplitude decreases.",
+        "zh": "Use energy charts to show why amplitude decreases."
+      }
+    }
+  ],
+  "dependencyGraph": {
+    "nodes": [
+      {
+        "id": "PHY-ENE-001",
+        "label": {
+          "en": "Work by a Constant Force",
+          "zh": "Work by a Constant Force"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-002",
+        "label": {
+          "en": "Joule",
+          "zh": "Joule"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-003",
+        "label": {
+          "en": "Positive, Negative, and Zero Work",
+          "zh": "Positive, Negative, and Zero Work"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-004",
+        "label": {
+          "en": "Kinetic Energy",
+          "zh": "Kinetic Energy"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-005",
+        "label": {
+          "en": "Work-Energy Theorem",
+          "zh": "Work-Energy Theorem"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-006",
+        "label": {
+          "en": "Gravitational Potential Energy",
+          "zh": "Gravitational Potential Energy"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-007",
+        "label": {
+          "en": "Power",
+          "zh": "Power"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-008",
+        "label": {
+          "en": "Conservation of Energy",
+          "zh": "Conservation of Energy"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-009",
+        "label": {
+          "en": "Mechanical Energy",
+          "zh": "Mechanical Energy"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-010",
+        "label": {
+          "en": "Isolated and Open Systems",
+          "zh": "Isolated and Open Systems"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-011",
+        "label": {
+          "en": "Hookes Law",
+          "zh": "Hookes Law"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-012",
+        "label": {
+          "en": "Spring Constant",
+          "zh": "Spring Constant"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-013",
+        "label": {
+          "en": "Elastic Potential Energy",
+          "zh": "Elastic Potential Energy"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-014",
+        "label": {
+          "en": "Springs and Conservation of Energy",
+          "zh": "Springs and Conservation of Energy"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      },
+      {
+        "id": "PHY-ENE-015",
+        "label": {
+          "en": "Simple and Damped Harmonic Motion",
+          "zh": "Simple and Damped Harmonic Motion"
+        },
+        "type": {
+          "en": "concept",
+          "zh": "concept"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "PHY-ENE-001",
+        "to": "PHY-ENE-002",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-001",
+        "to": "PHY-ENE-003",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-001",
+        "to": "PHY-ENE-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-004",
+        "to": "PHY-ENE-005",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-004",
+        "to": "PHY-ENE-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-006",
+        "to": "PHY-ENE-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-008",
+        "to": "PHY-ENE-009",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-008",
+        "to": "PHY-ENE-010",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-001",
+        "to": "PHY-ENE-007",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-011",
+        "to": "PHY-ENE-012",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-012",
+        "to": "PHY-ENE-013",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-013",
+        "to": "PHY-ENE-014",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-009",
+        "to": "PHY-ENE-014",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-011",
+        "to": "PHY-ENE-015",
+        "relationship": "supports"
+      },
+      {
+        "from": "PHY-ENE-013",
+        "to": "PHY-ENE-015",
+        "relationship": "supports"
+      }
+    ]
+  },
+  "schemaVersion": "3.0-multilingual",
+  "languages": {
+    "defaultMode": "bilingual",
+    "supported": [
+      "en",
+      "zh"
+    ]
+  }
+}
