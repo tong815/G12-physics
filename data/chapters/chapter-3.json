@@ -2,12 +2,12 @@
   "chapterId": "chapter-3",
   "chapterTitle": {
     "en": "Uniform Circular Motion",
-    "zh": "Uniform Circular Motion"
+    "zh": "匀速圆周运动"
   },
   "sourceScope": [
     {
       "en": "3.1 Inertial and Non-Inertial Frames of Reference",
-      "zh": "3.1 Inertial and Non-Inertial Frames of Reference"
+      "zh": "3.1 惯性与非惯性参考系"
     },
     {
       "en": "3.2 Centripetal Acceleration",
@@ -23,7 +23,7 @@
     },
     {
       "en": "3.5 Physics Journal: The Physics of Roller Coasters",
-      "zh": "3.5 Physics Journal: The Physics of Roller Coasters"
+      "zh": "3.5 物理日志：过山车中的物理"
     },
     {
       "en": "3.6 Explore an Issue in Dynamics",
@@ -36,73 +36,73 @@
   ],
   "bigQuestion": {
     "en": "How can forces and reference frames explain motion in a circle?",
-    "zh": "How can forces and reference frames explain motion in a circle?"
+    "zh": "力和参考系如何解释圆周运动？"
   },
   "course": {
     "code": "SPH4U",
     "title": {
       "en": "Physics 12",
-      "zh": "Physics 12"
+      "zh": "12年级物理"
     },
     "unit": {
       "en": "Dynamics and Uniform Circular Motion",
-      "zh": "Dynamics and Uniform Circular Motion"
+      "zh": "动力学与匀速圆周运动"
     }
   },
   "teachingPhilosophy": [
     {
       "en": "Use frames of reference before formulas.",
-      "zh": "Use frames of reference before formulas."
+      "zh": "先判断参考系，再使用公式。"
     },
     {
       "en": "Treat centripetal force as the inward net force made by real interactions.",
-      "zh": "Treat centripetal force as the inward net force made by real interactions."
+      "zh": "把向心力理解为真实相互作用形成的向内合力。"
     },
     {
       "en": "Connect circular motion to vehicles, rides, centrifuges, artificial gravity, and roller coaster safety.",
-      "zh": "Connect circular motion to vehicles, rides, centrifuges, artificial gravity, and roller coaster safety."
+      "zh": "把圆周运动与车辆转弯、游乐设施、离心机、人工重力和过山车安全联系起来。"
     },
     {
       "en": "Keep apparent forces tied to non-inertial frames.",
-      "zh": "Keep apparent forces tied to non-inertial frames."
+      "zh": "始终把表观力与非惯性参考系联系起来。"
     }
   ],
   "knowledgeTree": [
     {
       "en": "Reference Frames",
-      "zh": "Reference Frames"
+      "zh": "参考系"
     },
     {
       "en": "Inertia",
-      "zh": "Inertia"
+      "zh": "惯性"
     },
     {
       "en": "Non-Inertial Frames",
-      "zh": "Non-Inertial Frames"
+      "zh": "非惯性参考系"
     },
     {
       "en": "Uniform Circular Motion",
-      "zh": "Uniform Circular Motion"
+      "zh": "匀速圆周运动"
     },
     {
       "en": "Centripetal Acceleration",
-      "zh": "Centripetal Acceleration"
+      "zh": "向心加速度"
     },
     {
       "en": "Centripetal Force",
-      "zh": "Centripetal Force"
+      "zh": "向心力"
     },
     {
       "en": "Rotating Frames",
-      "zh": "Rotating Frames"
+      "zh": "旋转参考系"
     },
     {
       "en": "Apparent Forces",
-      "zh": "Apparent Forces"
+      "zh": "表观力"
     },
     {
       "en": "Applications",
-      "zh": "Applications"
+      "zh": "应用"
     }
   ],
   "keyConcepts": [
@@ -110,66 +110,66 @@
       "id": "PHY-UCM-001",
       "title": {
         "en": "Frame of Reference",
-        "zh": "Frame of Reference"
+        "zh": "参考系"
       },
       "shortDefinition": {
         "en": "The coordinate system or observer viewpoint used to describe motion.",
-        "zh": "The coordinate system or observer viewpoint used to describe motion."
+        "zh": "用于描述运动的坐标系或观察者视角。"
       }
     },
     {
       "id": "PHY-UCM-002",
       "title": {
         "en": "Inertial Frame",
-        "zh": "Inertial Frame"
+        "zh": "惯性参考系"
       },
       "shortDefinition": {
         "en": "A frame at rest or moving with constant velocity where Newtons first law holds.",
-        "zh": "A frame at rest or moving with constant velocity where Newtons first law holds."
+        "zh": "静止或做匀速直线运动、牛顿第一定律成立的参考系。"
       }
     },
     {
       "id": "PHY-UCM-003",
       "title": {
         "en": "Non-Inertial Frame",
-        "zh": "Non-Inertial Frame"
+        "zh": "非惯性参考系"
       },
       "shortDefinition": {
         "en": "An accelerating frame where motion may appear to require fictitious forces.",
-        "zh": "An accelerating frame where motion may appear to require fictitious forces."
+        "zh": "正在加速的参考系，在其中描述运动时可能需要引入惯性力。"
       }
     },
     {
       "id": "PHY-UCM-004",
       "title": {
         "en": "Fictitious Force",
-        "zh": "Fictitious Force"
+        "zh": "惯性力"
       },
       "shortDefinition": {
         "en": "An apparent force introduced in a non-inertial frame.",
-        "zh": "An apparent force introduced in a non-inertial frame."
+        "zh": "在非惯性参考系中引入的表观力。"
       }
     },
     {
       "id": "PHY-UCM-005",
       "title": {
         "en": "Uniform Circular Motion",
-        "zh": "Uniform Circular Motion"
+        "zh": "匀速圆周运动"
       },
       "shortDefinition": {
         "en": "Motion at constant speed around a circular path.",
-        "zh": "Motion at constant speed around a circular path."
+        "zh": "沿圆形路径做速率不变的运动。"
       }
     },
     {
       "id": "PHY-UCM-006",
       "title": {
         "en": "Centripetal Acceleration",
-        "zh": "Centripetal Acceleration"
+        "zh": "向心加速度"
       },
       "shortDefinition": {
         "en": "Acceleration directed toward the centre of a circular path.",
-        "zh": "Acceleration directed toward the centre of a circular path."
+        "zh": "方向指向圆形路径中心的加速度。"
       }
     },
     {
@@ -180,73 +180,73 @@
       },
       "shortDefinition": {
         "en": "Period is time per cycle; frequency is cycles per second.",
-        "zh": "Period is time per cycle; frequency is cycles per second."
+        "zh": "周期是完成一次循环所需时间；频率是每秒循环次数。"
       }
     },
     {
       "id": "PHY-UCM-008",
       "title": {
         "en": "Centripetal Force",
-        "zh": "Centripetal Force"
+        "zh": "向心力"
       },
       "shortDefinition": {
         "en": "The net inward force required to produce centripetal acceleration.",
-        "zh": "The net inward force required to produce centripetal acceleration."
+        "zh": "产生向心加速度所需的向内合力。"
       }
     },
     {
       "id": "PHY-UCM-009",
       "title": {
         "en": "Apparent Weight",
-        "zh": "Apparent Weight"
+        "zh": "表观重量"
       },
       "shortDefinition": {
         "en": "The support force a person feels, often measured by a scale or seat.",
-        "zh": "The support force a person feels, often measured by a scale or seat."
+        "zh": "人所感受到的支持力，常由体重计、座椅或轨道体现。"
       }
     },
     {
       "id": "PHY-UCM-010",
       "title": {
         "en": "Centrifugal Force",
-        "zh": "Centrifugal Force"
+        "zh": "离心力"
       },
       "shortDefinition": {
         "en": "The outward fictitious force used in a rotating frame.",
-        "zh": "The outward fictitious force used in a rotating frame."
+        "zh": "在旋转参考系中使用的向外表观力。"
       }
     },
     {
       "id": "PHY-UCM-011",
       "title": {
         "en": "Coriolis Force",
-        "zh": "Coriolis Force"
+        "zh": "科里奥利力"
       },
       "shortDefinition": {
         "en": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways.",
-        "zh": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways."
+        "zh": "旋转参考系中的一种表观力，会使运动物体看起来向侧方偏转。"
       }
     },
     {
       "id": "PHY-UCM-012",
       "title": {
         "en": "Artificial Gravity",
-        "zh": "Artificial Gravity"
+        "zh": "人工重力"
       },
       "shortDefinition": {
         "en": "A simulated weight-like effect created by rotation and contact forces.",
-        "zh": "A simulated weight-like effect created by rotation and contact forces."
+        "zh": "由旋转和接触力产生的类似重量的模拟效果。"
       }
     },
     {
       "id": "PHY-UCM-013",
       "title": {
         "en": "Rotating Frames",
-        "zh": "Rotating Frames"
+        "zh": "旋转参考系"
       },
       "shortDefinition": {
         "en": "Reference frames that rotate and are therefore non-inertial.",
-        "zh": "Reference frames that rotate and are therefore non-inertial."
+        "zh": "会旋转、因此属于非惯性的参考系。"
       }
     },
     {
@@ -257,7 +257,7 @@
       },
       "shortDefinition": {
         "en": "An application using centripetal force, normal force, speed, and radius.",
-        "zh": "An application using centripetal force, normal force, speed, and radius."
+        "zh": "运用向心力、支持力、速率和半径的实际应用。"
       }
     }
   ],
@@ -269,7 +269,7 @@
       },
       "meaning": {
         "en": "The observer or coordinate system used to describe motion.",
-        "zh": "The observer or coordinate system used to describe motion."
+        "zh": "用于描述运动的观察者或坐标系。"
       }
     },
     {
@@ -279,7 +279,7 @@
       },
       "meaning": {
         "en": "A frame where Newtons first law holds without apparent forces.",
-        "zh": "A frame where Newtons first law holds without apparent forces."
+        "zh": "不需要引入表观力也能满足牛顿第一定律的参考系。"
       }
     },
     {
@@ -299,17 +299,17 @@
       },
       "meaning": {
         "en": "An apparent force used in a non-inertial frame.",
-        "zh": "An apparent force used in a non-inertial frame."
+        "zh": "在非惯性参考系中使用的表观力。"
       }
     },
     {
       "term": {
         "en": "Uniform circular motion",
-        "zh": "Uniform circular motion"
+        "zh": "匀速圆周运动"
       },
       "meaning": {
         "en": "Constant-speed motion around a circle.",
-        "zh": "Constant-speed motion around a circle."
+        "zh": "绕圆周做速率不变的运动。"
       }
     },
     {
@@ -319,13 +319,13 @@
       },
       "meaning": {
         "en": "Acceleration directed toward the centre.",
-        "zh": "Acceleration directed toward the centre."
+        "zh": "方向指向圆心的加速度。"
       }
     },
     {
       "term": {
         "en": "Period",
-        "zh": "Period"
+        "zh": "周期"
       },
       "meaning": {
         "en": "Time for one complete cycle.",
@@ -335,7 +335,7 @@
     {
       "term": {
         "en": "Frequency",
-        "zh": "Frequency"
+        "zh": "频率"
       },
       "meaning": {
         "en": "Cycles per second.",
@@ -349,7 +349,7 @@
       },
       "meaning": {
         "en": "The net inward force for circular motion.",
-        "zh": "The net inward force for circular motion."
+        "zh": "圆周运动所需的向内合力。"
       }
     },
     {
@@ -359,7 +359,7 @@
       },
       "meaning": {
         "en": "An outward fictitious force in a rotating frame.",
-        "zh": "An outward fictitious force in a rotating frame."
+        "zh": "旋转参考系中的向外表观力。"
       }
     },
     {
@@ -369,7 +369,7 @@
       },
       "meaning": {
         "en": "An apparent sideways deflection in a rotating frame.",
-        "zh": "An apparent sideways deflection in a rotating frame."
+        "zh": "旋转参考系中观察到的侧向表观偏转。"
       }
     },
     {
@@ -379,7 +379,7 @@
       },
       "meaning": {
         "en": "A gravity-like support-force effect created by rotation.",
-        "zh": "A gravity-like support-force effect created by rotation."
+        "zh": "由旋转产生的类似重力感的支持力效果。"
       }
     },
     {
@@ -398,11 +398,11 @@
       "id": "3.1",
       "title": {
         "en": "Inertial and Non-Inertial Frames of Reference",
-        "zh": "Inertial and Non-Inertial Frames of Reference"
+        "zh": "惯性与非惯性参考系"
       },
       "summary": {
         "en": "Students compare steady and accelerating frames, then explain apparent pushes using inertia and fictitious forces.",
-        "zh": "Students compare steady and accelerating frames, then explain apparent pushes using inertia and fictitious forces."
+        "zh": "学生比较匀速参考系和加速参考系，并用惯性和惯性力解释看似被推动的现象。"
       },
       "coreIdeas": [
         {
@@ -478,7 +478,7 @@
           },
           "meaning": {
             "en": "The observer or coordinate system used to describe motion.",
-            "zh": "The observer or coordinate system used to describe motion."
+            "zh": "用于描述运动的观察者或坐标系。"
           }
         },
         {
@@ -488,7 +488,7 @@
           },
           "meaning": {
             "en": "A frame where Newtons first law holds without apparent forces.",
-            "zh": "A frame where Newtons first law holds without apparent forces."
+            "zh": "不需要引入表观力也能满足牛顿第一定律的参考系。"
           }
         },
         {
@@ -508,7 +508,7 @@
           },
           "meaning": {
             "en": "An apparent force used in a non-inertial frame.",
-            "zh": "An apparent force used in a non-inertial frame."
+            "zh": "在非惯性参考系中使用的表观力。"
           }
         },
         {
@@ -527,61 +527,61 @@
           "formula": "F_apparent = -m a_frame",
           "meaning": {
             "en": "A common model for apparent force opposite frame acceleration.",
-            "zh": "A common model for apparent force opposite frame acceleration."
+            "zh": "表观力方向与参考系加速度相反的常用模型。"
           },
           "whenToUse": {
             "en": "Use qualitatively in buses, elevators, and turning vehicles.",
-            "zh": "Use qualitatively in buses, elevators, and turning vehicles."
+            "zh": "用于定性分析公交车、电梯和转弯车辆中的现象。"
           },
           "use": {
             "en": "Use qualitatively in buses, elevators, and turning vehicles.",
-            "zh": "Use qualitatively in buses, elevators, and turning vehicles."
+            "zh": "用于定性分析公交车、电梯和转弯车辆中的现象。"
           }
         }
       ],
       "conceptualExplanations": [
         {
           "en": "Motion descriptions depend on the observer.",
-          "zh": "Motion descriptions depend on the observer."
+          "zh": "运动描述取决于观察者。"
         },
         {
           "en": "A smoothly moving bus is approximately inertial; a braking or turning bus is not.",
-          "zh": "A smoothly moving bus is approximately inertial; a braking or turning bus is not."
+          "zh": "平稳匀速行驶的公交车近似为惯性系；刹车或转弯时则不是。"
         },
         {
           "en": "Fictitious forces help describe observations inside accelerating frames.",
-          "zh": "Fictitious forces help describe observations inside accelerating frames."
+          "zh": "惯性力有助于描述加速参考系中的观察结果。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Steady moving vehicles are non-inertial because they move.",
-            "zh": "Steady moving vehicles are non-inertial because they move."
+            "zh": "误以为只要车辆在运动就是非惯性系。"
           },
           "correction": {
             "en": "Constant velocity frames are inertial.",
-            "zh": "Constant velocity frames are inertial."
+            "zh": "匀速运动的参考系是惯性系。"
           }
         },
         {
           "mistake": {
             "en": "Fictitious means the sensation is fake.",
-            "zh": "Fictitious means the sensation is fake."
+            "zh": "误以为“惯性力”表示感觉是假的。"
           },
           "correction": {
             "en": "The sensation is real; the cause is frame-based.",
-            "zh": "The sensation is real; the cause is frame-based."
+            "zh": "感觉是真实的，但原因来自参考系的加速。"
           }
         },
         {
           "mistake": {
             "en": "Weight and apparent weight are the same.",
-            "zh": "Weight and apparent weight are the same."
+            "zh": "误以为重力和表观重量相同。"
           },
           "correction": {
             "en": "Weight is gravity; apparent weight is support force.",
-            "zh": "Weight is gravity; apparent weight is support force."
+            "zh": "重力是地球的引力；表观重量是人感受到的支持力。"
           }
         }
       ],
@@ -589,30 +589,30 @@
         {
           "problem": {
             "en": "A bus moving east brakes suddenly and a backpack slides forward. Explain from ground and bus frames.",
-            "zh": "A bus moving east brakes suddenly and a backpack slides forward. Explain from ground and bus frames."
+            "zh": "一辆向东行驶的公交车突然刹车，书包相对车厢向前滑动。分别从地面参考系和车厢参考系解释。"
           },
           "solutionStrategy": {
             "en": "Ground frame: inertia keeps the backpack moving while the bus slows. Bus frame: use a forward apparent force.",
-            "zh": "Ground frame: inertia keeps the backpack moving while the bus slows. Bus frame: use a forward apparent force."
+            "zh": "地面参考系：公交车减速时，书包因惯性保持原来的运动。车厢参考系：可引入向前的表观力。"
           },
           "answer": {
             "en": "The same event has two valid descriptions when the frame is stated.",
-            "zh": "The same event has two valid descriptions when the frame is stated."
+            "zh": "只要说明参考系，同一事件可以有两种有效描述。"
           }
         }
       ],
       "practiceQuestions": [
         {
           "en": "Is a train moving straight at constant speed an inertial frame?",
-          "zh": "Is a train moving straight at constant speed an inertial frame?"
+          "zh": "一列沿直线匀速行驶的火车是惯性参考系吗？"
         },
         {
           "en": "A car turns left at constant speed. What real force changes passenger motion?",
-          "zh": "A car turns left at constant speed. What real force changes passenger motion?"
+          "zh": "汽车以恒定速率左转时，是什么真实力改变了乘客的运动？"
         },
         {
           "en": "Why does a scale reading change in an accelerating elevator?",
-          "zh": "Why does a scale reading change in an accelerating elevator?"
+          "zh": "为什么加速电梯中的体重计读数会改变？"
         }
       ]
     },
@@ -620,11 +620,11 @@
       "id": "3.2",
       "title": {
         "en": "Centripetal Acceleration",
-        "zh": "Centripetal Acceleration"
+        "zh": "向心加速度"
       },
       "summary": {
         "en": "Students learn that constant speed in a circle still involves acceleration because velocity changes direction.",
-        "zh": "Students learn that constant speed in a circle still involves acceleration because velocity changes direction."
+        "zh": "学生理解：圆周运动即使速率不变，也会因为速度方向改变而具有加速度。"
       },
       "coreIdeas": [
         {
@@ -688,11 +688,11 @@
         {
           "term": {
             "en": "Uniform circular motion",
-            "zh": "Uniform circular motion"
+            "zh": "匀速圆周运动"
           },
           "meaning": {
             "en": "Constant-speed motion around a circle.",
-            "zh": "Constant-speed motion around a circle."
+            "zh": "绕圆周做速率不变的运动。"
           }
         },
         {
@@ -702,13 +702,13 @@
           },
           "meaning": {
             "en": "Acceleration directed toward the centre.",
-            "zh": "Acceleration directed toward the centre."
+            "zh": "方向指向圆心的加速度。"
           }
         },
         {
           "term": {
             "en": "Period",
-            "zh": "Period"
+            "zh": "周期"
           },
           "meaning": {
             "en": "Time for one complete cycle.",
@@ -718,7 +718,7 @@
         {
           "term": {
             "en": "Frequency",
-            "zh": "Frequency"
+            "zh": "频率"
           },
           "meaning": {
             "en": "Cycles per second.",
@@ -732,7 +732,7 @@
           },
           "meaning": {
             "en": "Velocity directed along the tangent to the path.",
-            "zh": "Velocity directed along the tangent to the path."
+            "zh": "沿路径切线方向的速度。"
           }
         }
       ],
@@ -741,7 +741,7 @@
           "formula": "a_c = v^2 / r",
           "meaning": {
             "en": "Inward acceleration for circular motion.",
-            "zh": "Inward acceleration for circular motion."
+            "zh": "圆周运动中的向内加速度。"
           },
           "whenToUse": {
             "en": "Use with speed and radius.",
@@ -756,15 +756,15 @@
           "formula": "v = 2 pi r / T",
           "meaning": {
             "en": "Speed from circumference divided by period.",
-            "zh": "Speed from circumference divided by period."
+            "zh": "用圆周长除以周期得到的速率。"
           },
           "whenToUse": {
             "en": "Use when one-revolution time is known.",
-            "zh": "Use when one-revolution time is known."
+            "zh": "已知转一圈所需时间时使用。"
           },
           "use": {
             "en": "Use when one-revolution time is known.",
-            "zh": "Use when one-revolution time is known."
+            "zh": "已知转一圈所需时间时使用。"
           }
         },
         {
@@ -775,11 +775,11 @@
           },
           "whenToUse": {
             "en": "Use when cycles per second or time per cycle is given.",
-            "zh": "Use when cycles per second or time per cycle is given."
+            "zh": "已知每秒循环次数或每次循环时间时使用。"
           },
           "use": {
             "en": "Use when cycles per second or time per cycle is given.",
-            "zh": "Use when cycles per second or time per cycle is given."
+            "zh": "已知每秒循环次数或每次循环时间时使用。"
           }
         },
         {
@@ -790,18 +790,18 @@
           },
           "whenToUse": {
             "en": "Use when speed is not directly given.",
-            "zh": "Use when speed is not directly given."
+            "zh": "未直接给出速率时使用。"
           },
           "use": {
             "en": "Use when speed is not directly given.",
-            "zh": "Use when speed is not directly given."
+            "zh": "未直接给出速率时使用。"
           }
         }
       ],
       "conceptualExplanations": [
         {
           "en": "Velocity is a vector, so changing direction means accelerating.",
-          "zh": "Velocity is a vector, so changing direction means accelerating."
+          "zh": "速度是矢量，因此方向改变就意味着有加速度。"
         },
         {
           "en": "Centripetal means centre-seeking.",
@@ -809,28 +809,28 @@
         },
         {
           "en": "Smaller radius or larger speed gives larger inward acceleration.",
-          "zh": "Smaller radius or larger speed gives larger inward acceleration."
+          "zh": "半径越小或速率越大，向内加速度越大。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Acceleration is zero because speed is constant.",
-            "zh": "Acceleration is zero because speed is constant."
+            "zh": "误以为速率不变所以加速度为零。"
           },
           "correction": {
             "en": "Acceleration depends on velocity direction too.",
-            "zh": "Acceleration depends on velocity direction too."
+            "zh": "加速度也取决于速度方向的变化。"
           }
         },
         {
           "mistake": {
             "en": "Centripetal acceleration is tangent.",
-            "zh": "Centripetal acceleration is tangent."
+            "zh": "误以为向心加速度沿切线方向。"
           },
           "correction": {
             "en": "Velocity is tangent; acceleration points inward.",
-            "zh": "Velocity is tangent; acceleration points inward."
+            "zh": "速度沿切线方向；加速度指向圆心。"
           }
         },
         {
@@ -848,7 +848,7 @@
         {
           "problem": {
             "en": "A 0.70 m radius wheel rotates once every 0.50 s. Find a_c at the rim.",
-            "zh": "A 0.70 m radius wheel rotates once every 0.50 s. Find a_c at the rim."
+            "zh": "半径为 0.70 m 的轮子每 0.50 s 转一圈。求轮缘处的 a_c。"
           },
           "solutionStrategy": {
             "en": "Use a_c = 4 pi^2 r / T^2.",
@@ -863,15 +863,15 @@
       "practiceQuestions": [
         {
           "en": "A runner travels at 6.0 m/s around a 25 m radius curve. Find a_c.",
-          "zh": "A runner travels at 6.0 m/s around a 25 m radius curve. Find a_c."
+          "zh": "跑步者以 6.0 m/s 通过半径 25 m 的弯道，求 a_c。"
         },
         {
           "en": "A fan blade has frequency 30 Hz and radius 0.12 m. Find tip speed.",
-          "zh": "A fan blade has frequency 30 Hz and radius 0.12 m. Find tip speed."
+          "zh": "风扇叶片频率为 30 Hz，半径为 0.12 m，求叶尖速率。"
         },
         {
           "en": "Why does a released hammer fly tangent to the circle?",
-          "zh": "Why does a released hammer fly tangent to the circle?"
+          "zh": "为什么链球被释放后会沿圆的切线方向飞出？"
         }
       ]
     },
@@ -879,11 +879,11 @@
       "id": "3.3",
       "title": {
         "en": "Centripetal Force",
-        "zh": "Centripetal Force"
+        "zh": "向心力"
       },
       "summary": {
         "en": "Students connect inward acceleration to the net inward force produced by real forces.",
-        "zh": "Students connect inward acceleration to the net inward force produced by real forces."
+        "zh": "学生把向内加速度与真实力产生的向内合力联系起来。"
       },
       "coreIdeas": [
         {
@@ -896,7 +896,7 @@
         },
         {
           "en": "tension",
-          "zh": "tension"
+          "zh": "张力"
         },
         {
           "en": "friction in curves",
@@ -904,7 +904,7 @@
         },
         {
           "en": "banked curves",
-          "zh": "banked curves"
+          "zh": "倾斜弯道"
         }
       ],
       "conceptIds": [
@@ -932,7 +932,7 @@
         },
         {
           "en": "tension",
-          "zh": "tension"
+          "zh": "张力"
         },
         {
           "en": "friction in curves",
@@ -940,7 +940,7 @@
         },
         {
           "en": "banked curves",
-          "zh": "banked curves"
+          "zh": "倾斜弯道"
         }
       ],
       "vocabulary": [
@@ -951,7 +951,7 @@
           },
           "meaning": {
             "en": "The net inward force for circular motion.",
-            "zh": "The net inward force for circular motion."
+            "zh": "圆周运动所需的向内合力。"
           }
         },
         {
@@ -961,17 +961,17 @@
           },
           "meaning": {
             "en": "The sum of force components along the radius.",
-            "zh": "The sum of force components along the radius."
+            "zh": "沿半径方向各力分量的和。"
           }
         },
         {
           "term": {
             "en": "Tension",
-            "zh": "Tension"
+            "zh": "张力"
           },
           "meaning": {
             "en": "A pulling force that can provide inward force.",
-            "zh": "A pulling force that can provide inward force."
+            "zh": "能够提供向内力的拉力。"
           }
         },
         {
@@ -981,17 +981,17 @@
           },
           "meaning": {
             "en": "Friction that can help turn a vehicle without slipping.",
-            "zh": "Friction that can help turn a vehicle without slipping."
+            "zh": "帮助车辆不打滑转弯的摩擦力。"
           }
         },
         {
           "term": {
             "en": "Banked curve",
-            "zh": "Banked curve"
+            "zh": "倾斜弯道"
           },
           "meaning": {
             "en": "A tilted curve where the normal force has an inward component.",
-            "zh": "A tilted curve where the normal force has an inward component."
+            "zh": "路面倾斜、支持力具有向内分量的弯道。"
           }
         }
       ],
@@ -1000,22 +1000,22 @@
           "formula": "F_c = m v^2 / r",
           "meaning": {
             "en": "Net inward force required for circular motion.",
-            "zh": "Net inward force required for circular motion."
+            "zh": "圆周运动所需的向内合力。"
           },
           "whenToUse": {
             "en": "Use after drawing the free-body diagram.",
-            "zh": "Use after drawing the free-body diagram."
+            "zh": "画出受力图后使用。"
           },
           "use": {
             "en": "Use after drawing the free-body diagram.",
-            "zh": "Use after drawing the free-body diagram."
+            "zh": "画出受力图后使用。"
           }
         },
         {
           "formula": "Sigma F_radial = m v^2 / r",
           "meaning": {
             "en": "Newtons second law along the radius.",
-            "zh": "Newtons second law along the radius."
+            "zh": "沿半径方向应用牛顿第二定律。"
           },
           "whenToUse": {
             "en": "Use to combine real forces.",
@@ -1045,46 +1045,46 @@
       "conceptualExplanations": [
         {
           "en": "Centripetal force is the inward net force, not an extra FBD arrow.",
-          "zh": "Centripetal force is the inward net force, not an extra FBD arrow."
+          "zh": "向心力是向内合力，不是在受力图中额外添加的一种力。"
         },
         {
           "en": "If the inward force disappears, the object moves tangent to the path.",
-          "zh": "If the inward force disappears, the object moves tangent to the path."
+          "zh": "如果向内力消失，物体会沿路径切线方向运动。"
         },
         {
           "en": "Increasing speed has a squared effect on required inward force.",
-          "zh": "Increasing speed has a squared effect on required inward force."
+          "zh": "速率增大对所需向内力有平方倍影响。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Drawing centripetal force as a separate force.",
-            "zh": "Drawing centripetal force as a separate force."
+            "zh": "误把向心力画成单独的一种力。"
           },
           "correction": {
             "en": "Label real forces and set the inward net force equal to m v^2/r.",
-            "zh": "Label real forces and set the inward net force equal to m v^2/r."
+            "zh": "标出真实力，并令向内合力等于 m v^2/r。"
           }
         },
         {
           "mistake": {
             "en": "Released objects move radially outward.",
-            "zh": "Released objects move radially outward."
+            "zh": "误以为释放后的物体会沿半径向外运动。"
           },
           "correction": {
             "en": "They continue tangent to the circle.",
-            "zh": "They continue tangent to the circle."
+            "zh": "它们会沿圆的切线方向继续运动。"
           }
         },
         {
           "mistake": {
             "en": "Friction always opposes the direction of travel.",
-            "zh": "Friction always opposes the direction of travel."
+            "zh": "误以为摩擦力总是与运动方向相反。"
           },
           "correction": {
             "en": "Static friction can point toward the centre in a flat turn.",
-            "zh": "Static friction can point toward the centre in a flat turn."
+            "zh": "在水平转弯中，静摩擦力可以指向圆心。"
           }
         }
       ],
@@ -1092,7 +1092,7 @@
         {
           "problem": {
             "en": "A 0.20 kg ball moves at 4.0 m/s in a horizontal circle of radius 0.80 m. Find tension.",
-            "zh": "A 0.20 kg ball moves at 4.0 m/s in a horizontal circle of radius 0.80 m. Find tension."
+            "zh": "一个 0.20 kg 的小球以 4.0 m/s 在半径 0.80 m 的水平圆周上运动，求绳子的张力。"
           },
           "solutionStrategy": {
             "en": "Use F_T = m v^2/r.",
@@ -1107,15 +1107,15 @@
       "practiceQuestions": [
         {
           "en": "Find the required inward force for a 1200 kg car at 18 m/s around a 50 m curve.",
-          "zh": "Find the required inward force for a 1200 kg car at 18 m/s around a 50 m curve."
+          "zh": "一辆 1200 kg 的汽车以 18 m/s 通过半径 50 m 的弯道，求所需向内力。"
         },
         {
           "en": "Why do wet roads make high-speed turns dangerous?",
-          "zh": "Why do wet roads make high-speed turns dangerous?"
+          "zh": "为什么湿滑路面会使高速转弯更危险？"
         },
         {
           "en": "A string breaks while a ball moves in a circle. Sketch the path.",
-          "zh": "A string breaks while a ball moves in a circle. Sketch the path."
+          "zh": "小球做圆周运动时细绳断裂，画出之后的运动路径。"
         }
       ]
     },
@@ -1123,11 +1123,11 @@
       "id": "3.4",
       "title": {
         "en": "Rotating Frames of Reference",
-        "zh": "Rotating Frames of Reference"
+        "zh": "旋转参考系"
       },
       "summary": {
         "en": "Students distinguish centrifugal and Coriolis effects from real contact and gravitational forces.",
-        "zh": "Students distinguish centrifugal and Coriolis effects from real contact and gravitational forces."
+        "zh": "学生区分离心效应、科里奥利效应与真实的接触力和重力。"
       },
       "coreIdeas": [
         {
@@ -1207,7 +1207,7 @@
           },
           "meaning": {
             "en": "An outward fictitious force in a rotating frame.",
-            "zh": "An outward fictitious force in a rotating frame."
+            "zh": "旋转参考系中的向外表观力。"
           }
         },
         {
@@ -1217,7 +1217,7 @@
           },
           "meaning": {
             "en": "An apparent sideways deflection in a rotating frame.",
-            "zh": "An apparent sideways deflection in a rotating frame."
+            "zh": "旋转参考系中观察到的侧向表观偏转。"
           }
         },
         {
@@ -1227,7 +1227,7 @@
           },
           "meaning": {
             "en": "A gravity-like support-force effect created by rotation.",
-            "zh": "A gravity-like support-force effect created by rotation."
+            "zh": "由旋转产生的类似重力感的支持力效果。"
           }
         },
         {
@@ -1247,7 +1247,7 @@
           },
           "meaning": {
             "en": "A rapidly rotating device used to create large apparent weight effects or separate materials.",
-            "zh": "A rapidly rotating device used to create large apparent weight effects or separate materials."
+            "zh": "一种快速旋转的装置，可用来产生较大的表观重量效应或分离物质。"
           }
         }
       ],
@@ -1271,7 +1271,7 @@
           "formula": "v = omega r",
           "meaning": {
             "en": "Tangential speed from angular speed and radius.",
-            "zh": "Tangential speed from angular speed and radius."
+            "zh": "由角速度和半径求切向速率。"
           },
           "whenToUse": {
             "en": "Use to connect rotation rate to linear speed.",
@@ -1301,22 +1301,22 @@
       "conceptualExplanations": [
         {
           "en": "From the ground frame, a real inward force bends the path.",
-          "zh": "From the ground frame, a real inward force bends the path."
+          "zh": "从地面参考系看，真实的向内力使路径弯曲。"
         },
         {
           "en": "From the rotating frame, an outward fictitious force may describe the sensation.",
-          "zh": "From the rotating frame, an outward fictitious force may describe the sensation."
+          "zh": "从旋转参考系看，可以用向外的惯性力描述这种感觉。"
         },
         {
           "en": "Coriolis effects appear when an object moves across a rotating surface.",
-          "zh": "Coriolis effects appear when an object moves across a rotating surface."
+          "zh": "当物体在旋转表面上运动时，会出现科里奥利效应。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Centrifugal force is the real force throwing riders outward.",
-            "zh": "Centrifugal force is the real force throwing riders outward."
+            "zh": "误以为离心力是真正把乘客向外甩的力。"
           },
           "correction": {
             "en": "The real force on the rider is inward.",
@@ -1336,11 +1336,11 @@
         {
           "mistake": {
             "en": "Centrifugal and Coriolis effects are the same.",
-            "zh": "Centrifugal and Coriolis effects are the same."
+            "zh": "误以为离心效应和科里奥利效应相同。"
           },
           "correction": {
             "en": "Coriolis is a sideways deflection of moving objects in a rotating frame.",
-            "zh": "Coriolis is a sideways deflection of moving objects in a rotating frame."
+            "zh": "科里奥利效应是在旋转参考系中运动物体出现的侧向偏转。"
           }
         }
       ],
@@ -1348,7 +1348,7 @@
         {
           "problem": {
             "en": "A space habitat has radius 40 m and needs 9.8 m/s^2 at the rim. Find rim speed.",
-            "zh": "A space habitat has radius 40 m and needs 9.8 m/s^2 at the rim. Find rim speed."
+            "zh": "一个太空居住舱半径为 40 m，需要在边缘产生 9.8 m/s^2 的向心加速度。求边缘速率。"
           },
           "solutionStrategy": {
             "en": "Use a_c = v^2/r.",
@@ -1363,7 +1363,7 @@
       "practiceQuestions": [
         {
           "en": "Describe forces on a rider pressed against the wall of a spinning ride.",
-          "zh": "Describe forces on a rider pressed against the wall of a spinning ride."
+          "zh": "描述旋转游乐设施中被压在墙上的乘客所受的力。"
         },
         {
           "en": "Why do pilots train in centrifuges?",
@@ -1371,7 +1371,7 @@
         },
         {
           "en": "Why does a ball rolled across a rotating platform appear to curve?",
-          "zh": "Why does a ball rolled across a rotating platform appear to curve?"
+          "zh": "为什么在旋转平台上滚动的小球看起来会弯曲？"
         }
       ]
     },
@@ -1379,11 +1379,11 @@
       "id": "3.5",
       "title": {
         "en": "Physics Journal: The Physics of Roller Coasters",
-        "zh": "Physics Journal: The Physics of Roller Coasters"
+        "zh": "物理日志：过山车中的物理"
       },
       "summary": {
         "en": "Students apply circular-motion models to loops, apparent weight, and safer clothoid design.",
-        "zh": "Students apply circular-motion models to loops, apparent weight, and safer clothoid design."
+        "zh": "学生把圆周运动模型应用于圆环、表观重量和更安全的回旋线形设计。"
       },
       "coreIdeas": [
         {
@@ -1392,7 +1392,7 @@
         },
         {
           "en": "normal force",
-          "zh": "normal force"
+          "zh": "支持力"
         },
         {
           "en": "minimum top speed",
@@ -1404,7 +1404,7 @@
         },
         {
           "en": "clothoid loop",
-          "zh": "clothoid loop"
+          "zh": "回旋线形圆环"
         }
       ],
       "conceptIds": [
@@ -1432,7 +1432,7 @@
         },
         {
           "en": "normal force",
-          "zh": "normal force"
+          "zh": "支持力"
         },
         {
           "en": "minimum top speed",
@@ -1444,7 +1444,7 @@
         },
         {
           "en": "clothoid loop",
-          "zh": "clothoid loop"
+          "zh": "回旋线形圆环"
         }
       ],
       "vocabulary": [
@@ -1455,7 +1455,7 @@
           },
           "meaning": {
             "en": "Circular motion where gravity changes its radial role.",
-            "zh": "Circular motion where gravity changes its radial role."
+            "zh": "重力在不同位置承担不同径向作用的圆周运动。"
           }
         },
         {
@@ -1475,13 +1475,13 @@
           },
           "meaning": {
             "en": "The least speed needed at the top to maintain contact.",
-            "zh": "The least speed needed at the top to maintain contact."
+            "zh": "在顶端保持接触所需的最小速率。"
           }
         },
         {
           "term": {
             "en": "Clothoid loop",
-            "zh": "Clothoid loop"
+            "zh": "回旋线形圆环"
           },
           "meaning": {
             "en": "A loop shape whose radius changes.",
@@ -1519,7 +1519,7 @@
           "formula": "F_N + mg = m v^2/r",
           "meaning": {
             "en": "Top of loop radial equation with inward downward.",
-            "zh": "Top of loop radial equation with inward downward."
+            "zh": "圆环顶端的径向方程，此时向内方向向下。"
           },
           "whenToUse": {
             "en": "Use at the top.",
@@ -1534,7 +1534,7 @@
           "formula": "F_N - mg = m v^2/r",
           "meaning": {
             "en": "Bottom of loop radial equation with inward upward.",
-            "zh": "Bottom of loop radial equation with inward upward."
+            "zh": "圆环底端的径向方程，此时向内方向向上。"
           },
           "whenToUse": {
             "en": "Use at the bottom.",
@@ -1549,32 +1549,32 @@
       "conceptualExplanations": [
         {
           "en": "At the top, gravity helps provide inward force.",
-          "zh": "At the top, gravity helps provide inward force."
+          "zh": "在顶端，重力帮助提供向内力。"
         },
         {
           "en": "At the bottom, the track must push upward more strongly than weight.",
-          "zh": "At the bottom, the track must push upward more strongly than weight."
+          "zh": "在底端，轨道向上的支持力必须大于重力。"
         },
         {
           "en": "Changing radius controls required speed and apparent weight.",
-          "zh": "Changing radius controls required speed and apparent weight."
+          "zh": "改变半径可以控制所需速率和表观重量。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Riders are weightless at the top of every loop.",
-            "zh": "Riders are weightless at the top of every loop."
+            "zh": "误以为乘客在每个圆环顶端都会失重。"
           },
           "correction": {
             "en": "Weight still acts; apparent weight depends on normal force.",
-            "zh": "Weight still acts; apparent weight depends on normal force."
+            "zh": "重力仍然存在；表观重量取决于支持力。"
           }
         },
         {
           "mistake": {
             "en": "The same force equation works everywhere without sign changes.",
-            "zh": "The same force equation works everywhere without sign changes."
+            "zh": "误以为同一个受力方程在各位置都能直接使用而不需改变符号。"
           },
           "correction": {
             "en": "Choose inward separately at each location.",
@@ -1596,7 +1596,7 @@
         {
           "problem": {
             "en": "Find the minimum speed at the top of a loop of radius 7.5 m.",
-            "zh": "Find the minimum speed at the top of a loop of radius 7.5 m."
+            "zh": "求半径 7.5 m 的圆环顶端所需的最小速率。"
           },
           "solutionStrategy": {
             "en": "Set F_N = 0 and use v_min = sqrt(gr).",
@@ -1615,7 +1615,7 @@
         },
         {
           "en": "Why can riders feel heavier at the bottom of a loop?",
-          "zh": "Why can riders feel heavier at the bottom of a loop?"
+          "zh": "为什么乘客在圆环底端会感觉更重？"
         },
         {
           "en": "Why does changing loop radius improve safety?",
@@ -1627,11 +1627,11 @@
       "id": "3.6",
       "title": {
         "en": "Explore an Issue in Dynamics",
-        "zh": "Explore an Issue in Dynamics"
+        "zh": "探究动力学议题"
       },
       "summary": {
         "en": "Students evaluate how technology affects athletic performance, fairness, safety, and access.",
-        "zh": "Students evaluate how technology affects athletic performance, fairness, safety, and access."
+        "zh": "学生评价技术如何影响运动表现、公平性、安全性和可及性。"
       },
       "coreIdeas": [
         {
@@ -1644,11 +1644,11 @@
         },
         {
           "en": "fairness",
-          "zh": "fairness"
+          "zh": "公平性"
         },
         {
           "en": "safety",
-          "zh": "safety"
+          "zh": "安全"
         },
         {
           "en": "circular-motion connections",
@@ -1676,11 +1676,11 @@
         },
         {
           "en": "fairness",
-          "zh": "fairness"
+          "zh": "公平性"
         },
         {
           "en": "safety",
-          "zh": "safety"
+          "zh": "安全"
         },
         {
           "en": "circular-motion connections",
@@ -1695,7 +1695,7 @@
           },
           "meaning": {
             "en": "Equipment or design changes that alter athletic outcomes.",
-            "zh": "Equipment or design changes that alter athletic outcomes."
+            "zh": "会改变运动结果的装备或设计改进。"
           }
         },
         {
@@ -1705,23 +1705,23 @@
           },
           "meaning": {
             "en": "A claim supported with physics data and tradeoff analysis.",
-            "zh": "A claim supported with physics data and tradeoff analysis."
+            "zh": "由物理数据和权衡分析支持的观点。"
           }
         },
         {
           "term": {
             "en": "Fairness",
-            "zh": "Fairness"
+            "zh": "公平性"
           },
           "meaning": {
             "en": "Whether technology changes the meaning of competition.",
-            "zh": "Whether technology changes the meaning of competition."
+            "zh": "技术是否改变了比赛的意义。"
           }
         },
         {
           "term": {
             "en": "Safety",
-            "zh": "Safety"
+            "zh": "安全"
           },
           "meaning": {
             "en": "Design choices that reduce injury risk.",
@@ -1731,7 +1731,7 @@
         {
           "term": {
             "en": "Tradeoff",
-            "zh": "Tradeoff"
+            "zh": "权衡"
           },
           "meaning": {
             "en": "A benefit balanced against a cost or risk.",
@@ -1744,45 +1744,45 @@
           "formula": "F_c = m v^2/r",
           "meaning": {
             "en": "Circular-motion loads rise quickly with speed.",
-            "zh": "Circular-motion loads rise quickly with speed."
+            "zh": "圆周运动中的受力会随速率快速增大。"
           },
           "whenToUse": {
             "en": "Use when equipment affects turning speed or radius.",
-            "zh": "Use when equipment affects turning speed or radius."
+            "zh": "当装备影响转弯速率或半径时使用。"
           },
           "use": {
             "en": "Use when equipment affects turning speed or radius.",
-            "zh": "Use when equipment affects turning speed or radius."
+            "zh": "当装备影响转弯速率或半径时使用。"
           }
         },
         {
           "formula": "W = F d cos theta",
           "meaning": {
             "en": "Work-energy thinking compares energy transfer in equipment.",
-            "zh": "Work-energy thinking compares energy transfer in equipment."
+            "zh": "功-能思想可用于比较装备中的能量转移。"
           },
           "whenToUse": {
             "en": "Use when technology stores, returns, or dissipates energy.",
-            "zh": "Use when technology stores, returns, or dissipates energy."
+            "zh": "当技术会储存、返还或耗散能量时使用。"
           },
           "use": {
             "en": "Use when technology stores, returns, or dissipates energy.",
-            "zh": "Use when technology stores, returns, or dissipates energy."
+            "zh": "当技术会储存、返还或耗散能量时使用。"
           }
         }
       ],
       "conceptualExplanations": [
         {
           "en": "Technology can change force, energy transfer, materials, or safety margins.",
-          "zh": "Technology can change force, energy transfer, materials, or safety margins."
+          "zh": "技术可以改变力、能量转移、材料性能或安全余量。"
         },
         {
           "en": "Good issue analysis separates measurable physics from values such as fairness and cost.",
-          "zh": "Good issue analysis separates measurable physics from values such as fairness and cost."
+          "zh": "好的议题分析会区分可测量的物理效果与公平、成本等价值判断。"
         },
         {
           "en": "Circular motion appears in turns, spins, swings, and protective equipment.",
-          "zh": "Circular motion appears in turns, spins, swings, and protective equipment."
+          "zh": "转弯、旋转、挥动和防护装备中都会出现圆周运动。"
         }
       ],
       "commonMisconceptions": [
@@ -1793,17 +1793,17 @@
           },
           "correction": {
             "en": "Evaluate rule goals, access, safety, and advantage size.",
-            "zh": "Evaluate rule goals, access, safety, and advantage size."
+            "zh": "要评价规则目标、可及性、安全性和优势大小。"
           }
         },
         {
           "mistake": {
             "en": "Safety is unrelated to performance technology.",
-            "zh": "Safety is unrelated to performance technology."
+            "zh": "误以为安全性与运动技术无关。"
           },
           "correction": {
             "en": "Many technologies reduce injury as well as improve results.",
-            "zh": "Many technologies reduce injury as well as improve results."
+            "zh": "许多技术既能减少伤害，也能提升成绩。"
           }
         },
         {
@@ -1821,30 +1821,30 @@
         {
           "problem": {
             "en": "A new shoe stores and returns elastic energy better. List two benefits and one fairness concern.",
-            "zh": "A new shoe stores and returns elastic energy better. List two benefits and one fairness concern."
+            "zh": "一种新鞋能更好地储存并返还弹性势能。列出两个好处和一个公平性顾虑。"
           },
           "solutionStrategy": {
             "en": "Connect energy return and reduced losses to performance; discuss access or rules.",
-            "zh": "Connect energy return and reduced losses to performance; discuss access or rules."
+            "zh": "把能量返还和能量损失减少与表现联系起来，并讨论可及性或规则。"
           },
           "answer": {
             "en": "Better energy return can improve speed, but cost or advantage may raise fairness concerns.",
-            "zh": "Better energy return can improve speed, but cost or advantage may raise fairness concerns."
+            "zh": "更好的能量返还可能提高速度，但成本或优势过大可能引发公平性问题。"
           }
         }
       ],
       "practiceQuestions": [
         {
           "en": "Choose one sports technology and identify its physics principle.",
-          "zh": "Choose one sports technology and identify its physics principle."
+          "zh": "选择一项运动技术，并指出其物理原理。"
         },
         {
           "en": "Should competitions limit equipment materials? Defend with evidence.",
-          "zh": "Should competitions limit equipment materials? Defend with evidence."
+          "zh": "比赛是否应该限制装备材料？请用证据支持你的观点。"
         },
         {
           "en": "How might circular-motion forces influence helmet, skate, or bicycle design?",
-          "zh": "How might circular-motion forces influence helmet, skate, or bicycle design?"
+          "zh": "圆周运动中的力可能如何影响头盔、冰鞋或自行车设计？"
         }
       ]
     }
@@ -1853,7 +1853,7 @@
     "chapterBigIdea": {
       "english": {
         "en": "Chapter 3 extends dynamics into circular motion. Constant speed can still mean acceleration because velocity changes direction. Students analyze circular motion from an inertial frame first, identify real inward forces, then compare what a rider or rotating observer experiences in a non-inertial frame.",
-        "zh": "Chapter 3 extends dynamics into circular motion. Constant speed can still mean acceleration because velocity changes direction. Students analyze circular motion from an inertial frame first, identify real inward forces, then compare what a rider or rotating observer experiences in a non-inertial frame."
+        "zh": "第 3 章把动力学拓展到圆周运动。由于速度方向会改变，速率恒定仍可能意味着存在加速度。学生先从惯性参考系分析圆周运动，找出真实的向内力，再比较乘客或旋转观察者在非惯性参考系中的体验。"
       }
     },
     "coreConcepts": [
@@ -1864,7 +1864,7 @@
         },
         "english": {
           "en": "The same event can look different to different observers.",
-          "zh": "The same event can look different to different observers."
+          "zh": "同一事件在不同观察者看来可能不同。"
         }
       },
       {
@@ -1874,7 +1874,7 @@
         },
         "english": {
           "en": "Centripetal acceleration and centripetal force point toward the centre.",
-          "zh": "Centripetal acceleration and centripetal force point toward the centre."
+          "zh": "向心加速度和向心力都指向圆心。"
         }
       },
       {
@@ -1884,7 +1884,7 @@
         },
         "english": {
           "en": "Tension, friction, gravity, or normal force may provide the inward net force.",
-          "zh": "Tension, friction, gravity, or normal force may provide the inward net force."
+          "zh": "张力、摩擦力、重力或支持力都可能提供向内合力。"
         }
       },
       {
@@ -1894,7 +1894,7 @@
         },
         "english": {
           "en": "Centrifugal and Coriolis forces are useful descriptions inside rotating frames.",
-          "zh": "Centrifugal and Coriolis forces are useful descriptions inside rotating frames."
+          "zh": "离心力和科里奥利力是在旋转参考系中有用的描述。"
         }
       },
       {
@@ -1904,7 +1904,7 @@
         },
         "english": {
           "en": "Roller coasters, centrifuges, and artificial gravity balance speed, radius, force, and human safety.",
-          "zh": "Roller coasters, centrifuges, and artificial gravity balance speed, radius, force, and human safety."
+          "zh": "过山车、离心机和人工重力都需要平衡速率、半径、力和人体安全。"
         }
       }
     ],
@@ -1916,7 +1916,7 @@
         },
         "meaning": {
           "en": "The observer or coordinate system used to describe motion.",
-          "zh": "The observer or coordinate system used to describe motion."
+          "zh": "用于描述运动的观察者或坐标系。"
         }
       },
       {
@@ -1926,7 +1926,7 @@
         },
         "meaning": {
           "en": "A frame where Newtons first law holds without apparent forces.",
-          "zh": "A frame where Newtons first law holds without apparent forces."
+          "zh": "不需要引入表观力也能满足牛顿第一定律的参考系。"
         }
       },
       {
@@ -1946,17 +1946,17 @@
         },
         "meaning": {
           "en": "An apparent force used in a non-inertial frame.",
-          "zh": "An apparent force used in a non-inertial frame."
+          "zh": "在非惯性参考系中使用的表观力。"
         }
       },
       {
         "term": {
           "en": "Uniform circular motion",
-          "zh": "Uniform circular motion"
+          "zh": "匀速圆周运动"
         },
         "meaning": {
           "en": "Constant-speed motion around a circle.",
-          "zh": "Constant-speed motion around a circle."
+          "zh": "绕圆周做速率不变的运动。"
         }
       },
       {
@@ -1966,13 +1966,13 @@
         },
         "meaning": {
           "en": "Acceleration directed toward the centre.",
-          "zh": "Acceleration directed toward the centre."
+          "zh": "方向指向圆心的加速度。"
         }
       },
       {
         "term": {
           "en": "Period",
-          "zh": "Period"
+          "zh": "周期"
         },
         "meaning": {
           "en": "Time for one complete cycle.",
@@ -1982,7 +1982,7 @@
       {
         "term": {
           "en": "Frequency",
-          "zh": "Frequency"
+          "zh": "频率"
         },
         "meaning": {
           "en": "Cycles per second.",
@@ -1996,7 +1996,7 @@
         },
         "meaning": {
           "en": "The net inward force for circular motion.",
-          "zh": "The net inward force for circular motion."
+          "zh": "圆周运动所需的向内合力。"
         }
       },
       {
@@ -2006,7 +2006,7 @@
         },
         "meaning": {
           "en": "An outward fictitious force in a rotating frame.",
-          "zh": "An outward fictitious force in a rotating frame."
+          "zh": "旋转参考系中的向外表观力。"
         }
       },
       {
@@ -2016,7 +2016,7 @@
         },
         "meaning": {
           "en": "An apparent sideways deflection in a rotating frame.",
-          "zh": "An apparent sideways deflection in a rotating frame."
+          "zh": "旋转参考系中观察到的侧向表观偏转。"
         }
       },
       {
@@ -2026,7 +2026,7 @@
         },
         "meaning": {
           "en": "A gravity-like support-force effect created by rotation.",
-          "zh": "A gravity-like support-force effect created by rotation."
+          "zh": "由旋转产生的类似重力感的支持力效果。"
         }
       },
       {
@@ -2044,7 +2044,7 @@
       {
         "from": {
           "en": "Frame Choice",
-          "zh": "Frame Choice"
+          "zh": "参考系选择"
         },
         "to": {
           "en": "Fictitious Forces",
@@ -2052,45 +2052,45 @@
         },
         "english": {
           "en": "Fictitious forces appear when motion is described from an accelerating frame.",
-          "zh": "Fictitious forces appear when motion is described from an accelerating frame."
+          "zh": "当从加速参考系描述运动时，会出现惯性力。"
         }
       },
       {
         "from": {
           "en": "Speed",
-          "zh": "Speed"
+          "zh": "速率"
         },
         "to": {
           "en": "Centripetal Acceleration",
-          "zh": "Centripetal Acceleration"
+          "zh": "向心加速度"
         },
         "english": {
           "en": "For fixed radius, higher speed greatly increases inward acceleration.",
-          "zh": "For fixed radius, higher speed greatly increases inward acceleration."
+          "zh": "半径固定时，速率越高，向内加速度越大。"
         }
       },
       {
         "from": {
           "en": "Centripetal Acceleration",
-          "zh": "Centripetal Acceleration"
+          "zh": "向心加速度"
         },
         "to": {
           "en": "Centripetal Force",
-          "zh": "Centripetal Force"
+          "zh": "向心力"
         },
         "english": {
           "en": "Newtons second law connects inward acceleration to inward net force.",
-          "zh": "Newtons second law connects inward acceleration to inward net force."
+          "zh": "牛顿第二定律把向内加速度与向内合力联系起来。"
         }
       },
       {
         "from": {
           "en": "Normal Force",
-          "zh": "Normal Force"
+          "zh": "支持力"
         },
         "to": {
           "en": "Apparent Weight",
-          "zh": "Apparent Weight"
+          "zh": "表观重量"
         },
         "english": {
           "en": "The support force is what a rider feels.",
@@ -2100,15 +2100,15 @@
       {
         "from": {
           "en": "Loop Radius",
-          "zh": "Loop Radius"
+          "zh": "圆环半径"
         },
         "to": {
           "en": "Safety",
-          "zh": "Safety"
+          "zh": "安全"
         },
         "english": {
           "en": "Changing radius changes required speed and apparent weight.",
-          "zh": "Changing radius changes required speed and apparent weight."
+          "zh": "改变半径会改变所需速率和表观重量。"
         }
       }
     ],
@@ -2140,7 +2140,7 @@
         },
         "meaning": {
           "en": "Makes circular force problems Newtons second law.",
-          "zh": "Makes circular force problems Newtons second law."
+          "zh": "把圆周受力问题转化为牛顿第二定律问题。"
         }
       },
       {
@@ -2150,7 +2150,7 @@
         },
         "meaning": {
           "en": "Comes from minimum contact at the top of a vertical loop.",
-          "zh": "Comes from minimum contact at the top of a vertical loop."
+          "zh": "来自竖直圆环顶端刚好保持接触的条件。"
         }
       }
     ],
@@ -2158,19 +2158,19 @@
       {
         "english": {
           "en": "If inward force stops, the object continues tangent to the circle.",
-          "zh": "If inward force stops, the object continues tangent to the circle."
+          "zh": "如果向内力停止，物体会沿圆的切线继续运动。"
         }
       },
       {
         "english": {
           "en": "In a rotating ride, the rider may feel pushed outward even though the real force is inward.",
-          "zh": "In a rotating ride, the rider may feel pushed outward even though the real force is inward."
+          "zh": "在旋转游乐设施中，虽然真实力向内，乘客可能感觉被向外推。"
         }
       },
       {
         "english": {
           "en": "Artificial gravity is a support-force effect created by rotation.",
-          "zh": "Artificial gravity is a support-force effect created by rotation."
+          "zh": "人工重力是由旋转产生的支持力效果。"
         }
       }
     ],
@@ -2189,11 +2189,11 @@
             },
             "whenToUse": {
               "en": "Use between time per revolution and cycles per second.",
-              "zh": "Use between time per revolution and cycles per second."
+              "zh": "用于在每转时间和每秒转数之间转换。"
             },
             "use": {
               "en": "Use between time per revolution and cycles per second.",
-              "zh": "Use between time per revolution and cycles per second."
+              "zh": "用于在每转时间和每秒转数之间转换。"
             }
           },
           {
@@ -2268,7 +2268,7 @@
             "formula": "F_c = m v^2 / r",
             "meaning": {
               "en": "Net inward force required for circular motion.",
-              "zh": "Net inward force required for circular motion."
+              "zh": "圆周运动所需的向内合力。"
             },
             "whenToUse": {
               "en": "Use after identifying real inward forces.",
@@ -2306,7 +2306,7 @@
             "formula": "F_net,c = m v^2 / r",
             "meaning": {
               "en": "Radial force balance changes at top, bottom, and sides.",
-              "zh": "Radial force balance changes at top, bottom, and sides."
+              "zh": "顶端、底端和侧面位置的径向受力平衡不同。"
             },
             "whenToUse": {
               "en": "Choose inward as positive.",
@@ -2321,7 +2321,7 @@
             "formula": "v_min = sqrt(g r)",
             "meaning": {
               "en": "Minimum top speed for an unattached object in a loop.",
-              "zh": "Minimum top speed for an unattached object in a loop."
+              "zh": "未固定物体在圆环顶端保持接触所需的最小速率。"
             },
             "whenToUse": {
               "en": "Use when normal force can just become zero.",
@@ -2343,7 +2343,7 @@
         },
         "strategy": {
           "en": "Describe one event from the ground frame and accelerating frame.",
-          "zh": "Describe one event from the ground frame and accelerating frame."
+          "zh": "分别从地面参考系和加速参考系描述同一事件。"
         }
       },
       {
@@ -2369,11 +2369,11 @@
       {
         "type": {
           "en": "Vertical loop",
-          "zh": "Vertical loop"
+          "zh": "竖直圆环"
         },
         "strategy": {
           "en": "Write a radial equation separately at top and bottom.",
-          "zh": "Write a radial equation separately at top and bottom."
+          "zh": "分别在顶端和底端写出径向方程。"
         }
       },
       {
@@ -2383,7 +2383,7 @@
         },
         "strategy": {
           "en": "Use radius and speed to explain coaster or centrifuge choices.",
-          "zh": "Use radius and speed to explain coaster or centrifuge choices."
+          "zh": "用半径和速率解释过山车或离心机的设计选择。"
         }
       }
     ],
@@ -2405,23 +2405,23 @@
         },
         "teacherResponse": {
           "en": "Use tangent velocity arrows around the circle.",
-          "zh": "Use tangent velocity arrows around the circle."
+          "zh": "在圆周上画出切向速度箭头。"
         }
       },
       {
         "mistake": {
           "en": "Calling centrifugal force a real outward interaction",
-          "zh": "Calling centrifugal force a real outward interaction"
+          "zh": "误把离心力当作真实的向外相互作用"
         },
         "teacherResponse": {
           "en": "Ask what object applies it in an inertial frame.",
-          "zh": "Ask what object applies it in an inertial frame."
+          "zh": "追问：在惯性参考系中，是什么物体施加了这个力？"
         }
       },
       {
         "mistake": {
           "en": "Using one sign convention for all loop positions",
-          "zh": "Using one sign convention for all loop positions"
+          "zh": "在圆环所有位置都使用同一个符号约定"
         },
         "teacherResponse": {
           "en": "Reset inward direction at each point.",
@@ -2433,7 +2433,7 @@
       {
         "question": {
           "en": "What changes if a car takes the same curve at twice the speed?",
-          "zh": "What changes if a car takes the same curve at twice the speed?"
+          "zh": "如果汽车以两倍速率通过同一弯道，会发生什么变化？"
         },
         "purpose": {
           "en": "Elicit the squared relationship.",
@@ -2453,7 +2453,7 @@
       {
         "question": {
           "en": "Why can a rider feel heavy at the bottom of a loop?",
-          "zh": "Why can a rider feel heavy at the bottom of a loop?"
+          "zh": "为什么乘客在圆环底部会感觉更重？"
         },
         "purpose": {
           "en": "Connect apparent weight to normal force.",
@@ -2467,7 +2467,7 @@
         },
         "purpose": {
           "en": "Connect support force and centripetal acceleration.",
-          "zh": "Connect support force and centripetal acceleration."
+          "zh": "把支持力和向心加速度联系起来。"
         }
       }
     ],
@@ -2513,7 +2513,7 @@
         },
         "lookFor": {
           "en": "Students connect acceleration to direction change.",
-          "zh": "Students connect acceleration to direction change."
+          "zh": "学生把加速度与方向变化联系起来。"
         }
       }
     ],
@@ -2539,7 +2539,7 @@
         },
         "prompt": {
           "en": "Explain centripetal versus centrifugal in two sentences.",
-          "zh": "Explain centripetal versus centrifugal in two sentences."
+          "zh": "用两句话解释向心与离心的区别。"
         }
       },
       {
@@ -2559,7 +2559,7 @@
         },
         "prompt": {
           "en": "Defend a coaster design choice with circular-motion evidence.",
-          "zh": "Defend a coaster design choice with circular-motion evidence."
+          "zh": "用圆周运动证据支持一种过山车设计选择。"
         }
       }
     ]
@@ -2567,7 +2567,7 @@
   "studentVersion": {
     "chapterBigQuestion": {
       "en": "Why do objects moving at constant speed in a circle still need a force?",
-      "zh": "Why do objects moving at constant speed in a circle still need a force?"
+      "zh": "为什么物体以恒定速率做圆周运动时仍然需要力？"
     },
     "knowledgeTree": [
       {
@@ -2603,7 +2603,7 @@
         },
         "meaning": {
           "en": "The observer or coordinate system used to describe motion.",
-          "zh": "The observer or coordinate system used to describe motion."
+          "zh": "用于描述运动的观察者或坐标系。"
         }
       },
       {
@@ -2613,7 +2613,7 @@
         },
         "meaning": {
           "en": "A frame where Newtons first law holds without apparent forces.",
-          "zh": "A frame where Newtons first law holds without apparent forces."
+          "zh": "不需要引入表观力也能满足牛顿第一定律的参考系。"
         }
       },
       {
@@ -2633,17 +2633,17 @@
         },
         "meaning": {
           "en": "An apparent force used in a non-inertial frame.",
-          "zh": "An apparent force used in a non-inertial frame."
+          "zh": "在非惯性参考系中使用的表观力。"
         }
       },
       {
         "term": {
           "en": "Uniform circular motion",
-          "zh": "Uniform circular motion"
+          "zh": "匀速圆周运动"
         },
         "meaning": {
           "en": "Constant-speed motion around a circle.",
-          "zh": "Constant-speed motion around a circle."
+          "zh": "绕圆周做速率不变的运动。"
         }
       },
       {
@@ -2653,13 +2653,13 @@
         },
         "meaning": {
           "en": "Acceleration directed toward the centre.",
-          "zh": "Acceleration directed toward the centre."
+          "zh": "方向指向圆心的加速度。"
         }
       },
       {
         "term": {
           "en": "Period",
-          "zh": "Period"
+          "zh": "周期"
         },
         "meaning": {
           "en": "Time for one complete cycle.",
@@ -2669,7 +2669,7 @@
       {
         "term": {
           "en": "Frequency",
-          "zh": "Frequency"
+          "zh": "频率"
         },
         "meaning": {
           "en": "Cycles per second.",
@@ -2683,7 +2683,7 @@
         },
         "meaning": {
           "en": "The net inward force for circular motion.",
-          "zh": "The net inward force for circular motion."
+          "zh": "圆周运动所需的向内合力。"
         }
       },
       {
@@ -2693,7 +2693,7 @@
         },
         "meaning": {
           "en": "An outward fictitious force in a rotating frame.",
-          "zh": "An outward fictitious force in a rotating frame."
+          "zh": "旋转参考系中的向外表观力。"
         }
       },
       {
@@ -2703,7 +2703,7 @@
         },
         "meaning": {
           "en": "An apparent sideways deflection in a rotating frame.",
-          "zh": "An apparent sideways deflection in a rotating frame."
+          "zh": "旋转参考系中观察到的侧向表观偏转。"
         }
       },
       {
@@ -2713,7 +2713,7 @@
         },
         "meaning": {
           "en": "A gravity-like support-force effect created by rotation.",
-          "zh": "A gravity-like support-force effect created by rotation."
+          "zh": "由旋转产生的类似重力感的支持力效果。"
         }
       },
       {
@@ -2742,11 +2742,11 @@
             },
             "whenToUse": {
               "en": "Use between time per revolution and cycles per second.",
-              "zh": "Use between time per revolution and cycles per second."
+              "zh": "用于在每转时间和每秒转数之间转换。"
             },
             "use": {
               "en": "Use between time per revolution and cycles per second.",
-              "zh": "Use between time per revolution and cycles per second."
+              "zh": "用于在每转时间和每秒转数之间转换。"
             }
           },
           {
@@ -2821,7 +2821,7 @@
             "formula": "F_c = m v^2 / r",
             "meaning": {
               "en": "Net inward force required for circular motion.",
-              "zh": "Net inward force required for circular motion."
+              "zh": "圆周运动所需的向内合力。"
             },
             "whenToUse": {
               "en": "Use after identifying real inward forces.",
@@ -2859,7 +2859,7 @@
             "formula": "F_net,c = m v^2 / r",
             "meaning": {
               "en": "Radial force balance changes at top, bottom, and sides.",
-              "zh": "Radial force balance changes at top, bottom, and sides."
+              "zh": "顶端、底端和侧面位置的径向受力平衡不同。"
             },
             "whenToUse": {
               "en": "Choose inward as positive.",
@@ -2874,7 +2874,7 @@
             "formula": "v_min = sqrt(g r)",
             "meaning": {
               "en": "Minimum top speed for an unattached object in a loop.",
-              "zh": "Minimum top speed for an unattached object in a loop."
+              "zh": "未固定物体在圆环顶端保持接触所需的最小速率。"
             },
             "whenToUse": {
               "en": "Use when normal force can just become zero.",
@@ -2891,81 +2891,81 @@
     "coreIdeas": [
       {
         "en": "A frame of reference is the viewpoint used to describe motion.",
-        "zh": "A frame of reference is the viewpoint used to describe motion."
+        "zh": "参考系是描述运动所采用的观察视角。"
       },
       {
         "en": "An inertial frame is not accelerating; a non-inertial frame is accelerating.",
-        "zh": "An inertial frame is not accelerating; a non-inertial frame is accelerating."
+        "zh": "惯性参考系不加速；非惯性参考系在加速。"
       },
       {
         "en": "Uniform circular motion has constant speed but changing velocity direction.",
-        "zh": "Uniform circular motion has constant speed but changing velocity direction."
+        "zh": "匀速圆周运动速率恒定，但速度方向不断改变。"
       },
       {
         "en": "Centripetal acceleration and net force point toward the centre.",
-        "zh": "Centripetal acceleration and net force point toward the centre."
+        "zh": "向心加速度和合力指向圆心。"
       },
       {
         "en": "Centrifugal and Coriolis forces are apparent forces used in rotating frames.",
-        "zh": "Centrifugal and Coriolis forces are apparent forces used in rotating frames."
+        "zh": "离心力和科里奥利力是在旋转参考系中使用的表观力。"
       },
       {
         "en": "Roller coaster design uses radius and speed to control apparent weight and safety.",
-        "zh": "Roller coaster design uses radius and speed to control apparent weight and safety."
+        "zh": "过山车设计利用半径和速率控制表观重量与安全性。"
       }
     ],
     "howToChooseFormula": [
       {
         "en": "If period or frequency is given, find speed first.",
-        "zh": "If period or frequency is given, find speed first."
+        "zh": "如果给出周期或频率，先求速率。"
       },
       {
         "en": "If force is requested, draw real forces and use inward as radial direction.",
-        "zh": "If force is requested, draw real forces and use inward as radial direction."
+        "zh": "如果要求力，先画真实受力，并把向内方向作为径向。"
       },
       {
         "en": "If the observer accelerates or rotates, decide whether a fictitious-force description is needed.",
-        "zh": "If the observer accelerates or rotates, decide whether a fictitious-force description is needed."
+        "zh": "如果观察者在加速或旋转，判断是否需要惯性力描述。"
       },
       {
         "en": "For vertical circles, write a new radial equation at each position.",
-        "zh": "For vertical circles, write a new radial equation at each position."
+        "zh": "对竖直圆周，在每个位置重新写径向方程。"
       }
     ],
     "commonMistakes": [
       {
         "en": "Constant speed does not mean zero acceleration in a circle.",
-        "zh": "Constant speed does not mean zero acceleration in a circle."
+        "zh": "在圆周运动中，速率恒定不代表加速度为零。"
       },
       {
         "en": "Centripetal force is not a separate force on the free-body diagram.",
-        "zh": "Centripetal force is not a separate force on the free-body diagram."
+        "zh": "向心力不是受力图上的一种额外力。"
       },
       {
         "en": "A released object moves tangent to the circle.",
-        "zh": "A released object moves tangent to the circle."
+        "zh": "被释放的物体沿圆的切线方向运动。"
       },
       {
         "en": "Apparent weight can change while mass and gravitational force stay the same.",
-        "zh": "Apparent weight can change while mass and gravitational force stay the same."
+        "zh": "质量和重力不变时，表观重量仍可能改变。"
       }
     ],
     "miniPracticeQuestions": [
       {
         "en": "A 2.0 kg object moves at 3.0 m/s in a 1.5 m radius circle. Find F_c.",
-        "zh": "A 2.0 kg object moves at 3.0 m/s in a 1.5 m radius circle. Find F_c."
+        "zh": "一个 2.0 kg 的物体以 3.0 m/s 在半径 1.5 m 的圆周上运动，求 F_c。"
       },
       {
         "en": "A ride has radius 12 m and period 4.0 s. Find speed and centripetal acceleration.",
-        "zh": "A ride has radius 12 m and period 4.0 s. Find speed and centripetal acceleration."
+        "zh": "某游乐设施半径 12 m，周期 4.0 s，求速率和向心加速度。"
       },
       {
         "en": "At the top of a roller coaster loop, explain why gravity helps provide centripetal force.",
-        "zh": "At the top of a roller coaster loop, explain why gravity helps provide centripetal force."
+        "zh": "解释为什么在过山车圆环顶端，重力有助于提供向心力。"
       },
       {
         "en": "Describe artificial gravity using real forces.",
-        "zh": "Describe artificial gravity using real forces."
+        "zh": "用真实力描述人工重力。"
       }
     ]
   },
@@ -2979,39 +2979,39 @@
     "diagnosticPlan": [
       {
         "en": "Ask whether constant speed always means zero acceleration.",
-        "zh": "Ask whether constant speed always means zero acceleration."
+        "zh": "提问：速率恒定是否一定意味着加速度为零？"
       },
       {
         "en": "Describe a turning car from inside and outside.",
-        "zh": "Describe a turning car from inside and outside."
+        "zh": "分别从车内和车外描述转弯汽车。"
       },
       {
         "en": "Check mass, weight, normal force, and net force.",
-        "zh": "Check mass, weight, normal force, and net force."
+        "zh": "检查质量、重力、支持力和合力。"
       }
     ],
     "openingQuestions": [
       {
         "en": "What does a passenger feel when a car turns sharply?",
-        "zh": "What does a passenger feel when a car turns sharply?"
+        "zh": "汽车急转弯时，乘客会有什么感觉？"
       },
       {
         "en": "If a ball on a string is released, what path does it take?",
-        "zh": "If a ball on a string is released, what path does it take?"
+        "zh": "如果释放绳上的小球，它会沿什么路径运动？"
       },
       {
         "en": "Can a space station create gravity by spinning?",
-        "zh": "Can a space station create gravity by spinning?"
+        "zh": "空间站能通过旋转产生重力吗？"
       }
     ],
     "boardWritingSequence": [
       {
         "en": "1. Frame of reference: inertial or non-inertial",
-        "zh": "1. Frame of reference: inertial or non-inertial"
+        "zh": "1. 参考系：惯性或非惯性"
       },
       {
         "en": "2. Uniform circular motion: velocity changes direction",
-        "zh": "2. Uniform circular motion: velocity changes direction"
+        "zh": "2. 匀速圆周运动：速度方向改变"
       },
       {
         "en": "3. a_c = v^2/r and v = 2 pi r/T",
@@ -3023,11 +3023,11 @@
       },
       {
         "en": "5. Rotating frames: centrifugal and Coriolis are fictitious",
-        "zh": "5. Rotating frames: centrifugal and Coriolis are fictitious"
+        "zh": "5. 旋转参考系：离心力和科里奥利力是表观力"
       },
       {
         "en": "6. Applications: coaster loops and artificial gravity",
-        "zh": "6. Applications: coaster loops and artificial gravity"
+        "zh": "6. 应用：过山车圆环和人工重力"
       }
     ],
     "teacherDialogue": [
@@ -3048,13 +3048,13 @@
         },
         "studentGoal": {
           "en": "Students see direction change as acceleration.",
-          "zh": "Students see direction change as acceleration."
+          "zh": "学生把方向改变看作加速度。"
         }
       },
       {
         "teacherMove": {
           "en": "Build the force equation from Newtons second law.",
-          "zh": "Build the force equation from Newtons second law."
+          "zh": "从牛顿第二定律建立受力方程。"
         },
         "studentGoal": {
           "en": "Students treat circular motion as dynamics.",
@@ -3064,11 +3064,11 @@
       {
         "teacherMove": {
           "en": "Compare ground-frame and rotating-frame explanations.",
-          "zh": "Compare ground-frame and rotating-frame explanations."
+          "zh": "比较地面参考系和旋转参考系的解释。"
         },
         "studentGoal": {
           "en": "Students separate real forces from apparent forces.",
-          "zh": "Students separate real forces from apparent forces."
+          "zh": "学生区分真实力和表观力。"
         }
       }
     ],
@@ -3096,7 +3096,7 @@
       {
         "lookFor": {
           "en": "Students explain apparent weight at top and bottom of a loop.",
-          "zh": "Students explain apparent weight at top and bottom of a loop."
+          "zh": "学生解释圆环顶端和底端的表观重量。"
         },
         "teachingPoint": {
           "en": "Normal force is the felt support force.",
@@ -3108,7 +3108,7 @@
       {
         "problem": {
           "en": "A 900 kg car takes a 35 m radius curve at 14 m/s. What inward force is required?",
-          "zh": "A 900 kg car takes a 35 m radius curve at 14 m/s. What inward force is required?"
+          "zh": "一辆 900 kg 的汽车以 14 m/s 通过半径 35 m 的弯道，需要多大的向内力？"
         },
         "solutionStrategy": {
           "en": "Use F_c = m v^2/r.",
@@ -3122,7 +3122,7 @@
       {
         "problem": {
           "en": "A rotating habitat radius 55 m needs a_c = 9.8 m/s^2. Find rim speed.",
-          "zh": "A rotating habitat radius 55 m needs a_c = 9.8 m/s^2. Find rim speed."
+          "zh": "一个半径 55 m 的旋转居住舱需要 a_c = 9.8 m/s^2，求边缘速率。"
         },
         "solutionStrategy": {
           "en": "Use v = sqrt(a_c r).",
@@ -3137,25 +3137,25 @@
     "exitTicket": [
       {
         "en": "Explain why an object in uniform circular motion accelerates.",
-        "zh": "Explain why an object in uniform circular motion accelerates."
+        "zh": "解释为什么做匀速圆周运动的物体有加速度。"
       },
       {
         "en": "Name one real force that can provide centripetal force.",
-        "zh": "Name one real force that can provide centripetal force."
+        "zh": "说出一种能提供向心力的真实力。"
       },
       {
         "en": "Describe centrifugal force in one accurate sentence.",
-        "zh": "Describe centrifugal force in one accurate sentence."
+        "zh": "用一句准确的话描述离心力。"
       }
     ],
     "homework": [
       {
         "en": "Complete period-to-acceleration, force-in-a-turn, and top-of-loop practice.",
-        "zh": "Complete period-to-acceleration, force-in-a-turn, and top-of-loop practice."
+        "zh": "完成周期到加速度、转弯受力和圆环顶端问题练习。"
       },
       {
         "en": "Write why clothoid loops are safer than circular loops.",
-        "zh": "Write why clothoid loops are safer than circular loops."
+        "zh": "说明为什么回旋线形圆环比圆形圆环更安全。"
       }
     ]
   },
@@ -3164,11 +3164,11 @@
       "id": "PHY-UCM-001",
       "title": {
         "en": "Frame of Reference",
-        "zh": "Frame of Reference"
+        "zh": "参考系"
       },
       "shortDefinition": {
         "en": "The coordinate system or observer viewpoint used to describe motion.",
-        "zh": "The coordinate system or observer viewpoint used to describe motion."
+        "zh": "用于描述运动的坐标系或观察者视角。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -3181,7 +3181,7 @@
       },
       "category": {
         "en": "conceptual-tool",
-        "zh": "conceptual-tool"
+        "zh": "概念工具"
       },
       "teachingNote": {
         "en": "Name the observer before interpreting motion.",
@@ -3192,11 +3192,11 @@
       "id": "PHY-UCM-002",
       "title": {
         "en": "Inertial Frame",
-        "zh": "Inertial Frame"
+        "zh": "惯性参考系"
       },
       "shortDefinition": {
         "en": "A frame at rest or moving with constant velocity where Newtons first law holds.",
-        "zh": "A frame at rest or moving with constant velocity where Newtons first law holds."
+        "zh": "静止或做匀速直线运动、牛顿第一定律成立的参考系。"
       },
       "dependsOn": [
         "PHY-UCM-001"
@@ -3211,22 +3211,22 @@
       },
       "category": {
         "en": "reference-frame",
-        "zh": "reference-frame"
+        "zh": "参考系"
       },
       "teachingNote": {
         "en": "Constant velocity is inertial; acceleration is the issue.",
-        "zh": "Constant velocity is inertial; acceleration is the issue."
+        "zh": "匀速直线运动属于惯性情形；关键在于是否加速。"
       }
     },
     {
       "id": "PHY-UCM-003",
       "title": {
         "en": "Non-Inertial Frame",
-        "zh": "Non-Inertial Frame"
+        "zh": "非惯性参考系"
       },
       "shortDefinition": {
         "en": "An accelerating frame where motion may appear to require fictitious forces.",
-        "zh": "An accelerating frame where motion may appear to require fictitious forces."
+        "zh": "正在加速的参考系，在其中描述运动时可能需要引入惯性力。"
       },
       "dependsOn": [
         "PHY-UCM-001",
@@ -3243,7 +3243,7 @@
       },
       "category": {
         "en": "reference-frame",
-        "zh": "reference-frame"
+        "zh": "参考系"
       },
       "teachingNote": {
         "en": "Connect buses, elevators, and rotating rides.",
@@ -3254,11 +3254,11 @@
       "id": "PHY-UCM-004",
       "title": {
         "en": "Fictitious Force",
-        "zh": "Fictitious Force"
+        "zh": "惯性力"
       },
       "shortDefinition": {
         "en": "An apparent force introduced in a non-inertial frame.",
-        "zh": "An apparent force introduced in a non-inertial frame."
+        "zh": "在非惯性参考系中引入的表观力。"
       },
       "dependsOn": [
         "PHY-UCM-003"
@@ -3273,22 +3273,22 @@
       },
       "category": {
         "en": "conceptual-tool",
-        "zh": "conceptual-tool"
+        "zh": "概念工具"
       },
       "teachingNote": {
         "en": "The sensation can be real even when no interaction force causes it.",
-        "zh": "The sensation can be real even when no interaction force causes it."
+        "zh": "即使没有相互作用力造成这种感觉，感觉本身也可以是真实的。"
       }
     },
     {
       "id": "PHY-UCM-005",
       "title": {
         "en": "Uniform Circular Motion",
-        "zh": "Uniform Circular Motion"
+        "zh": "匀速圆周运动"
       },
       "shortDefinition": {
         "en": "Motion at constant speed around a circular path.",
-        "zh": "Motion at constant speed around a circular path."
+        "zh": "沿圆形路径做速率不变的运动。"
       },
       "dependsOn": [
         "PHY-UCM-002"
@@ -3303,7 +3303,7 @@
       },
       "category": {
         "en": "motion",
-        "zh": "motion"
+        "zh": "运动"
       },
       "teachingNote": {
         "en": "Constant speed is not constant velocity.",
@@ -3314,11 +3314,11 @@
       "id": "PHY-UCM-006",
       "title": {
         "en": "Centripetal Acceleration",
-        "zh": "Centripetal Acceleration"
+        "zh": "向心加速度"
       },
       "shortDefinition": {
         "en": "Acceleration directed toward the centre of a circular path.",
-        "zh": "Acceleration directed toward the centre of a circular path."
+        "zh": "方向指向圆形路径中心的加速度。"
       },
       "dependsOn": [
         "PHY-UCM-005"
@@ -3333,11 +3333,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Velocity arrows show why inward acceleration exists.",
-        "zh": "Velocity arrows show why inward acceleration exists."
+        "zh": "速度箭头能说明为什么存在向内加速度。"
       }
     },
     {
@@ -3348,7 +3348,7 @@
       },
       "shortDefinition": {
         "en": "Period is time per cycle; frequency is cycles per second.",
-        "zh": "Period is time per cycle; frequency is cycles per second."
+        "zh": "周期是完成一次循环所需时间；频率是每秒循环次数。"
       },
       "dependsOn": [
         "PHY-UCM-005"
@@ -3363,7 +3363,7 @@
       },
       "category": {
         "en": "measurement",
-        "zh": "measurement"
+        "zh": "测量"
       },
       "teachingNote": {
         "en": "Convert rpm to hertz before substituting.",
@@ -3374,11 +3374,11 @@
       "id": "PHY-UCM-008",
       "title": {
         "en": "Centripetal Force",
-        "zh": "Centripetal Force"
+        "zh": "向心力"
       },
       "shortDefinition": {
         "en": "The net inward force required to produce centripetal acceleration.",
-        "zh": "The net inward force required to produce centripetal acceleration."
+        "zh": "产生向心加速度所需的向内合力。"
       },
       "dependsOn": [
         "PHY-UCM-006"
@@ -3393,22 +3393,22 @@
       },
       "category": {
         "en": "dynamics",
-        "zh": "dynamics"
+        "zh": "动力学"
       },
       "teachingNote": {
         "en": "It is a role played by real forces, not a separate force type.",
-        "zh": "It is a role played by real forces, not a separate force type."
+        "zh": "它是真实力承担的作用，不是一种独立的新力。"
       }
     },
     {
       "id": "PHY-UCM-009",
       "title": {
         "en": "Apparent Weight",
-        "zh": "Apparent Weight"
+        "zh": "表观重量"
       },
       "shortDefinition": {
         "en": "The support force a person feels, often measured by a scale or seat.",
-        "zh": "The support force a person feels, often measured by a scale or seat."
+        "zh": "人所感受到的支持力，常由体重计、座椅或轨道体现。"
       },
       "dependsOn": [
         "PHY-UCM-008"
@@ -3422,22 +3422,22 @@
       },
       "category": {
         "en": "application",
-        "zh": "application"
+        "zh": "应用"
       },
       "teachingNote": {
         "en": "Separate gravitational weight from normal force.",
-        "zh": "Separate gravitational weight from normal force."
+        "zh": "区分重力和支持力。"
       }
     },
     {
       "id": "PHY-UCM-010",
       "title": {
         "en": "Centrifugal Force",
-        "zh": "Centrifugal Force"
+        "zh": "离心力"
       },
       "shortDefinition": {
         "en": "The outward fictitious force used in a rotating frame.",
-        "zh": "The outward fictitious force used in a rotating frame."
+        "zh": "在旋转参考系中使用的向外表观力。"
       },
       "dependsOn": [
         "PHY-UCM-003",
@@ -3452,22 +3452,22 @@
       },
       "category": {
         "en": "fictitious-force",
-        "zh": "fictitious-force"
+        "zh": "惯性力"
       },
       "teachingNote": {
         "en": "Compare ground-frame inward force with rider-frame outward apparent force.",
-        "zh": "Compare ground-frame inward force with rider-frame outward apparent force."
+        "zh": "比较地面参考系中的向内力和乘客参考系中的向外表观力。"
       }
     },
     {
       "id": "PHY-UCM-011",
       "title": {
         "en": "Coriolis Force",
-        "zh": "Coriolis Force"
+        "zh": "科里奥利力"
       },
       "shortDefinition": {
         "en": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways.",
-        "zh": "A fictitious force in a rotating frame that makes moving objects appear to curve sideways."
+        "zh": "旋转参考系中的一种表观力，会使运动物体看起来向侧方偏转。"
       },
       "dependsOn": [
         "PHY-UCM-003",
@@ -3480,7 +3480,7 @@
       },
       "category": {
         "en": "fictitious-force",
-        "zh": "fictitious-force"
+        "zh": "惯性力"
       },
       "teachingNote": {
         "en": "Use rotating platforms and Earth examples.",
@@ -3491,11 +3491,11 @@
       "id": "PHY-UCM-012",
       "title": {
         "en": "Artificial Gravity",
-        "zh": "Artificial Gravity"
+        "zh": "人工重力"
       },
       "shortDefinition": {
         "en": "A simulated weight-like effect created by rotation and contact forces.",
-        "zh": "A simulated weight-like effect created by rotation and contact forces."
+        "zh": "由旋转和接触力产生的类似重量的模拟效果。"
       },
       "dependsOn": [
         "PHY-UCM-010"
@@ -3507,22 +3507,22 @@
       },
       "category": {
         "en": "technology-application",
-        "zh": "technology-application"
+        "zh": "技术应用"
       },
       "teachingNote": {
         "en": "Rotation simulates weight; it does not create gravitational attraction.",
-        "zh": "Rotation simulates weight; it does not create gravitational attraction."
+        "zh": "旋转模拟重量感，但不会产生引力。"
       }
     },
     {
       "id": "PHY-UCM-013",
       "title": {
         "en": "Rotating Frames",
-        "zh": "Rotating Frames"
+        "zh": "旋转参考系"
       },
       "shortDefinition": {
         "en": "Reference frames that rotate and are therefore non-inertial.",
-        "zh": "Reference frames that rotate and are therefore non-inertial."
+        "zh": "会旋转、因此属于非惯性的参考系。"
       },
       "dependsOn": [
         "PHY-UCM-003"
@@ -3538,7 +3538,7 @@
       },
       "category": {
         "en": "reference-frame",
-        "zh": "reference-frame"
+        "zh": "参考系"
       },
       "teachingNote": {
         "en": "A rotating observer needs apparent forces.",
@@ -3553,7 +3553,7 @@
       },
       "shortDefinition": {
         "en": "An application using centripetal force, normal force, speed, and radius.",
-        "zh": "An application using centripetal force, normal force, speed, and radius."
+        "zh": "运用向心力、支持力、速率和半径的实际应用。"
       },
       "dependsOn": [
         "PHY-UCM-006",
@@ -3567,11 +3567,11 @@
       },
       "category": {
         "en": "application",
-        "zh": "application"
+        "zh": "应用"
       },
       "teachingNote": {
         "en": "Clothoid loops manage required speed and apparent weight.",
-        "zh": "Clothoid loops manage required speed and apparent weight."
+        "zh": "回旋线形圆环能调控所需速率和表观重量。"
       }
     }
   ],
@@ -3581,66 +3581,66 @@
         "id": "PHY-UCM-001",
         "label": {
           "en": "Frame of Reference",
-          "zh": "Frame of Reference"
+          "zh": "参考系"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-002",
         "label": {
           "en": "Inertial Frame",
-          "zh": "Inertial Frame"
+          "zh": "惯性参考系"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-003",
         "label": {
           "en": "Non-Inertial Frame",
-          "zh": "Non-Inertial Frame"
+          "zh": "非惯性参考系"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-004",
         "label": {
           "en": "Fictitious Force",
-          "zh": "Fictitious Force"
+          "zh": "惯性力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-005",
         "label": {
           "en": "Uniform Circular Motion",
-          "zh": "Uniform Circular Motion"
+          "zh": "匀速圆周运动"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-006",
         "label": {
           "en": "Centripetal Acceleration",
-          "zh": "Centripetal Acceleration"
+          "zh": "向心加速度"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -3651,73 +3651,73 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-008",
         "label": {
           "en": "Centripetal Force",
-          "zh": "Centripetal Force"
+          "zh": "向心力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-009",
         "label": {
           "en": "Apparent Weight",
-          "zh": "Apparent Weight"
+          "zh": "表观重量"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-010",
         "label": {
           "en": "Centrifugal Force",
-          "zh": "Centrifugal Force"
+          "zh": "离心力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-011",
         "label": {
           "en": "Coriolis Force",
-          "zh": "Coriolis Force"
+          "zh": "科里奥利力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-012",
         "label": {
           "en": "Artificial Gravity",
-          "zh": "Artificial Gravity"
+          "zh": "人工重力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-UCM-013",
         "label": {
           "en": "Rotating Frames",
-          "zh": "Rotating Frames"
+          "zh": "旋转参考系"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -3728,7 +3728,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       }
     ],

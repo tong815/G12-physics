@@ -68,65 +68,65 @@
   "teachingPhilosophy": [
     {
       "en": "Dynamics explains why motion changes by connecting forces to acceleration.",
-      "zh": "Dynamics explains why motion changes by connecting forces to acceleration."
+      "zh": "动力学通过把力与加速度联系起来解释运动为什么改变。"
     },
     {
       "en": "Start with force identification and free-body diagrams before equations.",
-      "zh": "Start with force identification and free-body diagrams before equations."
+      "zh": "先识别力并画受力图，再列方程。"
     },
     {
       "en": "Treat Newton's laws as conceptual rules for interactions, not just formulas.",
-      "zh": "Treat Newton's laws as conceptual rules for interactions, not just formulas."
+      "zh": "把牛顿定律看作描述相互作用的概念规则，而不只是公式。"
     },
     {
       "en": "Use components and net force consistently in two dimensions.",
-      "zh": "Use components and net force consistently in two dimensions."
+      "zh": "在二维问题中始终使用分量和合力。"
     },
     {
       "en": "Connect friction and actuator applications to real design decisions.",
-      "zh": "Connect friction and actuator applications to real design decisions."
+      "zh": "把摩擦和执行器应用与真实设计决策联系起来。"
     }
   ],
   "knowledgeTree": [
     {
       "en": "Interactions",
-      "zh": "0"
+      "zh": "相互作用"
     },
     {
       "en": "Forces",
-      "zh": "1"
+      "zh": "力"
     },
     {
       "en": "Free-Body Diagrams",
-      "zh": "2"
+      "zh": "受力图"
     },
     {
       "en": "Net Force",
-      "zh": "3"
+      "zh": "合力"
     },
     {
       "en": "Newton's Laws",
-      "zh": "4"
+      "zh": "牛顿运动定律"
     },
     {
       "en": "Equilibrium",
-      "zh": "5"
+      "zh": "平衡"
     },
     {
       "en": "Force Components",
-      "zh": "6"
+      "zh": "力的分量"
     },
     {
       "en": "Inclined Planes",
-      "zh": "7"
+      "zh": "斜面"
     },
     {
       "en": "Friction",
-      "zh": "8"
+      "zh": "摩擦力"
     },
     {
       "en": "Technology Applications",
-      "zh": "9"
+      "zh": "技术应用"
     }
   ],
   "keyConcepts": [
@@ -134,11 +134,11 @@
       "id": "PHY-DYN-001",
       "title": {
         "en": "Force",
-        "zh": "Force"
+        "zh": "力"
       },
       "shortDefinition": {
         "en": "A push or pull that can change an object's motion or shape.",
-        "zh": "A push or pull that can change an object's motion or shape."
+        "zh": "能改变物体运动或形状的推或拉。"
       }
     },
     {
@@ -149,7 +149,7 @@
       },
       "shortDefinition": {
         "en": "A diagram showing all external forces acting on one object.",
-        "zh": "A diagram showing all external forces acting on one object."
+        "zh": "显示作用在一个物体上的所有外力的图。"
       }
     },
     {
@@ -160,18 +160,18 @@
       },
       "shortDefinition": {
         "en": "The vector sum of all forces acting on an object.",
-        "zh": "The vector sum of all forces acting on an object."
+        "zh": "作用在物体上的所有力的矢量和。"
       }
     },
     {
       "id": "PHY-DYN-004",
       "title": {
         "en": "Inertia and Mass",
-        "zh": "惯性与质量"
+        "zh": "惯性和质量"
       },
       "shortDefinition": {
         "en": "Inertia is resistance to changes in motion; mass measures inertia.",
-        "zh": "Inertia is resistance to changes in motion; mass measures inertia."
+        "zh": "惯性是物体抵抗运动变化的性质；质量衡量惯性。"
       }
     },
     {
@@ -182,7 +182,7 @@
       },
       "shortDefinition": {
         "en": "An object remains at rest or in uniform motion unless acted on by a net external force.",
-        "zh": "An object remains at rest or in uniform motion unless acted on by a net external force."
+        "zh": "除非受到外部合力作用，物体会保持静止或匀速直线运动。"
       }
     },
     {
@@ -193,7 +193,7 @@
       },
       "shortDefinition": {
         "en": "The net force on an object equals mass times acceleration: F_net = ma.",
-        "zh": "The net force on an object equals mass times acceleration: F_net = ma."
+        "zh": "物体所受合力等于质量乘以加速度：F_net = ma。"
       }
     },
     {
@@ -204,7 +204,7 @@
       },
       "shortDefinition": {
         "en": "For every force, there is an equal and opposite force on a different object.",
-        "zh": "For every force, there is an equal and opposite force on a different object."
+        "zh": "每一个力都有一个大小相等、方向相反、作用在另一个物体上的力。"
       }
     },
     {
@@ -215,7 +215,7 @@
       },
       "shortDefinition": {
         "en": "A state where net force is zero, so acceleration is zero.",
-        "zh": "A state where net force is zero, so acceleration is zero."
+        "zh": "合力为零、因此加速度为零的状态。"
       }
     },
     {
@@ -226,7 +226,7 @@
       },
       "shortDefinition": {
         "en": "Forces resolved into perpendicular components for analysis.",
-        "zh": "Forces resolved into perpendicular components for analysis."
+        "zh": "把力分解到相互垂直的方向上进行分析。"
       }
     },
     {
@@ -237,7 +237,7 @@
       },
       "shortDefinition": {
         "en": "Force problems where gravity is resolved into components parallel and perpendicular to a slope.",
-        "zh": "Force problems where gravity is resolved into components parallel and perpendicular to a slope."
+        "zh": "把重力分解为沿斜面和平行斜面垂直方向分量的受力问题。"
       }
     },
     {
@@ -248,7 +248,7 @@
       },
       "shortDefinition": {
         "en": "The force of gravity on an object, often calculated as F_g = mg near Earth.",
-        "zh": "The force of gravity on an object, often calculated as F_g = mg near Earth."
+        "zh": "物体所受的重力，近地表常用 F_g = mg 计算。"
       }
     },
     {
@@ -270,7 +270,7 @@
       },
       "shortDefinition": {
         "en": "A contact force that opposes relative motion or attempted motion between surfaces.",
-        "zh": "A contact force that opposes relative motion or attempted motion between surfaces."
+        "zh": "阻碍接触面相对运动或相对运动趋势的接触力。"
       }
     },
     {
@@ -281,7 +281,7 @@
       },
       "shortDefinition": {
         "en": "Friction acting when surfaces slide past each other, modelled by F_k = mu_k F_N.",
-        "zh": "Friction acting when surfaces slide past each other, modelled by F_k = mu_k F_N."
+        "zh": "两个表面相对滑动时的摩擦力，可用 F_k = mu_k F_N 建模。"
       }
     },
     {
@@ -292,7 +292,7 @@
       },
       "shortDefinition": {
         "en": "Friction that prevents slipping, with maximum value F_s <= mu_s F_N.",
-        "zh": "Friction that prevents slipping, with maximum value F_s <= mu_s F_N."
+        "zh": "防止滑动的摩擦力，最大值满足 F_s <= mu_s F_N。"
       }
     },
     {
@@ -303,7 +303,7 @@
       },
       "shortDefinition": {
         "en": "Combining force vectors by components to find a resultant.",
-        "zh": "Combining force vectors by components to find a resultant."
+        "zh": "通过分量合成力矢量以求合力。"
       }
     },
     {
@@ -314,18 +314,18 @@
       },
       "shortDefinition": {
         "en": "Devices that convert energy into controlled straight-line motion.",
-        "zh": "Devices that convert energy into controlled straight-line motion."
+        "zh": "把能量转化为可控直线运动的装置。"
       }
     },
     {
       "id": "PHY-DYN-018",
       "title": {
         "en": "Downhill Skiing Forces",
-        "zh": "Downhill Skiing Forces"
+        "zh": "高山滑雪中的力"
       },
       "shortDefinition": {
         "en": "A real-world application involving gravity along a slope, friction, air resistance, and control forces.",
-        "zh": "A real-world application involving gravity along a slope, friction, air resistance, and control forces."
+        "zh": "涉及沿斜面重力、摩擦力、空气阻力和控制力的真实应用。"
       }
     }
   ],
@@ -333,7 +333,7 @@
     {
       "term": {
         "en": "Force",
-        "zh": "Force"
+        "zh": "力"
       },
       "meaning": {
         "en": "A push or pull caused by an interaction.",
@@ -347,7 +347,7 @@
       },
       "meaning": {
         "en": "A diagram showing all external forces on a chosen object.",
-        "zh": "A diagram showing all external forces on a chosen object."
+        "zh": "显示所选物体所受全部外力的图。"
       }
     },
     {
@@ -357,23 +357,23 @@
       },
       "meaning": {
         "en": "The vector sum of all forces acting on an object.",
-        "zh": "The vector sum of all forces acting on an object."
+        "zh": "作用在物体上的所有力的矢量和。"
       }
     },
     {
       "term": {
         "en": "Inertia",
-        "zh": "Inertia"
+        "zh": "惯性"
       },
       "meaning": {
         "en": "An object's tendency to resist changes in motion.",
-        "zh": "An object's tendency to resist changes in motion."
+        "zh": "物体抵抗运动状态改变的倾向。"
       }
     },
     {
       "term": {
         "en": "Mass",
-        "zh": "Mass"
+        "zh": "质量"
       },
       "meaning": {
         "en": "A measure of inertia.",
@@ -403,11 +403,11 @@
     {
       "term": {
         "en": "Tension",
-        "zh": "Tension"
+        "zh": "张力"
       },
       "meaning": {
         "en": "A pulling force transmitted through a string, rope, or cable.",
-        "zh": "A pulling force transmitted through a string, rope, or cable."
+        "zh": "通过细绳、绳索或缆绳传递的拉力。"
       }
     },
     {
@@ -417,7 +417,7 @@
       },
       "meaning": {
         "en": "A contact force opposing relative motion or attempted motion.",
-        "zh": "A contact force opposing relative motion or attempted motion."
+        "zh": "阻碍相对运动或相对运动趋势的接触力。"
       }
     },
     {
@@ -427,7 +427,7 @@
       },
       "meaning": {
         "en": "A device that creates controlled straight-line motion.",
-        "zh": "A device that creates controlled straight-line motion."
+        "zh": "产生可控直线运动的装置。"
       }
     }
   ],
@@ -440,7 +440,7 @@
       },
       "summary": {
         "en": "Students identify common forces and represent force interactions using free-body diagrams before calculating net force.",
-        "zh": "Students identify common forces and represent force interactions using free-body diagrams before calculating net force."
+        "zh": "学生先识别常见力，并用受力图表示力的相互作用，然后再计算合力。"
       },
       "coreIdeas": [
         {
@@ -453,15 +453,15 @@
         },
         {
           "en": "normal force",
-          "zh": "normal force"
+          "zh": "支持力"
         },
         {
           "en": "tension",
-          "zh": "tension"
+          "zh": "张力"
         },
         {
           "en": "friction",
-          "zh": "friction"
+          "zh": "摩擦力"
         },
         {
           "en": "applied force",
@@ -519,7 +519,7 @@
       },
       "summary": {
         "en": "Students connect motion changes to net force through Newton's three laws and distinguish mass, weight, normal force, and action-reaction pairs.",
-        "zh": "Students connect motion changes to net force through Newton's three laws and distinguish mass, weight, normal force, and action-reaction pairs."
+        "zh": "学生通过牛顿三定律把运动变化与合力联系起来，并区分质量、重力、支持力和作用-反作用力对。"
       },
       "coreIdeas": [
         {
@@ -548,7 +548,7 @@
         },
         {
           "en": "weight",
-          "zh": "weight"
+          "zh": "重力"
         },
         {
           "en": "normal force misconception",
@@ -590,7 +590,7 @@
       },
       "summary": {
         "en": "Students solve force problems by drawing free-body diagrams, resolving components, and applying equilibrium or acceleration relationships.",
-        "zh": "Students solve force problems by drawing free-body diagrams, resolving components, and applying equilibrium or acceleration relationships."
+        "zh": "学生通过画受力图、分解分量，并应用平衡或加速度关系来解决受力问题。"
       },
       "coreIdeas": [
         {
@@ -653,7 +653,7 @@
       },
       "summary": {
         "en": "Students compare static and kinetic friction, use coefficient models, and apply friction ideas on horizontal and inclined surfaces.",
-        "zh": "Students compare static and kinetic friction, use coefficient models, and apply friction ideas on horizontal and inclined surfaces."
+        "zh": "学生比较静摩擦和动摩擦，使用摩擦系数模型，并把摩擦思想应用到水平面和斜面。"
       },
       "coreIdeas": [
         {
@@ -712,7 +712,7 @@
       },
       "summary": {
         "en": "Students connect dynamics to technology by studying devices that create controlled straight-line motion.",
-        "zh": "Students connect dynamics to technology by studying devices that create controlled straight-line motion."
+        "zh": "学生通过研究产生可控直线运动的装置，把动力学与技术联系起来。"
       },
       "coreIdeas": [
         {
@@ -759,11 +759,11 @@
       "id": "2.6",
       "title": {
         "en": "Physics Journal: The Physics of Downhill Skiing",
-        "zh": "Physics Journal: The Physics of Downhill Skiing"
+        "zh": "物理日志：高山滑雪中的物理"
       },
       "summary": {
         "en": "Students apply dynamics ideas to skiing, including slope components, friction, air resistance, body position, turning, and equipment safety.",
-        "zh": "Students apply dynamics ideas to skiing, including slope components, friction, air resistance, body position, turning, and equipment safety."
+        "zh": "学生把动力学思想应用于滑雪，包括斜面分量、摩擦、空气阻力、身体姿态、转弯和装备安全。"
       },
       "coreIdeas": [
         {
@@ -823,7 +823,7 @@
       },
       "purpose": {
         "en": "Identify forces on a single object and represent them clearly.",
-        "zh": "Identify forces on a single object and represent them clearly."
+        "zh": "识别单个物体所受的力，并清楚表示。"
       }
     },
     {
@@ -833,7 +833,7 @@
       },
       "purpose": {
         "en": "Compare static and kinetic friction and connect measurements to coefficients.",
-        "zh": "Compare static and kinetic friction and connect measurements to coefficients."
+        "zh": "比较静摩擦和动摩擦，并把测量值与摩擦系数联系起来。"
       }
     },
     {
@@ -843,7 +843,7 @@
       },
       "purpose": {
         "en": "Analyze how force understanding affects technology such as actuators, skiing equipment, or assistive devices.",
-        "zh": "Analyze how force understanding affects technology such as actuators, skiing equipment, or assistive devices."
+        "zh": "分析对力的理解如何影响执行器、滑雪装备或辅助设备等技术。"
       }
     }
   ],
@@ -854,7 +854,7 @@
     },
     "purpose": {
       "en": "Check vocabulary, laws of motion, force identification, and friction models.",
-      "zh": "Check vocabulary, laws of motion, force identification, and friction models."
+      "zh": "检查词汇、运动定律、力的识别和摩擦模型。"
     }
   },
   "review": {
@@ -864,7 +864,7 @@
     },
     "purpose": {
       "en": "Synthesize free-body diagrams, Newton's laws, components, inclined planes, friction, and technology applications.",
-      "zh": "Synthesize free-body diagrams, Newton's laws, components, inclined planes, friction, and technology applications."
+      "zh": "综合受力图、牛顿定律、分量、斜面、摩擦和技术应用。"
     }
   },
   "teacherVersion": {
@@ -940,7 +940,7 @@
       {
         "term": {
           "en": "Force",
-          "zh": "Force"
+          "zh": "力"
         },
         "english": {
           "en": "A push or pull due to an interaction.",
@@ -970,7 +970,7 @@
       {
         "term": {
           "en": "Inertia",
-          "zh": "Inertia"
+          "zh": "惯性"
         },
         "english": {
           "en": "Resistance to changes in motion.",
@@ -1050,7 +1050,7 @@
         },
         "meaning": {
           "en": "Net force",
-          "zh": "Net force"
+          "zh": "合力"
         }
       },
       {
@@ -1060,7 +1060,7 @@
         },
         "meaning": {
           "en": "Acceleration is proportional to net force and inversely related to mass.",
-          "zh": "Acceleration is proportional to net force and inversely related to mass."
+          "zh": "加速度与合力成正比，与质量成反比。"
         }
       },
       {
@@ -1125,7 +1125,7 @@
             },
             "whenToUse": {
               "en": "Use after drawing a free-body diagram and finding net force.",
-              "zh": "Use after drawing a free-body diagram and finding net force."
+              "zh": "画出受力图并求出合力后使用。"
             }
           },
           {
@@ -1166,7 +1166,7 @@
             },
             "whenToUse": {
               "en": "Use when surfaces are not slipping but may be about to slip.",
-              "zh": "Use when surfaces are not slipping but may be about to slip."
+              "zh": "当接触面未滑动但可能即将滑动时使用。"
             }
           }
         ]
@@ -1180,7 +1180,7 @@
         },
         "strategy": {
           "en": "Choose one object, draw only external forces, then choose axes.",
-          "zh": "Choose one object, draw only external forces, then choose axes."
+          "zh": "选择一个物体，只画外力，然后选择坐标轴。"
         }
       },
       {
@@ -1206,11 +1206,11 @@
       {
         "type": {
           "en": "Inclined plane",
-          "zh": "Inclined plane"
+          "zh": "斜面"
         },
         "strategy": {
           "en": "Resolve gravity into slope-parallel and slope-perpendicular components.",
-          "zh": "Resolve gravity into slope-parallel and slope-perpendicular components."
+          "zh": "把重力分解为平行斜面和垂直斜面的分量。"
         }
       },
       {
@@ -1220,7 +1220,7 @@
         },
         "strategy": {
           "en": "Decide whether friction is static or kinetic before choosing a model.",
-          "zh": "Decide whether friction is static or kinetic before choosing a model."
+          "zh": "选择模型前先判断摩擦是静摩擦还是动摩擦。"
         }
       }
     ],
@@ -1242,17 +1242,17 @@
         },
         "teacherResponse": {
           "en": "Check acceleration and extra vertical or perpendicular forces.",
-          "zh": "Check acceleration and extra vertical or perpendicular forces."
+          "zh": "检查加速度以及额外的竖直或垂直方向力。"
         }
       },
       {
         "mistake": {
           "en": "Cancelling action-reaction pairs on one object",
-          "zh": "Cancelling action-reaction pairs on one object"
+          "zh": "误把作用-反作用力对在一个物体上抵消"
         },
         "teacherResponse": {
           "en": "Remind students the two forces act on different objects.",
-          "zh": "Remind students the two forces act on different objects."
+          "zh": "提醒学生这两个力作用在不同物体上。"
         }
       },
       {
@@ -1294,13 +1294,13 @@
         },
         "purpose": {
           "en": "Separates equilibrium from acceleration problems.",
-          "zh": "Separates equilibrium from acceleration problems."
+          "zh": "区分平衡问题和加速问题。"
         }
       },
       {
         "question": {
           "en": "Are the surfaces sliding or only trying to slide?",
-          "zh": "Are the surfaces sliding or only trying to slide?"
+          "zh": "接触面正在滑动，还是只是有滑动趋势？"
         },
         "purpose": {
           "en": "Separates kinetic and static friction.",
@@ -1316,11 +1316,11 @@
         },
         "description": {
           "en": "Discuss gravity and normal force on a resting book.",
-          "zh": "Discuss gravity and normal force on a resting book."
+          "zh": "讨论静止书本所受的重力和支持力。"
         },
         "teachingPoint": {
           "en": "Normal force is a contact force, not an automatic copy of weight.",
-          "zh": "Normal force is a contact force, not an automatic copy of weight."
+          "zh": "支持力是接触力，不会自动等于重力。"
         }
       },
       {
@@ -1330,11 +1330,11 @@
         },
         "description": {
           "en": "Pull an object gently, then harder until it moves.",
-          "zh": "Pull an object gently, then harder until it moves."
+          "zh": "先轻拉物体，再逐渐加大拉力直到它开始运动。"
         },
         "teachingPoint": {
           "en": "Static friction adjusts before sliding begins.",
-          "zh": "Static friction adjusts before sliding begins."
+          "zh": "滑动开始前，静摩擦力会自行调整。"
         }
       },
       {
@@ -1344,11 +1344,11 @@
         },
         "description": {
           "en": "Use a connected-system example to discuss tension and acceleration.",
-          "zh": "Use a connected-system example to discuss tension and acceleration."
+          "zh": "用连接系统例子讨论张力和加速度。"
         },
         "teachingPoint": {
           "en": "Connected systems share acceleration but may have different forces.",
-          "zh": "Connected systems share acceleration but may have different forces."
+          "zh": "连接系统共享加速度，但各物体所受力可能不同。"
         }
       }
     ],
@@ -1380,7 +1380,7 @@
         },
         "prompt": {
           "en": "Draw and explain a free-body diagram for a box on a ramp.",
-          "zh": "Draw and explain a free-body diagram for a box on a ramp."
+          "zh": "为斜面上的箱子画并解释受力图。"
         }
       },
       {
@@ -1390,7 +1390,7 @@
         },
         "prompt": {
           "en": "Explain why constant velocity does not require a net force.",
-          "zh": "Explain why constant velocity does not require a net force."
+          "zh": "解释为什么保持匀速不需要合力。"
         }
       },
       {
@@ -1400,7 +1400,7 @@
         },
         "prompt": {
           "en": "Decide whether static or kinetic friction applies in a scenario.",
-          "zh": "Decide whether static or kinetic friction applies in a scenario."
+          "zh": "判断某情境适用静摩擦还是动摩擦。"
         }
       }
     ]
@@ -1433,7 +1433,7 @@
       },
       {
         "en": "Components",
-        "zh": "Components"
+        "zh": "分量"
       },
       {
         "en": "Inclined Planes",
@@ -1456,7 +1456,7 @@
       {
         "term": {
           "en": "Force",
-          "zh": "Force"
+          "zh": "力"
         },
         "meaning": {
           "en": "A push or pull caused by an interaction.",
@@ -1470,7 +1470,7 @@
         },
         "meaning": {
           "en": "A drawing of all external forces on one object.",
-          "zh": "A drawing of all external forces on one object."
+          "zh": "一个物体所受全部外力的示意图。"
         }
       },
       {
@@ -1480,13 +1480,13 @@
         },
         "meaning": {
           "en": "The total force after adding all force vectors.",
-          "zh": "The total force after adding all force vectors."
+          "zh": "所有力矢量相加后的总力。"
         }
       },
       {
         "term": {
           "en": "Inertia",
-          "zh": "Inertia"
+          "zh": "惯性"
         },
         "meaning": {
           "en": "Resistance to changes in motion.",
@@ -1510,7 +1510,7 @@
         },
         "meaning": {
           "en": "A contact force that opposes slipping or attempted slipping.",
-          "zh": "A contact force that opposes slipping or attempted slipping."
+          "zh": "阻碍滑动或滑动趋势的接触力。"
         }
       },
       {
@@ -1540,7 +1540,7 @@
         },
         "meaning": {
           "en": "Two-dimensional motion with horizontal constant velocity and vertical acceleration due to gravity.",
-          "zh": "Two-dimensional motion with horizontal constant velocity and vertical acceleration due to gravity."
+          "zh": "水平匀速、竖直方向受重力加速度影响的二维运动。"
         }
       },
       {
@@ -1550,7 +1550,7 @@
         },
         "meaning": {
           "en": "Motion described from a chosen frame of reference.",
-          "zh": "Motion described from a chosen frame of reference."
+          "zh": "从所选参考系描述的运动。"
         }
       }
     ],
@@ -1607,7 +1607,7 @@
       },
       {
         "en": "Free-body diagrams help organize forces before equations.",
-        "zh": "Free-body diagrams help organize forces before equations."
+        "zh": "受力图帮助在列方程前整理力。"
       },
       {
         "en": "Net force determines acceleration.",
@@ -1619,15 +1619,15 @@
       },
       {
         "en": "Components help solve two-dimensional force problems.",
-        "zh": "Components help solve two-dimensional force problems."
+        "zh": "分量有助于解决二维受力问题。"
       },
       {
         "en": "Static and kinetic friction are different models.",
-        "zh": "Static and kinetic friction are different models."
+        "zh": "静摩擦和动摩擦是不同模型。"
       },
       {
         "en": "Technology design depends on understanding force and motion.",
-        "zh": "Technology design depends on understanding force and motion."
+        "zh": "技术设计依赖于对力和运动的理解。"
       }
     ],
     "howToChooseFormula": [
@@ -1653,7 +1653,7 @@
       },
       {
         "en": "Choose the friction model only after deciding whether surfaces are sliding.",
-        "zh": "Choose the friction model only after deciding whether surfaces are sliding."
+        "zh": "只有先判断表面是否滑动后，才选择摩擦模型。"
       }
     ],
     "commonMistakes": [
@@ -1671,33 +1671,33 @@
       },
       {
         "en": "Cancelling action-reaction pairs on the same object.",
-        "zh": "Cancelling action-reaction pairs on the same object."
+        "zh": "误把作用-反作用力对在同一物体上相互抵消。"
       },
       {
         "en": "Using kinetic friction when the object is not sliding.",
-        "zh": "Using kinetic friction when the object is not sliding."
+        "zh": "物体未滑动时却使用动摩擦。"
       }
     ],
     "miniPracticeQuestions": [
       {
         "en": "Draw a free-body diagram for a book resting on a table.",
-        "zh": "Draw a free-body diagram for a book resting on a table."
+        "zh": "为桌面上静止的书画受力图。"
       },
       {
         "en": "Explain why a moving object can have zero net force.",
-        "zh": "Explain why a moving object can have zero net force."
+        "zh": "解释为什么运动物体也可能合力为零。"
       },
       {
         "en": "A 5 kg object accelerates at 2 m/s^2. What is the net force?",
-        "zh": "A 5 kg object accelerates at 2 m/s^2. What is the net force?"
+        "zh": "一个 5 kg 物体以 2 m/s^2 加速，合力是多少？"
       },
       {
         "en": "When should you use static friction instead of kinetic friction?",
-        "zh": "When should you use static friction instead of kinetic friction?"
+        "zh": "什么时候应使用静摩擦而不是动摩擦？"
       },
       {
         "en": "Why does a skier crouch during downhill skiing?",
-        "zh": "Why does a skier crouch during downhill skiing?"
+        "zh": "为什么滑雪者下坡时会蹲低身体？"
       }
     ]
   },
@@ -1705,7 +1705,7 @@
     "lessonId": "lesson-2-1",
     "title": {
       "en": "Introduction to Dynamics and Free-Body Diagrams",
-      "zh": "Introduction to Dynamics and Free-Body Diagrams"
+      "zh": "动力学与受力图导论"
     },
     "durationMinutes": 90,
     "diagnosticPlan": [
@@ -1716,7 +1716,7 @@
         },
         "lookFor": {
           "en": "Student describes interaction rather than only a formula.",
-          "zh": "Student describes interaction rather than only a formula."
+          "zh": "学生描述相互作用，而不只是写公式。"
         }
       },
       {
@@ -1747,11 +1747,11 @@
       },
       {
         "en": "What is the difference between motion and a change in motion?",
-        "zh": "What is the difference between motion and a change in motion?"
+        "zh": "运动和运动变化有什么区别？"
       },
       {
         "en": "Why do we draw before calculating in dynamics?",
-        "zh": "Why do we draw before calculating in dynamics?"
+        "zh": "为什么在动力学中要先画图再计算？"
       }
     ],
     "boardWritingSequence": [
@@ -1763,7 +1763,7 @@
         "boardText": [
           {
             "en": "How does understanding forces affect technology?",
-            "zh": "How does understanding forces affect technology?"
+            "zh": "理解力如何影响技术？"
           },
           {
             "en": "Dynamics = explaining why motion changes",
@@ -1804,7 +1804,7 @@
         ],
         "teacherMove": {
           "en": "Make drawing the first step of every dynamics problem.",
-          "zh": "Make drawing the first step of every dynamics problem."
+          "zh": "把画图作为每道动力学题的第一步。"
         }
       },
       {
@@ -1815,7 +1815,7 @@
         "boardText": [
           {
             "en": "First law: net force zero -> acceleration zero",
-            "zh": "First law: net force zero -> acceleration zero"
+            "zh": "第一定律：合力为零 -> 加速度为零"
           },
           {
             "en": "Second law: F_net = ma",
@@ -1823,7 +1823,7 @@
           },
           {
             "en": "Third law: force pairs act on different objects",
-            "zh": "Third law: force pairs act on different objects"
+            "zh": "第三定律：力对作用在不同物体上"
           }
         ],
         "teacherMove": {
@@ -1840,7 +1840,7 @@
         },
         "teacher": {
           "en": "What object are we analyzing, and what forces act on it?",
-          "zh": "What object are we analyzing, and what forces act on it?"
+          "zh": "我们正在分析哪个物体？有哪些力作用在它上面？"
         },
         "studentGoal": {
           "en": "Student starts with a free-body diagram.",
@@ -1854,7 +1854,7 @@
         },
         "teacher": {
           "en": "Does the normal force have to equal weight here, or should we check the situation?",
-          "zh": "Does the normal force have to equal weight here, or should we check the situation?"
+          "zh": "这里支持力一定等于重力吗，还是应该先检查情境？"
         },
         "studentGoal": {
           "en": "Student avoids memorizing F_N = F_g.",
@@ -1868,11 +1868,11 @@
         },
         "teacher": {
           "en": "Are the surfaces sliding, or just trying to slide?",
-          "zh": "Are the surfaces sliding, or just trying to slide?"
+          "zh": "接触面正在滑动，还是只是有滑动趋势？"
         },
         "studentGoal": {
           "en": "Student chooses static or kinetic friction correctly.",
-          "zh": "Student chooses static or kinetic friction correctly."
+          "zh": "学生能正确选择静摩擦或动摩擦。"
         }
       }
     ],
@@ -1887,11 +1887,11 @@
       },
       {
         "en": "Student can use F_net = ma after force summation.",
-        "zh": "Student can use F_net = ma after force summation."
+        "zh": "学生能在合力求和后使用 F_net = ma。"
       },
       {
         "en": "Student can distinguish static and kinetic friction.",
-        "zh": "Student can distinguish static and kinetic friction."
+        "zh": "学生能区分静摩擦和动摩擦。"
       }
     ],
     "exampleProblems": [
@@ -1902,7 +1902,7 @@
         },
         "problem": {
           "en": "Draw a free-body diagram for a book resting on a table.",
-          "zh": "Draw a free-body diagram for a book resting on a table."
+          "zh": "为桌面上静止的书画受力图。"
         },
         "teachingPurpose": {
           "en": "Introduce gravity and normal force.",
@@ -1916,7 +1916,7 @@
         },
         "problem": {
           "en": "A 10 kg box has a net force of 30 N. Find acceleration.",
-          "zh": "A 10 kg box has a net force of 30 N. Find acceleration."
+          "zh": "一个 10 kg 箱子所受合力为 30 N，求加速度。"
         },
         "teachingPurpose": {
           "en": "Use F_net = ma.",
@@ -1930,11 +1930,11 @@
         },
         "problem": {
           "en": "A box is pushed but does not move. Which friction model applies?",
-          "zh": "A box is pushed but does not move. Which friction model applies?"
+          "zh": "箱子被推但没有移动，应使用哪种摩擦模型？"
         },
         "teachingPurpose": {
           "en": "Distinguish static friction from kinetic friction.",
-          "zh": "Distinguish static friction from kinetic friction."
+          "zh": "区分静摩擦和动摩擦。"
         }
       }
     ],
@@ -1949,7 +1949,7 @@
       },
       {
         "en": "Why do action-reaction forces not cancel on one object?",
-        "zh": "Why do action-reaction forces not cancel on one object?"
+        "zh": "为什么作用-反作用力不会在同一个物体上抵消？"
       },
       {
         "en": "When do we use kinetic friction?",
@@ -1971,7 +1971,7 @@
       },
       {
         "en": "Write one paragraph explaining why normal force does not always equal weight.",
-        "zh": "Write one paragraph explaining why normal force does not always equal weight."
+        "zh": "写一段话解释为什么支持力不总是等于重力。"
       }
     ]
   },
@@ -1980,11 +1980,11 @@
       "id": "PHY-DYN-001",
       "title": {
         "en": "Force",
-        "zh": "Force"
+        "zh": "力"
       },
       "shortDefinition": {
         "en": "A push or pull that can change an object's motion or shape.",
-        "zh": "A push or pull that can change an object's motion or shape."
+        "zh": "能改变物体运动或形状的推或拉。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -1999,11 +1999,11 @@
       },
       "category": {
         "en": "dynamics",
-        "zh": "dynamics"
+        "zh": "动力学"
       },
       "teachingNote": {
         "en": "Start with forces as interactions, not as numbers inserted into formulas.",
-        "zh": "Start with forces as interactions, not as numbers inserted into formulas."
+        "zh": "从“力是相互作用”开始，而不是把力当作代入公式的数字。"
       }
     },
     {
@@ -2014,7 +2014,7 @@
       },
       "shortDefinition": {
         "en": "A diagram showing all external forces acting on one object.",
-        "zh": "A diagram showing all external forces acting on one object."
+        "zh": "显示作用在一个物体上的所有外力的图。"
       },
       "dependsOn": [
         "PHY-DYN-001"
@@ -2035,7 +2035,7 @@
       },
       "teachingNote": {
         "en": "Make students choose the object first, then draw only forces acting on that object.",
-        "zh": "Make students choose the object first, then draw only forces acting on that object."
+        "zh": "让学生先选择研究对象，再只画作用在该物体上的力。"
       }
     },
     {
@@ -2046,7 +2046,7 @@
       },
       "shortDefinition": {
         "en": "The vector sum of all forces acting on an object.",
-        "zh": "The vector sum of all forces acting on an object."
+        "zh": "作用在物体上的所有力的矢量和。"
       },
       "dependsOn": [
         "PHY-DYN-001",
@@ -2065,22 +2065,22 @@
       },
       "category": {
         "en": "dynamics",
-        "zh": "dynamics"
+        "zh": "动力学"
       },
       "teachingNote": {
         "en": "Use components early so net force in two dimensions feels like vector addition, not a new procedure.",
-        "zh": "Use components early so net force in two dimensions feels like vector addition, not a new procedure."
+        "zh": "尽早使用分量，让二维合力像矢量相加，而不是新的步骤。"
       }
     },
     {
       "id": "PHY-DYN-004",
       "title": {
         "en": "Inertia and Mass",
-        "zh": "惯性与质量"
+        "zh": "惯性和质量"
       },
       "shortDefinition": {
         "en": "Inertia is resistance to changes in motion; mass measures inertia.",
-        "zh": "Inertia is resistance to changes in motion; mass measures inertia."
+        "zh": "惯性是物体抵抗运动变化的性质；质量衡量惯性。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -2093,11 +2093,11 @@
       },
       "category": {
         "en": "dynamics",
-        "zh": "dynamics"
+        "zh": "动力学"
       },
       "teachingNote": {
         "en": "Connect inertia to everyday examples before introducing Newton's laws formally.",
-        "zh": "Connect inertia to everyday examples before introducing Newton's laws formally."
+        "zh": "正式介绍牛顿定律前，先用日常例子连接惯性。"
       }
     },
     {
@@ -2108,7 +2108,7 @@
       },
       "shortDefinition": {
         "en": "An object remains at rest or in uniform motion unless acted on by a net external force.",
-        "zh": "An object remains at rest or in uniform motion unless acted on by a net external force."
+        "zh": "除非受到外部合力作用，物体会保持静止或匀速直线运动。"
       },
       "dependsOn": [
         "PHY-DYN-004"
@@ -2126,7 +2126,7 @@
       },
       "teachingNote": {
         "en": "Emphasize that no net force is needed to maintain constant velocity.",
-        "zh": "Emphasize that no net force is needed to maintain constant velocity."
+        "zh": "强调保持匀速直线运动不需要合力。"
       }
     },
     {
@@ -2137,7 +2137,7 @@
       },
       "shortDefinition": {
         "en": "The net force on an object equals mass times acceleration: F_net = ma.",
-        "zh": "The net force on an object equals mass times acceleration: F_net = ma."
+        "zh": "物体所受合力等于质量乘以加速度：F_net = ma。"
       },
       "dependsOn": [
         "PHY-DYN-003",
@@ -2159,7 +2159,7 @@
       },
       "teachingNote": {
         "en": "Treat F_net = ma as a relationship among net force, mass, and acceleration, not just a calculation shortcut.",
-        "zh": "Treat F_net = ma as a relationship among net force, mass, and acceleration, not just a calculation shortcut."
+        "zh": "把 F_net = ma 看作合力、质量和加速度之间的关系，而不只是计算捷径。"
       }
     },
     {
@@ -2170,7 +2170,7 @@
       },
       "shortDefinition": {
         "en": "For every force, there is an equal and opposite force on a different object.",
-        "zh": "For every force, there is an equal and opposite force on a different object."
+        "zh": "每一个力都有一个大小相等、方向相反、作用在另一个物体上的力。"
       },
       "dependsOn": [
         "PHY-DYN-001",
@@ -2189,7 +2189,7 @@
       },
       "teachingNote": {
         "en": "Stress that action-reaction forces act on different objects, so they do not cancel on one free-body diagram.",
-        "zh": "Stress that action-reaction forces act on different objects, so they do not cancel on one free-body diagram."
+        "zh": "强调作用-反作用力作用在不同物体上，因此不会在同一受力图中抵消。"
       }
     },
     {
@@ -2200,7 +2200,7 @@
       },
       "shortDefinition": {
         "en": "A state where net force is zero, so acceleration is zero.",
-        "zh": "A state where net force is zero, so acceleration is zero."
+        "zh": "合力为零、因此加速度为零的状态。"
       },
       "dependsOn": [
         "PHY-DYN-003",
@@ -2217,11 +2217,11 @@
       },
       "category": {
         "en": "dynamics",
-        "zh": "dynamics"
+        "zh": "动力学"
       },
       "teachingNote": {
         "en": "Use equilibrium to connect Newton's first and second laws.",
-        "zh": "Use equilibrium to connect Newton's first and second laws."
+        "zh": "用平衡状态连接牛顿第一和第二定律。"
       }
     },
     {
@@ -2232,7 +2232,7 @@
       },
       "shortDefinition": {
         "en": "Forces resolved into perpendicular components for analysis.",
-        "zh": "Forces resolved into perpendicular components for analysis."
+        "zh": "把力分解到相互垂直的方向上进行分析。"
       },
       "dependsOn": [
         "PHY-DYN-002",
@@ -2249,11 +2249,11 @@
       },
       "category": {
         "en": "mathematical-tool",
-        "zh": "mathematical-tool"
+        "zh": "数学工具"
       },
       "teachingNote": {
         "en": "Reuse Chapter 1 component thinking so dynamics feels like a continuation of kinematics.",
-        "zh": "Reuse Chapter 1 component thinking so dynamics feels like a continuation of kinematics."
+        "zh": "沿用第 1 章的分量思想，让动力学成为运动学的延续。"
       }
     },
     {
@@ -2264,7 +2264,7 @@
       },
       "shortDefinition": {
         "en": "Force problems where gravity is resolved into components parallel and perpendicular to a slope.",
-        "zh": "Force problems where gravity is resolved into components parallel and perpendicular to a slope."
+        "zh": "把重力分解为沿斜面和平行斜面垂直方向分量的受力问题。"
       },
       "dependsOn": [
         "PHY-DYN-002",
@@ -2284,11 +2284,11 @@
       },
       "category": {
         "en": "application",
-        "zh": "application"
+        "zh": "应用"
       },
       "teachingNote": {
         "en": "Rotate axes to match the slope and keep normal force perpendicular to the surface.",
-        "zh": "Rotate axes to match the slope and keep normal force perpendicular to the surface."
+        "zh": "旋转坐标轴使其贴合斜面，并保持支持力垂直于表面。"
       }
     },
     {
@@ -2299,7 +2299,7 @@
       },
       "shortDefinition": {
         "en": "The force of gravity on an object, often calculated as F_g = mg near Earth.",
-        "zh": "The force of gravity on an object, often calculated as F_g = mg near Earth."
+        "zh": "物体所受的重力，近地表常用 F_g = mg 计算。"
       },
       "dependsOn": [
         "PHY-DYN-001"
@@ -2315,11 +2315,11 @@
       },
       "category": {
         "en": "force-type",
-        "zh": "force-type"
+        "zh": "力的类型"
       },
       "teachingNote": {
         "en": "Separate mass from weight; mass is inertia, weight is force.",
-        "zh": "Separate mass from weight; mass is inertia, weight is force."
+        "zh": "区分质量和重力；质量表示惯性，重力是一种力。"
       }
     },
     {
@@ -2346,11 +2346,11 @@
       },
       "category": {
         "en": "force-type",
-        "zh": "force-type"
+        "zh": "力的类型"
       },
       "teachingNote": {
         "en": "Address the misconception that normal force always equals weight; it depends on the situation.",
-        "zh": "Address the misconception that normal force always equals weight; it depends on the situation."
+        "zh": "纠正“支持力总等于重力”的误解；它取决于具体情境。"
       }
     },
     {
@@ -2361,7 +2361,7 @@
       },
       "shortDefinition": {
         "en": "A contact force that opposes relative motion or attempted motion between surfaces.",
-        "zh": "A contact force that opposes relative motion or attempted motion between surfaces."
+        "zh": "阻碍接触面相对运动或相对运动趋势的接触力。"
       },
       "dependsOn": [
         "PHY-DYN-006",
@@ -2381,11 +2381,11 @@
       },
       "category": {
         "en": "force-type",
-        "zh": "force-type"
+        "zh": "力的类型"
       },
       "teachingNote": {
         "en": "Teach static friction as adjustable up to a maximum, while kinetic friction has a model value.",
-        "zh": "Teach static friction as adjustable up to a maximum, while kinetic friction has a model value."
+        "zh": "把静摩擦教成在最大值以内可调，而动摩擦有模型值。"
       }
     },
     {
@@ -2396,7 +2396,7 @@
       },
       "shortDefinition": {
         "en": "Friction acting when surfaces slide past each other, modelled by F_k = mu_k F_N.",
-        "zh": "Friction acting when surfaces slide past each other, modelled by F_k = mu_k F_N."
+        "zh": "两个表面相对滑动时的摩擦力，可用 F_k = mu_k F_N 建模。"
       },
       "dependsOn": [
         "PHY-DYN-013"
@@ -2410,11 +2410,11 @@
       },
       "category": {
         "en": "force-type",
-        "zh": "force-type"
+        "zh": "力的类型"
       },
       "teachingNote": {
         "en": "Use kinetic friction after motion has already started.",
-        "zh": "Use kinetic friction after motion has already started."
+        "zh": "运动已经开始后使用动摩擦。"
       }
     },
     {
@@ -2425,7 +2425,7 @@
       },
       "shortDefinition": {
         "en": "Friction that prevents slipping, with maximum value F_s <= mu_s F_N.",
-        "zh": "Friction that prevents slipping, with maximum value F_s <= mu_s F_N."
+        "zh": "防止滑动的摩擦力，最大值满足 F_s <= mu_s F_N。"
       },
       "dependsOn": [
         "PHY-DYN-013"
@@ -2439,11 +2439,11 @@
       },
       "category": {
         "en": "force-type",
-        "zh": "force-type"
+        "zh": "力的类型"
       },
       "teachingNote": {
         "en": "Stress the inequality: static friction is whatever is needed up to a maximum.",
-        "zh": "Stress the inequality: static friction is whatever is needed up to a maximum."
+        "zh": "强调不等式：静摩擦会根据需要变化，但不超过最大值。"
       }
     },
     {
@@ -2454,7 +2454,7 @@
       },
       "shortDefinition": {
         "en": "Combining force vectors by components to find a resultant.",
-        "zh": "Combining force vectors by components to find a resultant."
+        "zh": "通过分量合成力矢量以求合力。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -2467,11 +2467,11 @@
       },
       "category": {
         "en": "mathematical-tool",
-        "zh": "mathematical-tool"
+        "zh": "数学工具"
       },
       "teachingNote": {
         "en": "Carry over the vector habits from Chapter 1 directly into force analysis.",
-        "zh": "Carry over the vector habits from Chapter 1 directly into force analysis."
+        "zh": "把第 1 章的矢量习惯直接迁移到受力分析。"
       }
     },
     {
@@ -2482,7 +2482,7 @@
       },
       "shortDefinition": {
         "en": "Devices that convert energy into controlled straight-line motion.",
-        "zh": "Devices that convert energy into controlled straight-line motion."
+        "zh": "把能量转化为可控直线运动的装置。"
       },
       "dependsOn": [
         "PHY-DYN-001",
@@ -2495,22 +2495,22 @@
       },
       "category": {
         "en": "technology-application",
-        "zh": "technology-application"
+        "zh": "技术应用"
       },
       "teachingNote": {
         "en": "Use actuators to connect force, motion, ergonomics, and social/environmental design choices.",
-        "zh": "Use actuators to connect force, motion, ergonomics, and social/environmental design choices."
+        "zh": "用执行器连接力、运动、人体工学以及社会/环境设计选择。"
       }
     },
     {
       "id": "PHY-DYN-018",
       "title": {
         "en": "Downhill Skiing Forces",
-        "zh": "Downhill Skiing Forces"
+        "zh": "高山滑雪中的力"
       },
       "shortDefinition": {
         "en": "A real-world application involving gravity along a slope, friction, air resistance, and control forces.",
-        "zh": "A real-world application involving gravity along a slope, friction, air resistance, and control forces."
+        "zh": "涉及沿斜面重力、摩擦力、空气阻力和控制力的真实应用。"
       },
       "dependsOn": [
         "PHY-DYN-010",
@@ -2525,11 +2525,11 @@
       },
       "category": {
         "en": "application",
-        "zh": "application"
+        "zh": "应用"
       },
       "teachingNote": {
         "en": "Use skiing to synthesize components, friction, air resistance, body position, turning, and safety equipment.",
-        "zh": "Use skiing to synthesize components, friction, air resistance, body position, turning, and safety equipment."
+        "zh": "用滑雪综合分量、摩擦、空气阻力、身体姿态、转弯和安全装备。"
       }
     }
   ],
@@ -2539,11 +2539,11 @@
         "id": "PHY-DYN-001",
         "label": {
           "en": "Force",
-          "zh": "Force"
+          "zh": "力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2554,7 +2554,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2565,18 +2565,18 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-DYN-004",
         "label": {
           "en": "Inertia and Mass",
-          "zh": "惯性与质量"
+          "zh": "惯性和质量"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2587,7 +2587,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2598,7 +2598,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2609,7 +2609,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2620,7 +2620,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2631,7 +2631,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2642,7 +2642,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2653,7 +2653,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2664,7 +2664,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2675,7 +2675,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2686,7 +2686,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2697,7 +2697,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2708,7 +2708,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2719,18 +2719,18 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-DYN-018",
         "label": {
           "en": "Downhill Skiing Forces",
-          "zh": "Downhill Skiing Forces"
+          "zh": "高山滑雪中的力"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       }
     ],

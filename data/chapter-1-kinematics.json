@@ -44,74 +44,74 @@
   ],
   "bigQuestion": {
     "en": "How can two-dimensional motion be analyzed?",
-    "zh": "如何分析二维运动？"
+    "zh": "怎样分析二维运动？"
   },
   "teachingPhilosophy": [
     {
       "en": "Physics is not formula memorization; formulas summarize relationships between ideas.",
-      "zh": "Physics is not formula memorization; formulas summarize relationships between ideas."
+      "zh": "物理不是背公式；公式只是把概念之间的关系浓缩表达出来。"
     },
     {
       "en": "Use the sequence concept -> definition -> connection -> problem.",
-      "zh": "Use the sequence concept -> definition -> connection -> problem."
+      "zh": "按照“概念 -> 定义 -> 联系 -> 问题”的顺序组织学习。"
     },
     {
       "en": "Emphasize components early because they return in forces, fields, momentum, and electromagnetism.",
-      "zh": "Emphasize components early because they return in forces, fields, momentum, and electromagnetism."
+      "zh": "尽早强调分量思想，因为它会在力、场、动量和电磁学中反复出现。"
     },
     {
       "en": "Use scale diagrams for visualization, but use component method as the main physics method.",
-      "zh": "Use scale diagrams for visualization, but use component method as the main physics method."
+      "zh": "用比例图帮助可视化，但把分量法作为主要物理方法。"
     },
     {
       "en": "Treat projectile motion as independent horizontal and vertical motion connected by the same time.",
-      "zh": "Treat projectile motion as independent horizontal and vertical motion connected by the same time."
+      "zh": "把抛体运动看作由同一时间连接的水平运动和竖直运动。"
     },
     {
       "en": "Treat relative motion as changing the frame of reference.",
-      "zh": "Treat relative motion as changing the frame of reference."
+      "zh": "把相对运动理解为参考系的改变。"
     }
   ],
   "knowledgeTree": [
     {
       "en": "Motion",
-      "zh": "0"
+      "zh": "运动"
     },
     {
       "en": "Position",
-      "zh": "1"
+      "zh": "位置"
     },
     {
       "en": "Displacement",
-      "zh": "2"
+      "zh": "位移"
     },
     {
       "en": "Velocity",
-      "zh": "3"
+      "zh": "速度"
     },
     {
       "en": "Acceleration",
-      "zh": "4"
+      "zh": "加速度"
     },
     {
       "en": "Equations of Motion",
-      "zh": "5"
+      "zh": "运动方程"
     },
     {
       "en": "Vectors",
-      "zh": "6"
+      "zh": "矢量"
     },
     {
       "en": "Two-Dimensional Motion",
-      "zh": "7"
+      "zh": "二维运动"
     },
     {
       "en": "Projectile Motion",
-      "zh": "8"
+      "zh": "抛体运动"
     },
     {
       "en": "Relative Motion",
-      "zh": "9"
+      "zh": "相对运动"
     }
   ],
   "teacherVersion": {
@@ -165,7 +165,7 @@
       {
         "title": {
           "en": "Constant-Acceleration Equations Have Conditions",
-          "zh": "Constant-Acceleration Equations Have Conditions"
+          "zh": "匀加速方程有适用条件"
         },
         "english": {
           "en": "The equations of motion are powerful only when acceleration is constant. Students should check the condition before choosing a formula.",
@@ -207,7 +207,7 @@
       {
         "term": {
           "en": "Scalar",
-          "zh": "Scalar"
+          "zh": "标量"
         },
         "english": {
           "en": "A quantity with magnitude only.",
@@ -217,7 +217,7 @@
       {
         "term": {
           "en": "Vector",
-          "zh": "Vector"
+          "zh": "矢量"
         },
         "english": {
           "en": "A quantity with magnitude and direction.",
@@ -237,7 +237,7 @@
       {
         "term": {
           "en": "Distance",
-          "zh": "Distance"
+          "zh": "路程"
         },
         "english": {
           "en": "The total path length travelled by an object.",
@@ -277,7 +277,7 @@
       {
         "term": {
           "en": "Component",
-          "zh": "Component"
+          "zh": "分量"
         },
         "english": {
           "en": "The part of a vector along a chosen axis.",
@@ -393,7 +393,7 @@
         },
         "meaning": {
           "en": "Connects vector magnitude, direction, and components",
-          "zh": "Connects vector magnitude, direction, and components"
+          "zh": "连接矢量大小、方向和分量。"
         }
       }
     ],
@@ -455,7 +455,7 @@
             },
             "whenToUse": {
               "en": "Use when change in velocity and time are known.",
-              "zh": "Use when change in velocity and time are known."
+              "zh": "当已知速度变化和时间时使用。"
             }
           }
         ]
@@ -470,22 +470,22 @@
             "formula": "v_2 = v_1 + a Delta t",
             "meaning": {
               "en": "Final velocity from initial velocity, acceleration, and time",
-              "zh": "Final velocity from initial velocity, acceleration, and time"
+              "zh": "由初速度、加速度和时间求末速度。"
             },
             "whenToUse": {
               "en": "Use when time is involved and acceleration is constant.",
-              "zh": "Use when time is involved and acceleration is constant."
+              "zh": "当题目涉及时间且加速度恒定时使用。"
             }
           },
           {
             "formula": "Delta d = v_1 Delta t + 1/2 a Delta t^2",
             "meaning": {
               "en": "Displacement from initial velocity, time, and acceleration",
-              "zh": "Displacement from initial velocity, time, and acceleration"
+              "zh": "由初速度、时间和加速度求位移。"
             },
             "whenToUse": {
               "en": "Use when displacement is unknown and time is known.",
-              "zh": "Use when displacement is unknown and time is known."
+              "zh": "当位移未知且时间已知时使用。"
             }
           },
           {
@@ -503,7 +503,7 @@
             "formula": "Delta d = ((v_1 + v_2) / 2) Delta t",
             "meaning": {
               "en": "Displacement using average velocity under constant acceleration",
-              "zh": "Displacement using average velocity under constant acceleration"
+              "zh": "在匀加速条件下用平均速度求位移。"
             },
             "whenToUse": {
               "en": "Use when both velocities and time are known.",
@@ -515,29 +515,29 @@
       {
         "group": {
           "en": "Components",
-          "zh": "Components"
+          "zh": "分量"
         },
         "items": [
           {
             "formula": "A_x = A cos theta",
             "meaning": {
               "en": "Horizontal component when theta is measured from horizontal",
-              "zh": "Horizontal component when theta is measured from horizontal"
+              "zh": "当 theta 从水平方向量起时的水平分量。"
             },
             "whenToUse": {
               "en": "Use after checking where the angle is measured from.",
-              "zh": "Use after checking where the angle is measured from."
+              "zh": "先确认角度从哪里量起，再使用。"
             }
           },
           {
             "formula": "A_y = A sin theta",
             "meaning": {
               "en": "Vertical component when theta is measured from horizontal",
-              "zh": "Vertical component when theta is measured from horizontal"
+              "zh": "当 theta 从水平方向量起时的竖直分量。"
             },
             "whenToUse": {
               "en": "Use after checking where the angle is measured from.",
-              "zh": "Use after checking where the angle is measured from."
+              "zh": "先确认角度从哪里量起，再使用。"
             }
           },
           {
@@ -559,7 +559,7 @@
             },
             "whenToUse": {
               "en": "Use to find the angle after components are known.",
-              "zh": "Use to find the angle after components are known."
+              "zh": "当已知分量后，用来求角度。"
             }
           }
         ]
@@ -578,7 +578,7 @@
             },
             "whenToUse": {
               "en": "Use when changing to the observer B's frame of reference.",
-              "zh": "Use when changing to the observer B's frame of reference."
+              "zh": "转换到观察者 B 的参考系时使用。"
             }
           }
         ]
@@ -592,7 +592,7 @@
         },
         "strategy": {
           "en": "Identify whether the question asks for slope or area before calculating.",
-          "zh": "Identify whether the question asks for slope or area before calculating."
+          "zh": "计算前先判断题目需要斜率还是面积。"
         }
       },
       {
@@ -602,7 +602,7 @@
         },
         "strategy": {
           "en": "List knowns, check constant acceleration, then choose the equation that contains the unknown.",
-          "zh": "List knowns, check constant acceleration, then choose the equation that contains the unknown."
+          "zh": "列出已知量，检查是否匀加速，再选择含未知量的方程。"
         }
       },
       {
@@ -612,7 +612,7 @@
         },
         "strategy": {
           "en": "Use scale diagrams to visualize, then use components for calculation.",
-          "zh": "Use scale diagrams to visualize, then use components for calculation."
+          "zh": "先用比例图可视化，再用分量计算。"
         }
       },
       {
@@ -622,7 +622,7 @@
         },
         "strategy": {
           "en": "Use vertical motion to find time, then use horizontal motion to find range.",
-          "zh": "Use vertical motion to find time, then use horizontal motion to find range."
+          "zh": "先用竖直运动求时间，再用水平运动求射程。"
         }
       },
       {
@@ -632,7 +632,7 @@
         },
         "strategy": {
           "en": "Resolve initial velocity into x and y components before using equations.",
-          "zh": "Resolve initial velocity into x and y components before using equations."
+          "zh": "使用方程前，先把初速度分解为 x、y 分量。"
         }
       },
       {
@@ -642,7 +642,7 @@
         },
         "strategy": {
           "en": "Decide whose frame is being used, then subtract the observer's velocity.",
-          "zh": "Decide whose frame is being used, then subtract the observer's velocity."
+          "zh": "先判断使用谁的参考系，再减去观察者的速度。"
         }
       }
     ],
@@ -654,17 +654,17 @@
         },
         "teacherResponse": {
           "en": "Ask whether the question cares about path length or start-to-end change.",
-          "zh": "Ask whether the question cares about path length or start-to-end change."
+          "zh": "先问题目关注的是路径长度，还是起点到终点的变化。"
         }
       },
       {
         "mistake": {
           "en": "Thinking acceleration always means speeding up",
-          "zh": "Thinking acceleration always means speeding up"
+          "zh": "误以为加速度总是表示变快"
         },
         "teacherResponse": {
           "en": "Show a case where acceleration points opposite to velocity and the object slows down.",
-          "zh": "Show a case where acceleration points opposite to velocity and the object slows down."
+          "zh": "展示一个加速度与速度方向相反、物体减速的例子。"
         }
       },
       {
@@ -684,17 +684,17 @@
         },
         "teacherResponse": {
           "en": "Ask where the angle is measured from and draw the right triangle.",
-          "zh": "Ask where the angle is measured from and draw the right triangle."
+          "zh": "询问角度从哪里量起，并画出直角三角形。"
         }
       },
       {
         "mistake": {
           "en": "Treating projectile motion as a new set of formulas",
-          "zh": "Treating projectile motion as a new set of formulas"
+          "zh": "误把抛体运动当成一组全新的公式。"
         },
         "teacherResponse": {
           "en": "Return to the idea that it is two one-dimensional motions sharing the same time.",
-          "zh": "Return to the idea that it is two one-dimensional motions sharing the same time."
+          "zh": "回到核心思想：它是两个共享同一时间的一维运动。"
         }
       },
       {
@@ -704,7 +704,7 @@
         },
         "teacherResponse": {
           "en": "Ask, 'Relative to whom?' before writing any equation.",
-          "zh": "Ask, 'Relative to whom?' before writing any equation."
+          "zh": "写方程前先问：“相对于谁？”"
         }
       }
     ],
@@ -716,7 +716,7 @@
         },
         "purpose": {
           "en": "Start with the physical situation before formulas.",
-          "zh": "Start with the physical situation before formulas."
+          "zh": "先从物理情境出发，再使用公式。"
         }
       },
       {
@@ -726,7 +726,7 @@
         },
         "purpose": {
           "en": "Prepare students for relative motion and sign choices.",
-          "zh": "Prepare students for relative motion and sign choices."
+          "zh": "为相对运动和符号选择做准备。"
         }
       },
       {
@@ -736,7 +736,7 @@
         },
         "purpose": {
           "en": "Separate scalar path length from vector position change.",
-          "zh": "Separate scalar path length from vector position change."
+          "zh": "区分标量路径长度和矢量位置变化。"
         }
       },
       {
@@ -746,17 +746,17 @@
         },
         "purpose": {
           "en": "Check whether kinematics equations are allowed.",
-          "zh": "Check whether kinematics equations are allowed."
+          "zh": "检查是否可以使用运动学方程。"
         }
       },
       {
         "question": {
           "en": "Can this motion be split into x and y components?",
-          "zh": "Can this motion be split into x and y components?"
+          "zh": "这个运动能否分解为 x、y 分量？"
         },
         "purpose": {
           "en": "Move students toward the main method for two-dimensional motion.",
-          "zh": "Move students toward the main method for two-dimensional motion."
+          "zh": "引导学生进入二维运动的主要方法。"
         }
       },
       {
@@ -782,7 +782,7 @@
         },
         "teachingPoint": {
           "en": "Distance can be nonzero while displacement is zero.",
-          "zh": "Distance can be nonzero while displacement is zero."
+          "zh": "路程可以不为零，而位移可以为零。"
         }
       },
       {
@@ -792,7 +792,7 @@
         },
         "description": {
           "en": "Move a ball or cart at roughly steady speed, then down a gentle ramp.",
-          "zh": "Move a ball or cart at roughly steady speed, then down a gentle ramp."
+          "zh": "让小球或小车先近似匀速运动，再沿缓坡下滑。"
         },
         "teachingPoint": {
           "en": "Compare constant velocity with acceleration.",
@@ -810,7 +810,7 @@
         },
         "teachingPoint": {
           "en": "Horizontal motion and vertical motion happen independently but share time.",
-          "zh": "Horizontal motion and vertical motion happen independently but share time."
+          "zh": "水平运动和竖直运动相互独立，但共享同一时间。"
         }
       },
       {
@@ -820,7 +820,7 @@
         },
         "description": {
           "en": "Discuss walking on a moving walkway or inside a train.",
-          "zh": "Discuss walking on a moving walkway or inside a train."
+          "zh": "讨论在自动人行道或火车内行走的情境。"
         },
         "teachingPoint": {
           "en": "Relative motion depends on the observer.",
@@ -862,7 +862,7 @@
         },
         "prompt": {
           "en": "Explain the difference between distance and displacement.",
-          "zh": "Explain the difference between distance and displacement."
+          "zh": "解释路程和位移的区别。"
         }
       },
       {
@@ -872,7 +872,7 @@
         },
         "prompt": {
           "en": "Explain what slope and area mean on a velocity-time graph.",
-          "zh": "Explain what slope and area mean on a velocity-time graph."
+          "zh": "解释速度-时间图像中斜率和面积的含义。"
         }
       },
       {
@@ -882,7 +882,7 @@
         },
         "prompt": {
           "en": "Choose a constant-acceleration equation and explain why it applies.",
-          "zh": "Choose a constant-acceleration equation and explain why it applies."
+          "zh": "选择一个匀加速方程，并解释为什么适用。"
         }
       },
       {
@@ -892,7 +892,7 @@
         },
         "prompt": {
           "en": "Resolve a velocity vector into horizontal and vertical components.",
-          "zh": "Resolve a velocity vector into horizontal and vertical components."
+          "zh": "把速度矢量分解为水平和竖直分量。"
         }
       },
       {
@@ -902,7 +902,7 @@
         },
         "prompt": {
           "en": "Explain why projectile motion can be solved with separate x and y columns.",
-          "zh": "Explain why projectile motion can be solved with separate x and y columns."
+          "zh": "解释为什么抛体运动可以用独立的 x、y 信息栏来解。"
         }
       },
       {
@@ -912,7 +912,7 @@
         },
         "prompt": {
           "en": "Describe the same motion from two different observers' frames.",
-          "zh": "Describe the same motion from two different observers' frames."
+          "zh": "从两个不同观察者的参考系描述同一运动。"
         }
       }
     ]
@@ -920,7 +920,7 @@
   "studentVersion": {
     "chapterBigQuestion": {
       "en": "How can two-dimensional motion be analyzed?",
-      "zh": "如何分析二维运动？"
+      "zh": "怎样分析二维运动？"
     },
     "knowledgeTree": [
       {
@@ -968,7 +968,7 @@
       {
         "term": {
           "en": "Scalar",
-          "zh": "Scalar"
+          "zh": "标量"
         },
         "meaning": {
           "en": "A quantity with size only.",
@@ -978,7 +978,7 @@
       {
         "term": {
           "en": "Vector",
-          "zh": "Vector"
+          "zh": "矢量"
         },
         "meaning": {
           "en": "A quantity with size and direction.",
@@ -1018,7 +1018,7 @@
       {
         "term": {
           "en": "Component",
-          "zh": "Component"
+          "zh": "分量"
         },
         "meaning": {
           "en": "The horizontal or vertical part of a vector.",
@@ -1032,7 +1032,7 @@
         },
         "meaning": {
           "en": "Motion after launch when gravity is the main acceleration.",
-          "zh": "Motion after launch when gravity is the main acceleration."
+          "zh": "发射后以重力为主要加速度的运动。"
         }
       },
       {
@@ -1042,7 +1042,7 @@
         },
         "meaning": {
           "en": "Motion described from a chosen observer's point of view.",
-          "zh": "Motion described from a chosen observer's point of view."
+          "zh": "从所选观察者视角描述的运动。"
         }
       }
     ],
@@ -1093,21 +1093,21 @@
       {
         "group": {
           "en": "Components",
-          "zh": "Components"
+          "zh": "分量"
         },
         "items": [
           {
             "formula": "A_x = A cos theta",
             "use": {
               "en": "Horizontal component when angle is from horizontal",
-              "zh": "Horizontal component when angle is from horizontal"
+              "zh": "角度从水平方向量起时的水平分量"
             }
           },
           {
             "formula": "A_y = A sin theta",
             "use": {
               "en": "Vertical component when angle is from horizontal",
-              "zh": "Vertical component when angle is from horizontal"
+              "zh": "角度从水平方向量起时的竖直分量"
             }
           }
         ]
@@ -1138,35 +1138,35 @@
     "coreIdeas": [
       {
         "en": "Motion must be described relative to a reference point or observer.",
-        "zh": "Motion must be described relative to a reference point or observer."
+        "zh": "运动必须相对于参考点或观察者来描述。"
       },
       {
         "en": "Displacement is not distance; displacement includes direction.",
-        "zh": "Displacement is not distance; displacement includes direction."
+        "zh": "位移不是路程；位移包含方向。"
       },
       {
         "en": "Velocity is not speed; velocity includes direction.",
-        "zh": "Velocity is not speed; velocity includes direction."
+        "zh": "速度不是速率；速度包含方向。"
       },
       {
         "en": "Acceleration means velocity changes, not just that an object speeds up.",
-        "zh": "Acceleration means velocity changes, not just that an object speeds up."
+        "zh": "加速度表示速度发生变化，不只是物体变快。"
       },
       {
         "en": "Graphs show motion relationships through slope and area.",
-        "zh": "Graphs show motion relationships through slope and area."
+        "zh": "图像通过斜率和面积展示运动关系。"
       },
       {
         "en": "Two-dimensional motion becomes easier when it is split into x and y components.",
-        "zh": "Two-dimensional motion becomes easier when it is split into x and y components."
+        "zh": "把二维运动分解为 x、y 分量后会更容易分析。"
       },
       {
         "en": "Projectile motion is horizontal constant velocity plus vertical constant acceleration.",
-        "zh": "Projectile motion is horizontal constant velocity plus vertical constant acceleration."
+        "zh": "抛体运动是水平匀速运动加竖直匀加速运动。"
       },
       {
         "en": "Relative motion means describing motion from another frame of reference.",
-        "zh": "Relative motion means describing motion from another frame of reference."
+        "zh": "相对运动是从另一个参考系描述运动。"
       }
     ],
     "howToChooseFormula": [
@@ -1188,21 +1188,21 @@
       },
       {
         "en": "If the motion is two-dimensional, split it into x and y components.",
-        "zh": "If the motion is two-dimensional, split it into x and y components."
+        "zh": "如果运动是二维的，就把它分解为 x 和 y 分量。"
       },
       {
         "en": "Choose a formula that contains the known values and the unknown.",
-        "zh": "Choose a formula that contains the known values and the unknown."
+        "zh": "选择同时包含已知量和未知量的公式。"
       },
       {
         "en": "For projectile motion, remember that horizontal and vertical motion share the same time.",
-        "zh": "For projectile motion, remember that horizontal and vertical motion share the same time."
+        "zh": "处理抛体运动时，记住水平和竖直运动共享同一时间。"
       }
     ],
     "commonMistakes": [
       {
         "en": "Using distance when the question asks for displacement.",
-        "zh": "Using distance when the question asks for displacement."
+        "zh": "题目要求位移时却使用路程。"
       },
       {
         "en": "Forgetting direction for vector quantities.",
@@ -1210,49 +1210,49 @@
       },
       {
         "en": "Mixing horizontal and vertical values in projectile motion.",
-        "zh": "Mixing horizontal and vertical values in projectile motion."
+        "zh": "在抛体运动中混用水平量和竖直量。"
       },
       {
         "en": "Choosing sine or cosine without checking where the angle is measured from.",
-        "zh": "Choosing sine or cosine without checking where the angle is measured from."
+        "zh": "没有确认角度量起方向就选择正弦或余弦。"
       },
       {
         "en": "Using constant-acceleration equations without checking whether acceleration is constant.",
-        "zh": "Using constant-acceleration equations without checking whether acceleration is constant."
+        "zh": "没有确认加速度是否恒定就使用匀加速方程。"
       },
       {
         "en": "Thinking relative motion changes the object instead of changing the observer.",
-        "zh": "Thinking relative motion changes the object instead of changing the observer."
+        "zh": "误以为相对运动改变了物体本身，而不是改变观察者。"
       }
     ],
     "miniPracticeQuestions": [
       {
         "en": "A student walks 4 m east and then 4 m west. What are the distance and displacement?",
-        "zh": "A student walks 4 m east and then 4 m west. What are the distance and displacement?"
+        "zh": "学生先向东走 4 m，再向西走 4 m。路程和位移分别是多少？"
       },
       {
         "en": "What does the slope of a position-time graph represent?",
-        "zh": "What does the slope of a position-time graph represent?"
+        "zh": "位置-时间图像的斜率表示什么？"
       },
       {
         "en": "What does the area under a velocity-time graph represent?",
-        "zh": "What does the area under a velocity-time graph represent?"
+        "zh": "速度-时间图像下方的面积表示什么？"
       },
       {
         "en": "A velocity vector is 20 m/s at 30 degrees above horizontal. Find its x and y components.",
-        "zh": "A velocity vector is 20 m/s at 30 degrees above horizontal. Find its x and y components."
+        "zh": "一个速度矢量大小为 20 m/s，方向为水平上方 30 度。求 x、y 分量。"
       },
       {
         "en": "A ball rolls horizontally off a table. Which direction determines how long it stays in the air?",
-        "zh": "A ball rolls horizontally off a table. Which direction determines how long it stays in the air?"
+        "zh": "小球从桌面水平滚出，哪个方向决定它在空中的时间？"
       },
       {
         "en": "Why does horizontal velocity stay constant in ideal projectile motion?",
-        "zh": "Why does horizontal velocity stay constant in ideal projectile motion?"
+        "zh": "为什么理想抛体运动中的水平速度保持不变？"
       },
       {
         "en": "A person walks forward inside a moving train. Why can their velocity be different relative to the train and relative to the ground?",
-        "zh": "A person walks forward inside a moving train. Why can their velocity be different relative to the train and relative to the ground?"
+        "zh": "人在行驶的火车内向前走，为什么相对火车和相对地面的速度会不同？"
       }
     ]
   },
@@ -1267,11 +1267,11 @@
       {
         "prompt": {
           "en": "Explain distance vs displacement using a walk-out-and-back example.",
-          "zh": "Explain distance vs displacement using a walk-out-and-back example."
+          "zh": "用走出去再走回来的例子解释路程和位移。"
         },
         "lookFor": {
           "en": "Student distinguishes total path length from start-to-end change.",
-          "zh": "Student distinguishes total path length from start-to-end change."
+          "zh": "学生能区分总路径长度和起点到终点的变化。"
         }
       },
       {
@@ -1281,33 +1281,33 @@
         },
         "lookFor": {
           "en": "Student identifies direction as the difference.",
-          "zh": "Student identifies direction as the difference."
+          "zh": "学生能把方向识别为关键区别。"
         }
       },
       {
         "prompt": {
           "en": "If a ball is thrown upward, what is its acceleration at the highest point?",
-          "zh": "If a ball is thrown upward, what is its acceleration at the highest point?"
+          "zh": "如果球被向上抛出，在最高点的加速度是多少？"
         },
         "lookFor": {
           "en": "Student recognizes acceleration is still downward due to gravity.",
-          "zh": "Student recognizes acceleration is still downward due to gravity."
+          "zh": "学生认识到加速度仍由重力产生、方向向下。"
         }
       },
       {
         "prompt": {
           "en": "Does gravity affect horizontal velocity in ideal projectile motion?",
-          "zh": "Does gravity affect horizontal velocity in ideal projectile motion?"
+          "zh": "在理想抛体运动中，重力会影响水平速度吗？"
         },
         "lookFor": {
           "en": "Student separates horizontal and vertical motion.",
-          "zh": "Student separates horizontal and vertical motion."
+          "zh": "学生能区分水平运动和竖直运动。"
         }
       },
       {
         "prompt": {
           "en": "Can two observers describe different velocities for the same object?",
-          "zh": "Can two observers describe different velocities for the same object?"
+          "zh": "两个观察者能否描述同一物体的不同速度？"
         },
         "lookFor": {
           "en": "Student connects this to reference frames.",
@@ -1318,44 +1318,44 @@
     "openingQuestions": [
       {
         "en": "When we say something is moving, what exactly is changing?",
-        "zh": "When we say something is moving, what exactly is changing?"
+        "zh": "当我们说某物在运动时，究竟是什么在改变？"
       },
       {
         "en": "Why do we need a positive direction before solving a motion problem?",
-        "zh": "Why do we need a positive direction before solving a motion problem?"
+        "zh": "为什么解运动问题前需要规定正方向？"
       },
       {
         "en": "Can an object have zero velocity but nonzero acceleration?",
-        "zh": "Can an object have zero velocity but nonzero acceleration?"
+        "zh": "物体能否速度为零但加速度不为零？"
       },
       {
         "en": "If a ball moves forward while falling, is that one motion or two component motions?",
-        "zh": "If a ball moves forward while falling, is that one motion or two component motions?"
+        "zh": "如果球一边下落一边向前运动，这是一个运动还是两个分量运动？"
       },
       {
         "en": "What changes when we describe motion from a different observer's point of view?",
-        "zh": "What changes when we describe motion from a different observer's point of view?"
+        "zh": "当我们从不同观察者视角描述运动时，什么发生了改变？"
       }
     ],
     "boardWritingSequence": [
       {
         "title": {
           "en": "Chapter Big Question",
-          "zh": "Chapter Big Question"
+          "zh": "本章大问题"
         },
         "boardText": [
           {
             "en": "How can two-dimensional motion be analyzed?",
-            "zh": "如何分析二维运动？"
+            "zh": "怎样分析二维运动？"
           },
           {
             "en": "Motion -> Position -> Displacement -> Velocity -> Acceleration -> Equations -> Vectors -> Components -> Projectile Motion -> Relative Motion",
-            "zh": "Motion -> Position -> Displacement -> Velocity -> Acceleration -> Equations -> Vectors -> Components -> Projectile Motion -> Relative Motion"
+            "zh": "运动 -> 位置 -> 位移 -> 速度 -> 加速度 -> 方程 -> 矢量 -> 分量 -> 抛体运动 -> 相对运动"
           }
         ],
         "teacherMove": {
           "en": "Frame the chapter as a connected knowledge tree rather than a formula list.",
-          "zh": "Frame the chapter as a connected knowledge tree rather than a formula list."
+          "zh": "把本章组织成连贯的知识树，而不是公式清单。"
         }
       },
       {
@@ -1383,7 +1383,7 @@
         ],
         "teacherMove": {
           "en": "Ask the student to give a real example for each term.",
-          "zh": "Ask the student to give a real example for each term."
+          "zh": "让学生为每个术语举一个真实例子。"
         }
       },
       {
@@ -1411,7 +1411,7 @@
         ],
         "teacherMove": {
           "en": "Use one simple graph and ask whether slope or area is needed.",
-          "zh": "Use one simple graph and ask whether slope or area is needed."
+          "zh": "使用一个简单图像，让学生判断需要斜率还是面积。"
         }
       },
       {
@@ -1439,13 +1439,13 @@
         ],
         "teacherMove": {
           "en": "Have the student choose the formula based on missing variables.",
-          "zh": "Have the student choose the formula based on missing variables."
+          "zh": "让学生根据缺失变量选择公式。"
         }
       },
       {
         "title": {
           "en": "Components",
-          "zh": "Components"
+          "zh": "分量"
         },
         "boardText": [
           {
@@ -1467,7 +1467,7 @@
         ],
         "teacherMove": {
           "en": "Emphasize that components are the main method, while scale diagrams help visualization.",
-          "zh": "Emphasize that components are the main method, while scale diagrams help visualization."
+          "zh": "强调分量法是主要方法，比例图用于辅助可视化。"
         }
       },
       {
@@ -1491,7 +1491,7 @@
         ],
         "teacherMove": {
           "en": "Show that projectile motion is not a new formula topic.",
-          "zh": "Show that projectile motion is not a new formula topic."
+          "zh": "说明抛体运动不是新的公式专题。"
         }
       },
       {
@@ -1502,7 +1502,7 @@
         "boardText": [
           {
             "en": "Relative motion = same motion, different observer",
-            "zh": "Relative motion = same motion, different observer"
+            "zh": "相对运动 = 同一运动，不同观察者"
           },
           {
             "en": "v_A/B = v_A - v_B",
@@ -1527,11 +1527,11 @@
         },
         "teacher": {
           "en": "Before we pick a formula, tell me what the object is physically doing.",
-          "zh": "Before we pick a formula, tell me what the object is physically doing."
+          "zh": "在选择公式前，先说说物体在物理上正在做什么。"
         },
         "studentGoal": {
           "en": "The student describes the motion in words first.",
-          "zh": "The student describes the motion in words first."
+          "zh": "学生先用语言描述运动。"
         }
       },
       {
@@ -1541,11 +1541,11 @@
         },
         "teacher": {
           "en": "This vector points in one direction, but we can describe it using horizontal and vertical parts. Why might that help?",
-          "zh": "This vector points in one direction, but we can describe it using horizontal and vertical parts. Why might that help?"
+          "zh": "这个矢量指向一个方向，但我们可以用水平和竖直部分描述它。这样做有什么帮助？"
         },
         "studentGoal": {
           "en": "The student sees that each direction can be solved separately.",
-          "zh": "The student sees that each direction can be solved separately."
+          "zh": "学生看到每个方向可以分开求解。"
         }
       },
       {
@@ -1555,11 +1555,11 @@
         },
         "teacher": {
           "en": "A projectile problem can look new, but it is really x motion and y motion sharing the same time.",
-          "zh": "A projectile problem can look new, but it is really x motion and y motion sharing the same time."
+          "zh": "抛体题看起来可能很新，但本质上是共享同一时间的 x 方向运动和 y 方向运动。"
         },
         "studentGoal": {
           "en": "The student stops looking for a special projectile formula.",
-          "zh": "The student stops looking for a special projectile formula."
+          "zh": "学生不再寻找特殊的抛体公式。"
         }
       },
       {
@@ -1569,38 +1569,38 @@
         },
         "teacher": {
           "en": "Did the object change, or did the observer change?",
-          "zh": "Did the object change, or did the observer change?"
+          "zh": "是物体改变了，还是观察者改变了？"
         },
         "studentGoal": {
           "en": "The student identifies the frame of reference.",
-          "zh": "The student identifies the frame of reference."
+          "zh": "学生能识别参考系。"
         }
       }
     ],
     "studentCheckpoints": [
       {
         "en": "Student can explain distance vs displacement without numbers.",
-        "zh": "Student can explain distance vs displacement without numbers."
+        "zh": "学生能不用数字解释路程和位移。"
       },
       {
         "en": "Student can identify slope and area meanings on basic motion graphs.",
-        "zh": "Student can identify slope and area meanings on basic motion graphs."
+        "zh": "学生能识别基础运动图像中斜率和面积的含义。"
       },
       {
         "en": "Student checks constant acceleration before using equations.",
-        "zh": "Student checks constant acceleration before using equations."
+        "zh": "学生在使用方程前检查加速度是否恒定。"
       },
       {
         "en": "Student can resolve a vector into x and y components.",
-        "zh": "Student can resolve a vector into x and y components."
+        "zh": "学生能把矢量分解为 x、y 分量。"
       },
       {
         "en": "Student can set up projectile motion in horizontal and vertical columns.",
-        "zh": "Student can set up projectile motion in horizontal and vertical columns."
+        "zh": "学生能用水平和竖直两栏整理抛体运动。"
       },
       {
         "en": "Student asks 'relative to whom?' in relative motion problems.",
-        "zh": "Student asks 'relative to whom?' in relative motion problems."
+        "zh": "学生在相对运动问题中会问“相对于谁？”"
       }
     ],
     "exampleProblems": [
@@ -1611,11 +1611,11 @@
         },
         "problem": {
           "en": "Walk 3 m east, then 3 m west. Find distance and displacement.",
-          "zh": "Walk 3 m east, then 3 m west. Find distance and displacement."
+          "zh": "向东走 3 m，再向西走 3 m。求路程和位移。"
         },
         "teachingPurpose": {
           "en": "Separate path length from start-to-end change.",
-          "zh": "Separate path length from start-to-end change."
+          "zh": "区分路径长度和起终点变化。"
         }
       },
       {
@@ -1625,11 +1625,11 @@
         },
         "problem": {
           "en": "A cart moves at 4 m/s for 5 s. Find displacement from the velocity-time graph.",
-          "zh": "A cart moves at 4 m/s for 5 s. Find displacement from the velocity-time graph."
+          "zh": "小车以 4 m/s 运动 5 s。根据速度-时间图像求位移。"
         },
         "teachingPurpose": {
           "en": "Connect area under a velocity-time graph to displacement.",
-          "zh": "Connect area under a velocity-time graph to displacement."
+          "zh": "把速度-时间图像下方的面积与位移联系起来。"
         }
       },
       {
@@ -1639,11 +1639,11 @@
         },
         "problem": {
           "en": "A ball is launched at 20 m/s, 30 degrees above horizontal. Find v_x and v_y.",
-          "zh": "A ball is launched at 20 m/s, 30 degrees above horizontal. Find v_x and v_y."
+          "zh": "小球以 20 m/s、水平上方 30 度发射。求 v_x 和 v_y。"
         },
         "teachingPurpose": {
           "en": "Practice components before projectile equations.",
-          "zh": "Practice components before projectile equations."
+          "zh": "在抛体方程前先练习分量。"
         }
       },
       {
@@ -1653,11 +1653,11 @@
         },
         "problem": {
           "en": "A ball rolls off a table horizontally. Set up the x and y information columns.",
-          "zh": "A ball rolls off a table horizontally. Set up the x and y information columns."
+          "zh": "小球水平滚出桌面。建立 x、y 两个信息栏。"
         },
         "teachingPurpose": {
           "en": "Use vertical motion for time and horizontal motion for range.",
-          "zh": "Use vertical motion for time and horizontal motion for range."
+          "zh": "用竖直运动求时间，用水平运动求射程。"
         }
       },
       {
@@ -1667,11 +1667,11 @@
         },
         "problem": {
           "en": "A person walks 1 m/s forward inside a train moving 10 m/s forward. Compare velocity relative to the train and ground.",
-          "zh": "A person walks 1 m/s forward inside a train moving 10 m/s forward. Compare velocity relative to the train and ground."
+          "zh": "人在以 10 m/s 前进的火车内以 1 m/s 向前走。比较其相对火车和地面的速度。"
         },
         "teachingPurpose": {
           "en": "Introduce frame of reference through an intuitive example.",
-          "zh": "Introduce frame of reference through an intuitive example."
+          "zh": "用直观例子引入参考系。"
         }
       }
     ],
@@ -1682,19 +1682,19 @@
       },
       {
         "en": "What is the difference between distance and displacement?",
-        "zh": "What is the difference between distance and displacement?"
+        "zh": "路程和位移有什么区别？"
       },
       {
         "en": "What does the slope of a velocity-time graph represent?",
-        "zh": "What does the slope of a velocity-time graph represent?"
+        "zh": "速度-时间图像的斜率表示什么？"
       },
       {
         "en": "Why do we use components in two-dimensional motion?",
-        "zh": "Why do we use components in two-dimensional motion?"
+        "zh": "为什么二维运动要使用分量？"
       },
       {
         "en": "In projectile motion, which direction has constant velocity?",
-        "zh": "In projectile motion, which direction has constant velocity?"
+        "zh": "在抛体运动中，哪个方向速度恒定？"
       },
       {
         "en": "What does relative motion mean?",
@@ -1704,27 +1704,27 @@
     "homework": [
       {
         "en": "Write a short explanation: Why is projectile motion not a new formula topic?",
-        "zh": "Write a short explanation: Why is projectile motion not a new formula topic?"
+        "zh": "写一段简短说明：为什么抛体运动不是新的公式专题？"
       },
       {
         "en": "Complete one graph question involving slope and one involving area.",
-        "zh": "Complete one graph question involving slope and one involving area."
+        "zh": "完成一道关于斜率的图像题和一道关于面积的图像题。"
       },
       {
         "en": "Solve one constant-acceleration problem and explain why the equation applies.",
-        "zh": "Solve one constant-acceleration problem and explain why the equation applies."
+        "zh": "解决一道匀加速问题，并解释所用方程为什么适用。"
       },
       {
         "en": "Resolve three vectors into x and y components.",
-        "zh": "Resolve three vectors into x and y components."
+        "zh": "把三个矢量分解为 x、y 分量。"
       },
       {
         "en": "Set up, but do not fully solve, one projectile motion problem using x and y columns.",
-        "zh": "Set up, but do not fully solve, one projectile motion problem using x and y columns."
+        "zh": "用 x、y 两栏建立一道抛体运动题，但不必完整求解。"
       },
       {
         "en": "Explain one relative motion example using a train, river, or moving walkway.",
-        "zh": "Explain one relative motion example using a train, river, or moving walkway."
+        "zh": "用火车、河流或自动人行道解释一个相对运动例子。"
       }
     ]
   },
@@ -1748,7 +1748,7 @@
       },
       "shortDefinition": {
         "en": "The location of an object relative to a chosen origin and coordinate system.",
-        "zh": "The location of an object relative to a chosen origin and coordinate system."
+        "zh": "物体相对于所选原点和坐标系的位置。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -1761,11 +1761,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Start every motion description by asking where the object is measured from and which direction is positive.",
-        "zh": "Start every motion description by asking where the object is measured from and which direction is positive."
+        "zh": "每次描述运动时，都先问物体从哪里量起以及哪个方向为正。"
       }
     },
     {
@@ -1793,11 +1793,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Use walk-out-and-back examples so students separate path length from start-to-end change.",
-        "zh": "Use walk-out-and-back examples so students separate path length from start-to-end change."
+        "zh": "用走出去再走回来的例子帮助学生区分路径长度和起终点变化。"
       }
     },
     {
@@ -1827,11 +1827,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Keep asking whether direction is included; this prevents speed and velocity from blending together.",
-        "zh": "Keep asking whether direction is included; this prevents speed and velocity from blending together."
+        "zh": "不断追问是否包含方向，防止学生混淆速率和速度。"
       }
     },
     {
@@ -1859,11 +1859,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Use speeding up, slowing down, and changing direction examples so acceleration is not reduced to speeding up.",
-        "zh": "Use speeding up, slowing down, and changing direction examples so acceleration is not reduced to speeding up."
+        "zh": "用加速、减速和改变方向的例子说明加速度不只是变快。"
       }
     },
     {
@@ -1874,7 +1874,7 @@
       },
       "shortDefinition": {
         "en": "Position-time, velocity-time, and acceleration-time graphs that show slope and area relationships.",
-        "zh": "Position-time, velocity-time, and acceleration-time graphs that show slope and area relationships."
+        "zh": "展示斜率和面积关系的位置-时间、速度-时间和加速度-时间图像。"
       },
       "dependsOn": [
         "PHY-KIN-001",
@@ -1892,11 +1892,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Teach graphs as meaning-makers: slope and area explain relationships before equations are introduced.",
-        "zh": "Teach graphs as meaning-makers: slope and area explain relationships before equations are introduced."
+        "zh": "把图像作为理解工具来教：在引入方程前，先用斜率和面积解释关系。"
       }
     },
     {
@@ -1907,7 +1907,7 @@
       },
       "shortDefinition": {
         "en": "Constant-acceleration relationships connecting displacement, velocity, acceleration, and time.",
-        "zh": "Constant-acceleration relationships connecting displacement, velocity, acceleration, and time."
+        "zh": "连接位移、速度、加速度和时间的匀加速关系。"
       },
       "dependsOn": [
         "PHY-KIN-002",
@@ -1925,11 +1925,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Make students check constant acceleration before choosing a formula.",
-        "zh": "Make students check constant acceleration before choosing a formula."
+        "zh": "让学生在选公式前检查加速度是否恒定。"
       }
     },
     {
@@ -1940,7 +1940,7 @@
       },
       "shortDefinition": {
         "en": "The horizontal and vertical parts of a vector found using axes and trigonometry.",
-        "zh": "The horizontal and vertical parts of a vector found using axes and trigonometry."
+        "zh": "利用坐标轴和三角函数得到的矢量水平、竖直部分。"
       },
       "dependsOn": [
         "PHY-KIN-012",
@@ -1958,11 +1958,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Treat scale diagrams as visualization, then move to components as the main method.",
-        "zh": "Treat scale diagrams as visualization, then move to components as the main method."
+        "zh": "把比例图作为可视化工具，再转向以分量法为主要方法。"
       }
     },
     {
@@ -1973,7 +1973,7 @@
       },
       "shortDefinition": {
         "en": "Motion in a plane analyzed by separating horizontal and vertical components.",
-        "zh": "Motion in a plane analyzed by separating horizontal and vertical components."
+        "zh": "通过分离水平和竖直分量来分析平面内运动。"
       },
       "dependsOn": [
         "PHY-KIN-002",
@@ -1990,11 +1990,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Use two-column x/y setups early so students see 2D motion as two coordinated 1D analyses.",
-        "zh": "Use two-column x/y setups early so students see 2D motion as two coordinated 1D analyses."
+        "zh": "尽早使用 x/y 两栏设置，让学生把二维运动看作两个协调的一维分析。"
       }
     },
     {
@@ -2005,7 +2005,7 @@
       },
       "shortDefinition": {
         "en": "Two-dimensional motion with horizontal constant velocity and vertical constant acceleration due to gravity.",
-        "zh": "Two-dimensional motion with horizontal constant velocity and vertical constant acceleration due to gravity."
+        "zh": "水平方向速度恒定、竖直方向受重力产生恒定加速度的二维运动。"
       },
       "dependsOn": [
         "PHY-KIN-004",
@@ -2021,11 +2021,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Emphasize that projectile motion is not a new formula topic; it is x motion plus y motion sharing the same time.",
-        "zh": "Emphasize that projectile motion is not a new formula topic; it is x motion plus y motion sharing the same time."
+        "zh": "强调抛体运动不是新的公式专题；它是共享同一时间的 x 方向运动加 y 方向运动。"
       }
     },
     {
@@ -2036,7 +2036,7 @@
       },
       "shortDefinition": {
         "en": "Motion described from a chosen frame of reference, often using relative velocity.",
-        "zh": "Motion described from a chosen frame of reference, often using relative velocity."
+        "zh": "从所选参考系描述的运动，常使用相对速度。"
       },
       "dependsOn": [
         "PHY-KIN-003",
@@ -2051,11 +2051,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Always ask: relative to whom? This makes the frame change explicit before calculation.",
-        "zh": "Always ask: relative to whom? This makes the frame change explicit before calculation."
+        "zh": "始终先问：相对于谁？这样能在计算前明确参考系变化。"
       }
     },
     {
@@ -2066,7 +2066,7 @@
       },
       "shortDefinition": {
         "en": "The measured interval over which motion changes.",
-        "zh": "The measured interval over which motion changes."
+        "zh": "运动发生变化所经历的测量时间间隔。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -2085,7 +2085,7 @@
       },
       "teachingNote": {
         "en": "Point out that time is often the shared variable connecting horizontal and vertical projectile motion.",
-        "zh": "Point out that time is often the shared variable connecting horizontal and vertical projectile motion."
+        "zh": "指出时间常常是连接抛体水平和竖直运动的共同变量。"
       }
     },
     {
@@ -2109,11 +2109,11 @@
       },
       "category": {
         "en": "mathematical-tool",
-        "zh": "mathematical-tool"
+        "zh": "数学工具"
       },
       "teachingNote": {
         "en": "Use arrows consistently so students attach direction to quantities, not only size.",
-        "zh": "Use arrows consistently so students attach direction to quantities, not only size."
+        "zh": "持续使用箭头，让学生把方向而不只是大小附加到物理量上。"
       }
     },
     {
@@ -2124,7 +2124,7 @@
       },
       "shortDefinition": {
         "en": "Right-triangle relationships used to connect vector magnitude, angle, and components.",
-        "zh": "Right-triangle relationships used to connect vector magnitude, angle, and components."
+        "zh": "用于连接矢量大小、角度和分量的直角三角形关系。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -2136,11 +2136,11 @@
       },
       "category": {
         "en": "mathematical-tool",
-        "zh": "mathematical-tool"
+        "zh": "数学工具"
       },
       "teachingNote": {
         "en": "Have students identify where the angle is measured from before choosing sine or cosine.",
-        "zh": "Have students identify where the angle is measured from before choosing sine or cosine."
+        "zh": "让学生在选择正弦或余弦前先确认角度从哪里量起。"
       }
     },
     {
@@ -2151,7 +2151,7 @@
       },
       "shortDefinition": {
         "en": "The near-Earth vertical acceleration of approximately 9.8 m/s^2 downward.",
-        "zh": "The near-Earth vertical acceleration of approximately 9.8 m/s^2 downward."
+        "zh": "近地表约为 9.8 m/s^2、方向向下的竖直加速度。"
       },
       "dependsOn": [
         "PHY-KIN-004"
@@ -2165,11 +2165,11 @@
       },
       "category": {
         "en": "kinematics",
-        "zh": "kinematics"
+        "zh": "运动学"
       },
       "teachingNote": {
         "en": "Use sign conventions carefully: gravity is downward, so its sign depends on the chosen positive direction.",
-        "zh": "Use sign conventions carefully: gravity is downward, so its sign depends on the chosen positive direction."
+        "zh": "谨慎使用符号约定：重力方向向下，因此符号取决于所选正方向。"
       }
     },
     {
@@ -2180,7 +2180,7 @@
       },
       "shortDefinition": {
         "en": "Combining vectors by scale diagrams or by adding components.",
-        "zh": "Combining vectors by scale diagrams or by adding components."
+        "zh": "用比例图或分量相加来合成矢量。"
       },
       "dependsOn": [
         "PHY-KIN-003",
@@ -2196,11 +2196,11 @@
       },
       "category": {
         "en": "mathematical-tool",
-        "zh": "mathematical-tool"
+        "zh": "数学工具"
       },
       "teachingNote": {
         "en": "Use scale diagrams to visualize the result, then confirm with component addition.",
-        "zh": "Use scale diagrams to visualize the result, then confirm with component addition."
+        "zh": "用比例图可视化结果，再用分量相加确认。"
       }
     },
     {
@@ -2211,7 +2211,7 @@
       },
       "shortDefinition": {
         "en": "The observer or coordinate system from which motion is described.",
-        "zh": "The observer or coordinate system from which motion is described."
+        "zh": "描述运动所依据的观察者或坐标系。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -2223,11 +2223,11 @@
       },
       "category": {
         "en": "conceptual-tool",
-        "zh": "conceptual-tool"
+        "zh": "概念工具"
       },
       "teachingNote": {
         "en": "Use trains, rivers, and moving walkways to show that the same motion can be described differently by different observers.",
-        "zh": "Use trains, rivers, and moving walkways to show that the same motion can be described differently by different observers."
+        "zh": "用火车、河流和自动人行道说明同一运动可被不同观察者作不同描述。"
       }
     }
   ],
@@ -2241,7 +2241,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2252,7 +2252,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2263,7 +2263,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2274,7 +2274,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2285,7 +2285,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2296,7 +2296,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2307,7 +2307,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2318,7 +2318,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2329,7 +2329,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2340,7 +2340,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2351,7 +2351,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2362,7 +2362,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2373,7 +2373,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2384,7 +2384,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -2395,7 +2395,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       },
       {
@@ -2406,7 +2406,7 @@
         },
         "type": {
           "en": "support",
-          "zh": "support"
+          "zh": "支撑概念"
         }
       }
     ],

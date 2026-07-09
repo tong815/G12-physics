@@ -2,7 +2,7 @@
   "chapterId": "chapter-4",
   "chapterTitle": {
     "en": "Work and Energy",
-    "zh": "Work and Energy"
+    "zh": "功和能"
   },
   "sourceScope": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "en": "4.2 Kinetic Energy and the Work-Energy Theorem",
-      "zh": "4.2 Kinetic Energy and the Work-Energy Theorem"
+      "zh": "4.2 动能和功-能定理"
     },
     {
       "en": "4.3 Gravitational Potential Energy",
@@ -27,7 +27,7 @@
     },
     {
       "en": "4.6 Elastic Potential Energy and Simple Harmonic Motion",
-      "zh": "4.6 Elastic Potential Energy and Simple Harmonic Motion"
+      "zh": "4.6 弹性势能与简谐运动"
     },
     {
       "en": "4.7 Springs and Conservation of Energy",
@@ -40,77 +40,77 @@
   ],
   "bigQuestion": {
     "en": "How does energy help us analyze motion, systems, and technology?",
-    "zh": "How does energy help us analyze motion, systems, and technology?"
+    "zh": "能量如何帮助我们分析运动、系统和技术？"
   },
   "course": {
     "code": "SPH4U",
     "title": {
       "en": "Physics 12",
-      "zh": "Physics 12"
+      "zh": "12年级物理"
     },
     "unit": {
       "en": "Work, Energy, and Mechanical Systems",
-      "zh": "Work, Energy, and Mechanical Systems"
+      "zh": "功、能和机械系统"
     }
   },
   "teachingPhilosophy": [
     {
       "en": "Use work as energy transfer, not just a formula.",
-      "zh": "Use work as energy transfer, not just a formula."
+      "zh": "把功理解为能量转移，而不只是公式。"
     },
     {
       "en": "Make system boundaries explicit before conservation.",
-      "zh": "Make system boundaries explicit before conservation."
+      "zh": "使用能量守恒前先明确系统边界。"
     },
     {
       "en": "Use energy bar charts for kinetic, gravitational, and elastic forms.",
-      "zh": "Use energy bar charts for kinetic, gravitational, and elastic forms."
+      "zh": "用能量条形图表示动能、重力势能和弹性势能。"
     },
     {
       "en": "Connect power and energy to hydroelectricity, vehicles, and springs.",
-      "zh": "Connect power and energy to hydroelectricity, vehicles, and springs."
+      "zh": "把功率和能量与水力发电、车辆和弹簧联系起来。"
     }
   ],
   "knowledgeTree": [
     {
       "en": "Work",
-      "zh": "Work"
+      "zh": "功"
     },
     {
       "en": "Energy Transfer",
-      "zh": "Energy Transfer"
+      "zh": "能量转移"
     },
     {
       "en": "Kinetic Energy",
-      "zh": "Kinetic Energy"
+      "zh": "动能"
     },
     {
       "en": "Potential Energy",
-      "zh": "Potential Energy"
+      "zh": "势能"
     },
     {
       "en": "Conservation of Energy",
-      "zh": "Conservation of Energy"
+      "zh": "能量守恒"
     },
     {
       "en": "Power",
-      "zh": "Power"
+      "zh": "功率"
     },
     {
       "en": "Hookes Law",
-      "zh": "Hookes Law"
+      "zh": "胡克定律"
     },
     {
       "en": "Elastic Energy",
-      "zh": "Elastic Energy"
+      "zh": "弹性势能"
     },
     {
       "en": "Oscillation",
-      "zh": "Oscillation"
+      "zh": "振动"
     },
     {
       "en": "Damping",
-      "zh": "Damping"
+      "zh": "阻尼"
     }
   ],
   "keyConcepts": [
@@ -122,18 +122,18 @@
       },
       "shortDefinition": {
         "en": "Energy transfer calculated from the force component along displacement.",
-        "zh": "Energy transfer calculated from the force component along displacement."
+        "zh": "由沿位移方向的力分量计算出的能量转移。"
       }
     },
     {
       "id": "PHY-ENE-002",
       "title": {
         "en": "Joule",
-        "zh": "Joule"
+        "zh": "焦耳"
       },
       "shortDefinition": {
         "en": "The SI unit shared by work and energy.",
-        "zh": "The SI unit shared by work and energy."
+        "zh": "功和能共用的国际单位。"
       }
     },
     {
@@ -144,18 +144,18 @@
       },
       "shortDefinition": {
         "en": "The sign of work depends on the angle between force and displacement.",
-        "zh": "The sign of work depends on the angle between force and displacement."
+        "zh": "功的正负取决于力与位移之间的夹角。"
       }
     },
     {
       "id": "PHY-ENE-004",
       "title": {
         "en": "Kinetic Energy",
-        "zh": "Kinetic Energy"
+        "zh": "动能"
       },
       "shortDefinition": {
         "en": "Energy due to motion, proportional to mass and speed squared.",
-        "zh": "Energy due to motion, proportional to mass and speed squared."
+        "zh": "由运动产生的能量，与质量和速率平方成正比。"
       }
     },
     {
@@ -166,40 +166,40 @@
       },
       "shortDefinition": {
         "en": "The net work done on an object equals its change in kinetic energy.",
-        "zh": "The net work done on an object equals its change in kinetic energy."
+        "zh": "物体所受净功等于其动能变化。"
       }
     },
     {
       "id": "PHY-ENE-006",
       "title": {
         "en": "Gravitational Potential Energy",
-        "zh": "Gravitational Potential Energy"
+        "zh": "重力势能"
       },
       "shortDefinition": {
         "en": "Stored energy associated with height in the Earth-object system.",
-        "zh": "Stored energy associated with height in the Earth-object system."
+        "zh": "地球-物体系统中与高度有关的储存能量。"
       }
     },
     {
       "id": "PHY-ENE-007",
       "title": {
         "en": "Power",
-        "zh": "Power"
+        "zh": "功率"
       },
       "shortDefinition": {
         "en": "Rate of doing work or transferring energy.",
-        "zh": "Rate of doing work or transferring energy."
+        "zh": "做功或转移能量的快慢。"
       }
     },
     {
       "id": "PHY-ENE-008",
       "title": {
         "en": "Conservation of Energy",
-        "zh": "Conservation of Energy"
+        "zh": "能量守恒"
       },
       "shortDefinition": {
         "en": "Energy changes form but is not created or destroyed.",
-        "zh": "Energy changes form but is not created or destroyed."
+        "zh": "能量会改变形式，但不会凭空产生或消失。"
       }
     },
     {
@@ -210,7 +210,7 @@
       },
       "shortDefinition": {
         "en": "The sum of kinetic and potential energies in a mechanical system.",
-        "zh": "The sum of kinetic and potential energies in a mechanical system."
+        "zh": "机械系统中动能和势能的总和。"
       }
     },
     {
@@ -221,18 +221,18 @@
       },
       "shortDefinition": {
         "en": "System boundaries determine whether energy is conserved within the chosen system.",
-        "zh": "System boundaries determine whether energy is conserved within the chosen system."
+        "zh": "系统边界决定所选系统内的能量是否守恒。"
       }
     },
     {
       "id": "PHY-ENE-011",
       "title": {
         "en": "Hookes Law",
-        "zh": "Hookes Law"
+        "zh": "胡克定律"
       },
       "shortDefinition": {
         "en": "Ideal spring force is proportional to displacement and opposite its direction.",
-        "zh": "Ideal spring force is proportional to displacement and opposite its direction."
+        "zh": "理想弹簧力与位移成正比，方向与位移相反。"
       }
     },
     {
@@ -243,7 +243,7 @@
       },
       "shortDefinition": {
         "en": "A stiffness value k measured in N/m.",
-        "zh": "A stiffness value k measured in N/m."
+        "zh": "用 N/m 表示的弹簧劲度系数 k。"
       }
     },
     {
@@ -254,18 +254,18 @@
       },
       "shortDefinition": {
         "en": "Energy stored in a stretched or compressed elastic object.",
-        "zh": "Energy stored in a stretched or compressed elastic object."
+        "zh": "弹性物体被拉伸或压缩时储存的能量。"
       }
     },
     {
       "id": "PHY-ENE-014",
       "title": {
         "en": "Springs and Conservation of Energy",
-        "zh": "Springs and Conservation of Energy"
+        "zh": "弹簧与能量守恒"
       },
       "shortDefinition": {
         "en": "Mechanical energy can transform among kinetic, gravitational, and elastic forms.",
-        "zh": "Mechanical energy can transform among kinetic, gravitational, and elastic forms."
+        "zh": "机械能可以在动能、重力势能和弹性势能之间转化。"
       }
     },
     {
@@ -276,7 +276,7 @@
       },
       "shortDefinition": {
         "en": "Oscillation from a restoring force, with damping when energy is dissipated.",
-        "zh": "Oscillation from a restoring force, with damping when energy is dissipated."
+        "zh": "由回复力产生的振动；当能量耗散时会出现阻尼。"
       }
     }
   ],
@@ -284,51 +284,51 @@
     {
       "term": {
         "en": "Work",
-        "zh": "Work"
+        "zh": "功"
       },
       "meaning": {
         "en": "Energy transferred by a force acting through a displacement.",
-        "zh": "Energy transferred by a force acting through a displacement."
+        "zh": "力在位移过程中转移的能量。"
       }
     },
     {
       "term": {
         "en": "Joule",
-        "zh": "Joule"
+        "zh": "焦耳"
       },
       "meaning": {
         "en": "The SI unit of work and energy; 1 J = 1 N m.",
-        "zh": "The SI unit of work and energy; 1 J = 1 N m."
+        "zh": "功和能的国际单位；1 J = 1 N m。"
       }
     },
     {
       "term": {
         "en": "Positive work",
-        "zh": "Positive work"
+        "zh": "正功"
       },
       "meaning": {
         "en": "Work that increases energy when force has a component with displacement.",
-        "zh": "Work that increases energy when force has a component with displacement."
+        "zh": "当力在位移方向上有分量并使能量增加时所做的功。"
       }
     },
     {
       "term": {
         "en": "Negative work",
-        "zh": "Negative work"
+        "zh": "负功"
       },
       "meaning": {
         "en": "Work that removes energy when force has a component opposite displacement.",
-        "zh": "Work that removes energy when force has a component opposite displacement."
+        "zh": "当力在位移反方向上有分量并使能量减少时所做的功。"
       }
     },
     {
       "term": {
         "en": "Zero work",
-        "zh": "Zero work"
+        "zh": "零功"
       },
       "meaning": {
         "en": "Work equal to zero when there is no displacement or no force component along displacement.",
-        "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+        "zh": "没有位移，或力在位移方向没有分量时，功为零。"
       }
     },
     {
@@ -338,7 +338,7 @@
       },
       "meaning": {
         "en": "Energy an object has because of motion.",
-        "zh": "Energy an object has because of motion."
+        "zh": "物体由于运动而具有的能量。"
       }
     },
     {
@@ -348,7 +348,7 @@
       },
       "meaning": {
         "en": "The net work done on an object equals its change in kinetic energy.",
-        "zh": "The net work done on an object equals its change in kinetic energy."
+        "zh": "物体所受净功等于其动能变化。"
       }
     },
     {
@@ -358,7 +358,7 @@
       },
       "meaning": {
         "en": "Stored energy that can be converted into another form.",
-        "zh": "Stored energy that can be converted into another form."
+        "zh": "可以转化为其他形式的储存能量。"
       }
     },
     {
@@ -368,7 +368,7 @@
       },
       "meaning": {
         "en": "Energy associated with height in a gravitational field near Earth.",
-        "zh": "Energy associated with height in a gravitational field near Earth."
+        "zh": "近地重力场中与高度有关的能量。"
       }
     },
     {
@@ -378,7 +378,7 @@
       },
       "meaning": {
         "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
-        "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+        "zh": "动能、重力势能和弹性势能的总和。"
       }
     },
     {
@@ -388,37 +388,37 @@
       },
       "meaning": {
         "en": "A system with no energy transfer across its boundary.",
-        "zh": "A system with no energy transfer across its boundary."
+        "zh": "边界没有能量交换的系统。"
       }
     },
     {
       "term": {
         "en": "Open system",
-        "zh": "Open system"
+        "zh": "开放系统"
       },
       "meaning": {
         "en": "A system that exchanges energy with its surroundings.",
-        "zh": "A system that exchanges energy with its surroundings."
+        "zh": "会与周围环境交换能量的系统。"
       }
     },
     {
       "term": {
         "en": "Power",
-        "zh": "Power"
+        "zh": "功率"
       },
       "meaning": {
         "en": "The rate at which work is done or energy is transferred.",
-        "zh": "The rate at which work is done or energy is transferred."
+        "zh": "做功或能量转移的速率。"
       }
     },
     {
       "term": {
         "en": "Hookes law",
-        "zh": "Hookes law"
+        "zh": "胡克定律"
       },
       "meaning": {
         "en": "The spring force is proportional to displacement and opposite in direction.",
-        "zh": "The spring force is proportional to displacement and opposite in direction."
+        "zh": "弹簧力与位移成正比，方向相反。"
       }
     },
     {
@@ -438,7 +438,7 @@
       },
       "meaning": {
         "en": "Energy stored when an elastic object is stretched or compressed.",
-        "zh": "Energy stored when an elastic object is stretched or compressed."
+        "zh": "弹性物体被拉伸或压缩时储存的能量。"
       }
     },
     {
@@ -448,7 +448,7 @@
       },
       "meaning": {
         "en": "Repeating motion caused by a restoring force proportional to displacement.",
-        "zh": "Repeating motion caused by a restoring force proportional to displacement."
+        "zh": "由与位移成正比的回复力引起的周期性往复运动。"
       }
     },
     {
@@ -458,7 +458,7 @@
       },
       "meaning": {
         "en": "Oscillation that loses mechanical energy over time.",
-        "zh": "Oscillation that loses mechanical energy over time."
+        "zh": "机械能随时间减少的振动。"
       }
     }
   ],
@@ -467,16 +467,16 @@
       "id": "4.1",
       "title": {
         "en": "Work Done by a Constant Force",
-        "zh": "Work Done by a Constant Force"
+        "zh": "恒力做功"
       },
       "summary": {
         "en": "Students define work as energy transfer by a force through displacement and classify positive, negative, and zero work.",
-        "zh": "Students define work as energy transfer by a force through displacement and classify positive, negative, and zero work."
+        "zh": "学生把功定义为力通过位移转移的能量，并区分正功、负功和零功。"
       },
       "coreIdeas": [
         {
           "en": "work",
-          "zh": "work"
+          "zh": "功"
         },
         {
           "en": "force component",
@@ -488,19 +488,19 @@
         },
         {
           "en": "joule",
-          "zh": "joule"
+          "zh": "焦耳"
         },
         {
           "en": "positive work",
-          "zh": "positive work"
+          "zh": "正功"
         },
         {
           "en": "negative work",
-          "zh": "negative work"
+          "zh": "负功"
         },
         {
           "en": "zero work",
-          "zh": "zero work"
+          "zh": "零功"
         }
       ],
       "conceptIds": [
@@ -520,7 +520,7 @@
       "keyConcepts": [
         {
           "en": "work",
-          "zh": "work"
+          "zh": "功"
         },
         {
           "en": "force component",
@@ -532,70 +532,70 @@
         },
         {
           "en": "joule",
-          "zh": "joule"
+          "zh": "焦耳"
         },
         {
           "en": "positive work",
-          "zh": "positive work"
+          "zh": "正功"
         },
         {
           "en": "negative work",
-          "zh": "negative work"
+          "zh": "负功"
         },
         {
           "en": "zero work",
-          "zh": "zero work"
+          "zh": "零功"
         }
       ],
       "vocabulary": [
         {
           "term": {
             "en": "Work",
-            "zh": "Work"
+            "zh": "功"
           },
           "meaning": {
             "en": "Energy transferred by a force acting through a displacement.",
-            "zh": "Energy transferred by a force acting through a displacement."
+            "zh": "力在位移过程中转移的能量。"
           }
         },
         {
           "term": {
             "en": "Joule",
-            "zh": "Joule"
+            "zh": "焦耳"
           },
           "meaning": {
             "en": "The SI unit of work and energy; 1 J = 1 N m.",
-            "zh": "The SI unit of work and energy; 1 J = 1 N m."
+            "zh": "功和能的国际单位；1 J = 1 N m。"
           }
         },
         {
           "term": {
             "en": "Positive work",
-            "zh": "Positive work"
+            "zh": "正功"
           },
           "meaning": {
             "en": "Work that increases energy when force has a component with displacement.",
-            "zh": "Work that increases energy when force has a component with displacement."
+            "zh": "当力在位移方向上有分量并使能量增加时所做的功。"
           }
         },
         {
           "term": {
             "en": "Negative work",
-            "zh": "Negative work"
+            "zh": "负功"
           },
           "meaning": {
             "en": "Work that removes energy when force has a component opposite displacement.",
-            "zh": "Work that removes energy when force has a component opposite displacement."
+            "zh": "当力在位移反方向上有分量并使能量减少时所做的功。"
           }
         },
         {
           "term": {
             "en": "Zero work",
-            "zh": "Zero work"
+            "zh": "零功"
           },
           "meaning": {
             "en": "Work equal to zero when there is no displacement or no force component along displacement.",
-            "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+            "zh": "没有位移，或力在位移方向没有分量时，功为零。"
           }
         }
       ],
@@ -608,18 +608,18 @@
           },
           "whenToUse": {
             "en": "Use when force and displacement are at an angle.",
-            "zh": "Use when force and displacement are at an angle."
+            "zh": "当力和位移成一定角度时使用。"
           },
           "use": {
             "en": "Use when force and displacement are at an angle.",
-            "zh": "Use when force and displacement are at an angle."
+            "zh": "当力和位移成一定角度时使用。"
           }
         },
         {
           "formula": "1 J = 1 N m",
           "meaning": {
             "en": "Unit relationship for work and energy.",
-            "zh": "Unit relationship for work and energy."
+            "zh": "功和能的单位关系。"
           },
           "whenToUse": {
             "en": "Use to check units.",
@@ -634,15 +634,15 @@
       "conceptualExplanations": [
         {
           "en": "Only the component of force parallel to displacement does work.",
-          "zh": "Only the component of force parallel to displacement does work."
+          "zh": "只有平行于位移方向的力分量做功。"
         },
         {
           "en": "Work is a scalar, but it can be positive, negative, or zero.",
-          "zh": "Work is a scalar, but it can be positive, negative, or zero."
+          "zh": "功是标量，但可以为正、负或零。"
         },
         {
           "en": "A force perpendicular to motion does zero work.",
-          "zh": "A force perpendicular to motion does zero work."
+          "zh": "垂直于运动方向的力做功为零。"
         }
       ],
       "commonMisconceptions": [
@@ -653,7 +653,7 @@
           },
           "correction": {
             "en": "Physics work requires force and displacement with a parallel component.",
-            "zh": "Physics work requires force and displacement with a parallel component."
+            "zh": "物理中的功需要力、位移以及沿位移方向的力分量。"
           }
         },
         {
@@ -663,7 +663,7 @@
           },
           "correction": {
             "en": "Use cos theta to keep only the parallel component.",
-            "zh": "Use cos theta to keep only the parallel component."
+            "zh": "用 cos theta 取出平行分量。"
           }
         },
         {
@@ -681,7 +681,7 @@
         {
           "problem": {
             "en": "A student pushes a mower with 48 N over 7.5 m at 32 degrees. Find the work.",
-            "zh": "A student pushes a mower with 48 N over 7.5 m at 32 degrees. Find the work."
+            "zh": "学生用 48 N 的力以 32 度角推动割草机前进 7.5 m，求所做的功。"
           },
           "solutionStrategy": {
             "en": "Use W = Fd cos theta.",
@@ -696,15 +696,15 @@
       "practiceQuestions": [
         {
           "en": "Find work by a 20 N force over 3.0 m when theta = 0 degrees.",
-          "zh": "Find work by a 20 N force over 3.0 m when theta = 0 degrees."
+          "zh": "当 theta = 0 度时，20 N 的力作用 3.0 m，求做功。"
         },
         {
           "en": "A person carries a 30 N bag horizontally for 5.0 m. What work does the upward hand force do?",
-          "zh": "A person carries a 30 N bag horizontally for 5.0 m. What work does the upward hand force do?"
+          "zh": "一个人水平搬运重 30 N 的包 5.0 m，手向上的支持力做了多少功？"
         },
         {
           "en": "Describe a case where friction does negative work.",
-          "zh": "Describe a case where friction does negative work."
+          "zh": "描述一个摩擦力做负功的情境。"
         }
       ]
     },
@@ -712,11 +712,11 @@
       "id": "4.2",
       "title": {
         "en": "Kinetic Energy and the Work-Energy Theorem",
-        "zh": "Kinetic Energy and the Work-Energy Theorem"
+        "zh": "动能和功-能定理"
       },
       "summary": {
         "en": "Students calculate kinetic energy and use net work to predict changes in speed.",
-        "zh": "Students calculate kinetic energy and use net work to predict changes in speed."
+        "zh": "学生计算动能，并用净功预测速率变化。"
       },
       "coreIdeas": [
         {
@@ -725,11 +725,11 @@
         },
         {
           "en": "speed squared",
-          "zh": "speed squared"
+          "zh": "速率的平方"
         },
         {
           "en": "net work",
-          "zh": "net work"
+          "zh": "净功"
         },
         {
           "en": "work-energy theorem",
@@ -757,11 +757,11 @@
         },
         {
           "en": "speed squared",
-          "zh": "speed squared"
+          "zh": "速率的平方"
         },
         {
           "en": "net work",
-          "zh": "net work"
+          "zh": "净功"
         },
         {
           "en": "work-energy theorem",
@@ -780,7 +780,7 @@
           },
           "meaning": {
             "en": "Energy an object has because of motion.",
-            "zh": "Energy an object has because of motion."
+            "zh": "物体由于运动而具有的能量。"
           }
         },
         {
@@ -790,7 +790,7 @@
           },
           "meaning": {
             "en": "The net work done on an object equals its change in kinetic energy.",
-            "zh": "The net work done on an object equals its change in kinetic energy."
+            "zh": "物体所受净功等于其动能变化。"
           }
         },
         {
@@ -800,7 +800,7 @@
           },
           "meaning": {
             "en": "Stored energy that can be converted into another form.",
-            "zh": "Stored energy that can be converted into another form."
+            "zh": "可以转化为其他形式的储存能量。"
           }
         }
       ],
@@ -854,32 +854,32 @@
       "conceptualExplanations": [
         {
           "en": "Kinetic energy depends on speed, not direction.",
-          "zh": "Kinetic energy depends on speed, not direction."
+          "zh": "动能取决于速率，而不是方向。"
         },
         {
           "en": "Doubling speed quadruples kinetic energy.",
-          "zh": "Doubling speed quadruples kinetic energy."
+          "zh": "速率加倍，动能变为四倍。"
         },
         {
           "en": "Work-energy can be easier than kinematics when forces and distances are known.",
-          "zh": "Work-energy can be easier than kinematics when forces and distances are known."
+          "zh": "当已知力和距离时，功-能方法可能比运动学更简洁。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Using velocity sign to make kinetic energy negative.",
-            "zh": "Using velocity sign to make kinetic energy negative."
+            "zh": "误用速度符号使动能变成负值。"
           },
           "correction": {
             "en": "Kinetic energy uses speed squared and is never negative.",
-            "zh": "Kinetic energy uses speed squared and is never negative."
+            "zh": "动能使用速率平方，因此不会为负。"
           }
         },
         {
           "mistake": {
             "en": "Using one force instead of net work.",
-            "zh": "Using one force instead of net work."
+            "zh": "误用某一个力的功代替净功。"
           },
           "correction": {
             "en": "Add work from all forces.",
@@ -901,7 +901,7 @@
         {
           "problem": {
             "en": "A 1.50e3 kg car travels at 23.6 m/s. Find kinetic energy.",
-            "zh": "A 1.50e3 kg car travels at 23.6 m/s. Find kinetic energy."
+            "zh": "一辆 1.50e3 kg 的汽车以 23.6 m/s 行驶，求动能。"
           },
           "solutionStrategy": {
             "en": "Use E_k = 1/2mv^2.",
@@ -916,15 +916,15 @@
       "practiceQuestions": [
         {
           "en": "By what factor does kinetic energy change if speed triples?",
-          "zh": "By what factor does kinetic energy change if speed triples?"
+          "zh": "如果速率变为三倍，动能变为原来的多少倍？"
         },
         {
           "en": "A 0.060 kg tennis ball travels at 35 m/s. Find E_k.",
-          "zh": "A 0.060 kg tennis ball travels at 35 m/s. Find E_k."
+          "zh": "一个 0.060 kg 的网球以 35 m/s 运动，求 E_k。"
         },
         {
           "en": "A net work of 500 J is done on a 10 kg object initially at rest. Find final speed.",
-          "zh": "A net work of 500 J is done on a 10 kg object initially at rest. Find final speed."
+          "zh": "对一个初始静止、质量 10 kg 的物体做净功 500 J，求末速率。"
         }
       ]
     },
@@ -932,11 +932,11 @@
       "id": "4.3",
       "title": {
         "en": "Gravitational Potential Energy",
-        "zh": "Gravitational Potential Energy"
+        "zh": "重力势能"
       },
       "summary": {
         "en": "Students model gravitational potential energy as energy of the Earth-object system that depends on reference height.",
-        "zh": "Students model gravitational potential energy as energy of the Earth-object system that depends on reference height."
+        "zh": "学生把重力势能建模为地球-物体系统中取决于参考高度的能量。"
       },
       "coreIdeas": [
         {
@@ -957,7 +957,7 @@
         },
         {
           "en": "height change",
-          "zh": "height change"
+          "zh": "高度变化"
         }
       ],
       "conceptIds": [
@@ -989,7 +989,7 @@
         },
         {
           "en": "height change",
-          "zh": "height change"
+          "zh": "高度变化"
         }
       ],
       "vocabulary": [
@@ -1000,7 +1000,7 @@
           },
           "meaning": {
             "en": "Energy associated with height in a gravitational field near Earth.",
-            "zh": "Energy associated with height in a gravitational field near Earth."
+            "zh": "近地重力场中与高度有关的能量。"
           }
         },
         {
@@ -1010,7 +1010,7 @@
           },
           "meaning": {
             "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
-            "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+            "zh": "动能、重力势能和弹性势能的总和。"
           }
         },
         {
@@ -1020,7 +1020,7 @@
           },
           "meaning": {
             "en": "A system with no energy transfer across its boundary.",
-            "zh": "A system with no energy transfer across its boundary."
+            "zh": "边界没有能量交换的系统。"
           }
         }
       ],
@@ -1029,7 +1029,7 @@
           "formula": "Delta E_g = m g Delta y",
           "meaning": {
             "en": "Change in gravitational potential energy.",
-            "zh": "Change in gravitational potential energy."
+            "zh": "重力势能的变化。"
           },
           "whenToUse": {
             "en": "Use for near-Earth height changes.",
@@ -1044,15 +1044,15 @@
           "formula": "E_g = m g h",
           "meaning": {
             "en": "Gravitational potential energy relative to a chosen zero level.",
-            "zh": "Gravitational potential energy relative to a chosen zero level."
+            "zh": "相对于所选零势能面的重力势能。"
           },
           "whenToUse": {
             "en": "Use after choosing a reference height.",
-            "zh": "Use after choosing a reference height."
+            "zh": "选择参考高度后使用。"
           },
           "use": {
             "en": "Use after choosing a reference height.",
-            "zh": "Use after choosing a reference height."
+            "zh": "选择参考高度后使用。"
           }
         },
         {
@@ -1063,26 +1063,26 @@
           },
           "whenToUse": {
             "en": "Use when tracking motion and height.",
-            "zh": "Use when tracking motion and height."
+            "zh": "跟踪运动和高度时使用。"
           },
           "use": {
             "en": "Use when tracking motion and height.",
-            "zh": "Use when tracking motion and height."
+            "zh": "跟踪运动和高度时使用。"
           }
         }
       ],
       "conceptualExplanations": [
         {
           "en": "Gravitational potential energy belongs to the Earth-object system.",
-          "zh": "Gravitational potential energy belongs to the Earth-object system."
+          "zh": "重力势能属于地球-物体系统。"
         },
         {
           "en": "Only changes in height matter; the path taken does not change Delta E_g.",
-          "zh": "Only changes in height matter; the path taken does not change Delta E_g."
+          "zh": "只有高度变化重要；路径不会改变 Delta E_g。"
         },
         {
           "en": "The zero level is a choice, but energy changes must be consistent.",
-          "zh": "The zero level is a choice, but energy changes must be consistent."
+          "zh": "零势能面可以选择，但能量变化必须保持一致。"
         }
       ],
       "commonMisconceptions": [
@@ -1099,11 +1099,11 @@
         {
           "mistake": {
             "en": "Horizontal distance matters for E_g.",
-            "zh": "Horizontal distance matters for E_g."
+            "zh": "误以为水平距离会影响 E_g。"
           },
           "correction": {
             "en": "Near Earth, E_g depends on vertical height.",
-            "zh": "Near Earth, E_g depends on vertical height."
+            "zh": "近地表时，E_g 取决于竖直高度。"
           }
         },
         {
@@ -1113,7 +1113,7 @@
           },
           "correction": {
             "en": "Moving upward increases E_g; downward decreases it.",
-            "zh": "Moving upward increases E_g; downward decreases it."
+            "zh": "向上运动会增加 E_g；向下运动会减少 E_g。"
           }
         }
       ],
@@ -1121,7 +1121,7 @@
         {
           "problem": {
             "en": "A 12 kg box is lifted 1.4 m. Find the increase in gravitational potential energy.",
-            "zh": "A 12 kg box is lifted 1.4 m. Find the increase in gravitational potential energy."
+            "zh": "一个 12 kg 的箱子被提升 1.4 m，求重力势能的增加量。"
           },
           "solutionStrategy": {
             "en": "Use Delta E_g = mg Delta y.",
@@ -1140,11 +1140,11 @@
         },
         {
           "en": "What is E_g for a 0.50 kg ball on a 1.2 m table if the ground is zero?",
-          "zh": "What is E_g for a 0.50 kg ball on a 1.2 m table if the ground is zero?"
+          "zh": "若地面为零势能面，0.50 kg 的球在 1.2 m 高桌面上的 E_g 是多少？"
         },
         {
           "en": "Explain why two different zero levels can both be valid.",
-          "zh": "Explain why two different zero levels can both be valid."
+          "zh": "解释为什么两个不同的零势能面都可以成立。"
         }
       ]
     },
@@ -1152,11 +1152,11 @@
       "id": "4.4",
       "title": {
         "en": "Explore an Issue in Energy Generation",
-        "zh": "Explore an Issue in Energy Generation"
+        "zh": "探究能源生产议题"
       },
       "summary": {
         "en": "Students connect gravitational potential energy to hydroelectric generation and evaluate benefits, limitations, and community tradeoffs.",
-        "zh": "Students connect gravitational potential energy to hydroelectric generation and evaluate benefits, limitations, and community tradeoffs."
+        "zh": "学生把重力势能与水力发电联系起来，并评价其优势、限制和社区层面的权衡。"
       },
       "coreIdeas": [
         {
@@ -1224,13 +1224,13 @@
           },
           "meaning": {
             "en": "Electricity generated using moving water.",
-            "zh": "Electricity generated using moving water."
+            "zh": "利用流动水产生的电能。"
           }
         },
         {
           "term": {
             "en": "Reservoir",
-            "zh": "Reservoir"
+            "zh": "水库"
           },
           "meaning": {
             "en": "Stored water at height.",
@@ -1240,11 +1240,11 @@
         {
           "term": {
             "en": "Turbine",
-            "zh": "Turbine"
+            "zh": "涡轮机"
           },
           "meaning": {
             "en": "A rotating device driven by moving water.",
-            "zh": "A rotating device driven by moving water."
+            "zh": "由流动水驱动的旋转装置。"
           }
         },
         {
@@ -1254,17 +1254,17 @@
           },
           "meaning": {
             "en": "A change to ecosystems, land use, or communities.",
-            "zh": "A change to ecosystems, land use, or communities."
+            "zh": "对生态系统、土地使用或社区造成的改变。"
           }
         },
         {
           "term": {
             "en": "Stakeholder",
-            "zh": "Stakeholder"
+            "zh": "利益相关者"
           },
           "meaning": {
             "en": "A person or group affected by a decision.",
-            "zh": "A person or group affected by a decision."
+            "zh": "受某项决策影响的个人或群体。"
           }
         }
       ],
@@ -1273,7 +1273,7 @@
           "formula": "Delta E_g = m g Delta y",
           "meaning": {
             "en": "Available gravitational energy from falling water.",
-            "zh": "Available gravitational energy from falling water."
+            "zh": "下落水体可提供的重力势能。"
           },
           "whenToUse": {
             "en": "Use for water height changes.",
@@ -1303,7 +1303,7 @@
       "conceptualExplanations": [
         {
           "en": "Water stored at height can transform gravitational potential energy into kinetic and electrical energy.",
-          "zh": "Water stored at height can transform gravitational potential energy into kinetic and electrical energy."
+          "zh": "储存在高处的水可以把重力势能转化为动能和电能。"
         },
         {
           "en": "Renewable does not mean impact-free.",
@@ -1311,7 +1311,7 @@
         },
         {
           "en": "A strong issue response uses physics plus social, economic, and environmental evidence.",
-          "zh": "A strong issue response uses physics plus social, economic, and environmental evidence."
+          "zh": "有力的议题回应会结合物理、社会、经济和环境证据。"
         }
       ],
       "commonMisconceptions": [
@@ -1332,7 +1332,7 @@
           },
           "correction": {
             "en": "Generated energy must be transmitted to users.",
-            "zh": "Generated energy must be transmitted to users."
+            "zh": "产生的电能必须输送给用户。"
           }
         },
         {
@@ -1350,30 +1350,30 @@
         {
           "problem": {
             "en": "A community considers a hydro project. Name two physics advantages and two concerns.",
-            "zh": "A community considers a hydro project. Name two physics advantages and two concerns."
+            "zh": "某社区正在考虑水电项目。说出两个物理优势和两个顾虑。"
           },
           "solutionStrategy": {
             "en": "Connect falling water energy to reliable electricity, then identify ecological or social costs.",
-            "zh": "Connect falling water energy to reliable electricity, then identify ecological or social costs."
+            "zh": "把下落水体的能量与可靠供电联系起来，再指出生态或社会成本。"
           },
           "answer": {
             "en": "Renewable stored-water energy and high output; concerns include habitat disruption and land use.",
-            "zh": "Renewable stored-water energy and high output; concerns include habitat disruption and land use."
+            "zh": "优势包括可再生的蓄水能量和较高输出；顾虑包括栖息地破坏和土地使用。"
           }
         }
       ],
       "practiceQuestions": [
         {
           "en": "Explain energy transformations in a hydroelectric dam.",
-          "zh": "Explain energy transformations in a hydroelectric dam."
+          "zh": "解释水电站大坝中的能量转化。"
         },
         {
           "en": "What data would you request before voting on a hydro project?",
-          "zh": "What data would you request before voting on a hydro project?"
+          "zh": "在投票决定水电项目前，你会要求哪些数据？"
         },
         {
           "en": "Compare dam hydro with run-of-the-river generation.",
-          "zh": "Compare dam hydro with run-of-the-river generation."
+          "zh": "比较大坝式水电和径流式水电。"
         }
       ]
     },
@@ -1381,11 +1381,11 @@
       "id": "4.5",
       "title": {
         "en": "The Law of Conservation of Energy",
-        "zh": "The Law of Conservation of Energy"
+        "zh": "能量守恒定律"
       },
       "summary": {
         "en": "Students use conservation of energy to track transformations and distinguish isolated from open systems, including power.",
-        "zh": "Students use conservation of energy to track transformations and distinguish isolated from open systems, including power."
+        "zh": "学生用能量守恒跟踪能量转化，并区分孤立系统和开放系统，同时理解功率。"
       },
       "coreIdeas": [
         {
@@ -1402,7 +1402,7 @@
         },
         {
           "en": "open system",
-          "zh": "open system"
+          "zh": "开放系统"
         },
         {
           "en": "power",
@@ -1442,7 +1442,7 @@
         },
         {
           "en": "open system",
-          "zh": "open system"
+          "zh": "开放系统"
         },
         {
           "en": "power",
@@ -1457,27 +1457,27 @@
           },
           "meaning": {
             "en": "A system with no energy transfer across its boundary.",
-            "zh": "A system with no energy transfer across its boundary."
+            "zh": "边界没有能量交换的系统。"
           }
         },
         {
           "term": {
             "en": "Open system",
-            "zh": "Open system"
+            "zh": "开放系统"
           },
           "meaning": {
             "en": "A system that exchanges energy with its surroundings.",
-            "zh": "A system that exchanges energy with its surroundings."
+            "zh": "会与周围环境交换能量的系统。"
           }
         },
         {
           "term": {
             "en": "Power",
-            "zh": "Power"
+            "zh": "功率"
           },
           "meaning": {
             "en": "The rate at which work is done or energy is transferred.",
-            "zh": "The rate at which work is done or energy is transferred."
+            "zh": "做功或能量转移的速率。"
           }
         }
       ],
@@ -1486,7 +1486,7 @@
           "formula": "E_i = E_f",
           "meaning": {
             "en": "Mechanical energy conservation in an ideal isolated system.",
-            "zh": "Mechanical energy conservation in an ideal isolated system."
+            "zh": "理想孤立系统中的机械能守恒。"
           },
           "whenToUse": {
             "en": "Use when losses are negligible.",
@@ -1505,11 +1505,11 @@
           },
           "whenToUse": {
             "en": "Use for falling, sliding, or coaster problems.",
-            "zh": "Use for falling, sliding, or coaster problems."
+            "zh": "用于下落、滑动或过山车问题。"
           },
           "use": {
             "en": "Use for falling, sliding, or coaster problems.",
-            "zh": "Use for falling, sliding, or coaster problems."
+            "zh": "用于下落、滑动或过山车问题。"
           }
         },
         {
@@ -1546,15 +1546,15 @@
       "conceptualExplanations": [
         {
           "en": "Energy changes form or moves between system and surroundings.",
-          "zh": "Energy changes form or moves between system and surroundings."
+          "zh": "能量会改变形式，或在系统与环境之间转移。"
         },
         {
           "en": "Mechanical energy can remain constant when dissipative effects are negligible.",
-          "zh": "Mechanical energy can remain constant when dissipative effects are negligible."
+          "zh": "当耗散效应可忽略时，机械能可以保持不变。"
         },
         {
           "en": "An open system may gain or lose energy through work, heat, sound, or other transfers.",
-          "zh": "An open system may gain or lose energy through work, heat, sound, or other transfers."
+          "zh": "开放系统可能通过做功、热、声音或其他方式获得或失去能量。"
         },
         {
           "en": "Power tells how fast energy is transferred.",
@@ -1569,7 +1569,7 @@
           },
           "correction": {
             "en": "Mechanical energy transforms into thermal energy and sound.",
-            "zh": "Mechanical energy transforms into thermal energy and sound."
+            "zh": "机械能会转化为热能和声音。"
           }
         },
         {
@@ -1597,7 +1597,7 @@
         {
           "problem": {
             "en": "A 2.0 kg object falls from rest through 3.0 m. Find speed before impact.",
-            "zh": "A 2.0 kg object falls from rest through 3.0 m. Find speed before impact."
+            "zh": "一个 2.0 kg 的物体从静止下落 3.0 m，求撞击前速率。"
           },
           "solutionStrategy": {
             "en": "Set mgh = 1/2mv^2.",
@@ -1612,15 +1612,15 @@
       "practiceQuestions": [
         {
           "en": "A coaster starts from rest at 40 m. Find speed at 15 m ignoring friction.",
-          "zh": "A coaster starts from rest at 40 m. Find speed at 15 m ignoring friction."
+          "zh": "过山车从 40 m 高处由静止开始运动，忽略摩擦，求其在 15 m 高处的速率。"
         },
         {
           "en": "Give one example of an open system and identify energy entering or leaving.",
-          "zh": "Give one example of an open system and identify energy entering or leaving."
+          "zh": "举一个开放系统的例子，并指出进入或离开的能量。"
         },
         {
           "en": "A motor does 6000 J in 12 s. Find average power.",
-          "zh": "A motor does 6000 J in 12 s. Find average power."
+          "zh": "电动机在 12 s 内做功 6000 J，求平均功率。"
         }
       ]
     },
@@ -1628,16 +1628,16 @@
       "id": "4.6",
       "title": {
         "en": "Elastic Potential Energy and Simple Harmonic Motion",
-        "zh": "Elastic Potential Energy and Simple Harmonic Motion"
+        "zh": "弹性势能与简谐运动"
       },
       "summary": {
         "en": "Students model springs with Hookes law, calculate elastic potential energy, and connect restoring force to simple harmonic motion.",
-        "zh": "Students model springs with Hookes law, calculate elastic potential energy, and connect restoring force to simple harmonic motion."
+        "zh": "学生用胡克定律建立弹簧模型，计算弹性势能，并把回复力与简谐运动联系起来。"
       },
       "coreIdeas": [
         {
           "en": "Hookes law",
-          "zh": "Hookes law"
+          "zh": "胡克定律"
         },
         {
           "en": "spring constant",
@@ -1677,7 +1677,7 @@
       "keyConcepts": [
         {
           "en": "Hookes law",
-          "zh": "Hookes law"
+          "zh": "胡克定律"
         },
         {
           "en": "spring constant",
@@ -1700,11 +1700,11 @@
         {
           "term": {
             "en": "Hookes law",
-            "zh": "Hookes law"
+            "zh": "胡克定律"
           },
           "meaning": {
             "en": "The spring force is proportional to displacement and opposite in direction.",
-            "zh": "The spring force is proportional to displacement and opposite in direction."
+            "zh": "弹簧力与位移成正比，方向相反。"
           }
         },
         {
@@ -1724,7 +1724,7 @@
           },
           "meaning": {
             "en": "Energy stored when an elastic object is stretched or compressed.",
-            "zh": "Energy stored when an elastic object is stretched or compressed."
+            "zh": "弹性物体被拉伸或压缩时储存的能量。"
           }
         },
         {
@@ -1734,7 +1734,7 @@
           },
           "meaning": {
             "en": "Repeating motion caused by a restoring force proportional to displacement.",
-            "zh": "Repeating motion caused by a restoring force proportional to displacement."
+            "zh": "由与位移成正比的回复力引起的周期性往复运动。"
           }
         }
       ],
@@ -1747,11 +1747,11 @@
           },
           "whenToUse": {
             "en": "Use for ideal springs within the elastic limit.",
-            "zh": "Use for ideal springs within the elastic limit."
+            "zh": "用于弹性限度内的理想弹簧。"
           },
           "use": {
             "en": "Use for ideal springs within the elastic limit.",
-            "zh": "Use for ideal springs within the elastic limit."
+            "zh": "用于弹性限度内的理想弹簧。"
           }
         },
         {
@@ -1777,18 +1777,18 @@
           },
           "whenToUse": {
             "en": "Use as an extension for simple harmonic motion.",
-            "zh": "Use as an extension for simple harmonic motion."
+            "zh": "作为简谐运动的拓展使用。"
           },
           "use": {
             "en": "Use as an extension for simple harmonic motion.",
-            "zh": "Use as an extension for simple harmonic motion."
+            "zh": "作为简谐运动的拓展使用。"
           }
         }
       ],
       "conceptualExplanations": [
         {
           "en": "A spring force points back toward equilibrium.",
-          "zh": "A spring force points back toward equilibrium."
+          "zh": "弹簧力指向平衡位置。"
         },
         {
           "en": "The spring constant measures stiffness.",
@@ -1796,11 +1796,11 @@
         },
         {
           "en": "Elastic potential energy depends on displacement squared.",
-          "zh": "Elastic potential energy depends on displacement squared."
+          "zh": "弹性势能取决于位移的平方。"
         },
         {
           "en": "Simple harmonic motion occurs when restoring force is proportional to displacement.",
-          "zh": "Simple harmonic motion occurs when restoring force is proportional to displacement."
+          "zh": "当回复力与位移成正比时，会产生简谐运动。"
         }
       ],
       "commonMisconceptions": [
@@ -1831,7 +1831,7 @@
           },
           "correction": {
             "en": "Real systems lose mechanical energy unless energy is added.",
-            "zh": "Real systems lose mechanical energy unless energy is added."
+            "zh": "真实系统若没有外界补充能量，会损失机械能。"
           }
         }
       ],
@@ -1839,7 +1839,7 @@
         {
           "problem": {
             "en": "A spring with k = 240 N/m is compressed 0.15 m. Find E_el.",
-            "zh": "A spring with k = 240 N/m is compressed 0.15 m. Find E_el."
+            "zh": "劲度系数 k = 240 N/m 的弹簧被压缩 0.15 m，求 E_el。"
           },
           "solutionStrategy": {
             "en": "Use E_el = 1/2kx^2.",
@@ -1854,15 +1854,15 @@
       "practiceQuestions": [
         {
           "en": "Find the force from a 500 N/m spring stretched 0.040 m.",
-          "zh": "Find the force from a 500 N/m spring stretched 0.040 m."
+          "zh": "劲度系数为 500 N/m 的弹簧被拉伸 0.040 m，求弹簧力。"
         },
         {
           "en": "A spring stores 8.0 J when compressed 0.20 m. Find k.",
-          "zh": "A spring stores 8.0 J when compressed 0.20 m. Find k."
+          "zh": "弹簧被压缩 0.20 m 时储存 8.0 J 能量，求 k。"
         },
         {
           "en": "Explain why spring force is called restoring force.",
-          "zh": "Explain why spring force is called restoring force."
+          "zh": "解释为什么弹簧力称为回复力。"
         }
       ]
     },
@@ -1870,11 +1870,11 @@
       "id": "4.7",
       "title": {
         "en": "Springs and Conservation of Energy",
-        "zh": "Springs and Conservation of Energy"
+        "zh": "弹簧与能量守恒"
       },
       "summary": {
         "en": "Students solve energy problems where kinetic, gravitational, and elastic potential energy transform, then describe damping.",
-        "zh": "Students solve energy problems where kinetic, gravitational, and elastic potential energy transform, then describe damping."
+        "zh": "学生解决动能、重力势能和弹性势能相互转化的问题，并描述阻尼。"
       },
       "coreIdeas": [
         {
@@ -1883,7 +1883,7 @@
         },
         {
           "en": "spring launch",
-          "zh": "spring launch"
+          "zh": "弹簧发射"
         },
         {
           "en": "energy storage",
@@ -1927,7 +1927,7 @@
         },
         {
           "en": "spring launch",
-          "zh": "spring launch"
+          "zh": "弹簧发射"
         },
         {
           "en": "energy storage",
@@ -1950,7 +1950,7 @@
           },
           "meaning": {
             "en": "Repeating motion caused by a restoring force proportional to displacement.",
-            "zh": "Repeating motion caused by a restoring force proportional to displacement."
+            "zh": "由与位移成正比的回复力引起的周期性往复运动。"
           }
         },
         {
@@ -1960,7 +1960,7 @@
           },
           "meaning": {
             "en": "Oscillation that loses mechanical energy over time.",
-            "zh": "Oscillation that loses mechanical energy over time."
+            "zh": "机械能随时间减少的振动。"
           }
         },
         {
@@ -1970,7 +1970,7 @@
           },
           "meaning": {
             "en": "The sum of kinetic, gravitational, and elastic potential energy.",
-            "zh": "The sum of kinetic, gravitational, and elastic potential energy."
+            "zh": "动能、重力势能和弹性势能的总和。"
           }
         },
         {
@@ -1980,7 +1980,7 @@
           },
           "meaning": {
             "en": "A force such as friction that transforms mechanical energy into other forms.",
-            "zh": "A force such as friction that transforms mechanical energy into other forms."
+            "zh": "像摩擦力这样把机械能转化为其他形式的力。"
           }
         }
       ],
@@ -2004,22 +2004,22 @@
           "formula": "1/2kx^2 = 1/2mv^2",
           "meaning": {
             "en": "Spring energy to kinetic energy on level ground.",
-            "zh": "Spring energy to kinetic energy on level ground."
+            "zh": "在水平面上弹簧能转化为动能。"
           },
           "whenToUse": {
             "en": "Use for spring launches without height change.",
-            "zh": "Use for spring launches without height change."
+            "zh": "用于没有高度变化的弹簧发射问题。"
           },
           "use": {
             "en": "Use for spring launches without height change.",
-            "zh": "Use for spring launches without height change."
+            "zh": "用于没有高度变化的弹簧发射问题。"
           }
         },
         {
           "formula": "1/2kx^2 = mg Delta y",
           "meaning": {
             "en": "Spring energy to gravitational potential energy.",
-            "zh": "Spring energy to gravitational potential energy."
+            "zh": "弹簧能转化为重力势能。"
           },
           "whenToUse": {
             "en": "Use for vertical launches at maximum height.",
@@ -2034,22 +2034,22 @@
       "conceptualExplanations": [
         {
           "en": "Springs store energy during compression or stretch and later transfer it into motion or height.",
-          "zh": "Springs store energy during compression or stretch and later transfer it into motion or height."
+          "zh": "弹簧在压缩或拉伸时储存能量，之后可把能量转化为运动或高度变化。"
         },
         {
           "en": "Energy bar charts help track where energy is at each moment.",
-          "zh": "Energy bar charts help track where energy is at each moment."
+          "zh": "能量条形图有助于跟踪每一时刻能量的位置和形式。"
         },
         {
           "en": "Damping reduces mechanical energy and amplitude by transforming energy into other forms.",
-          "zh": "Damping reduces mechanical energy and amplitude by transforming energy into other forms."
+          "zh": "阻尼通过把能量转化为其他形式来减少机械能和振幅。"
         }
       ],
       "commonMisconceptions": [
         {
           "mistake": {
             "en": "Mechanical energy is conserved when friction is important.",
-            "zh": "Mechanical energy is conserved when friction is important."
+            "zh": "误以为摩擦不可忽略时机械能仍守恒。"
           },
           "correction": {
             "en": "Include dissipated energy or external work.",
@@ -2069,7 +2069,7 @@
         {
           "mistake": {
             "en": "Spring displacement and height are always the same.",
-            "zh": "Spring displacement and height are always the same."
+            "zh": "误以为弹簧位移和高度总是相同。"
           },
           "correction": {
             "en": "They may be different variables.",
@@ -2081,7 +2081,7 @@
         {
           "problem": {
             "en": "A 0.50 kg cart is launched by a 200 N/m spring compressed 0.10 m. Find launch speed.",
-            "zh": "A 0.50 kg cart is launched by a 200 N/m spring compressed 0.10 m. Find launch speed."
+            "zh": "一个 0.50 kg 的小车由劲度系数 200 N/m、压缩 0.10 m 的弹簧发射，求发射速率。"
           },
           "solutionStrategy": {
             "en": "Set 1/2kx^2 = 1/2mv^2.",
@@ -2096,15 +2096,15 @@
       "practiceQuestions": [
         {
           "en": "A spring stores 12 J and launches a 0.75 kg cart. Find speed.",
-          "zh": "A spring stores 12 J and launches a 0.75 kg cart. Find speed."
+          "zh": "弹簧储存 12 J 能量并发射 0.75 kg 的小车，求速率。"
         },
         {
           "en": "Explain why a bouncing system eventually stops.",
-          "zh": "Explain why a bouncing system eventually stops."
+          "zh": "解释为什么弹跳系统最终会停下来。"
         },
         {
           "en": "A vertical spring launches a 0.20 kg mass upward. What energy forms are included?",
-          "zh": "A vertical spring launches a 0.20 kg mass upward. What energy forms are included?"
+          "zh": "竖直弹簧把 0.20 kg 的物体向上发射，需要考虑哪些能量形式？"
         }
       ]
     }
@@ -2113,7 +2113,7 @@
     "chapterBigIdea": {
       "english": {
         "en": "Chapter 4 shifts students from force-by-force motion analysis to energy analysis. Work describes energy transfer, kinetic and potential energies describe system states, and conservation of energy solves problems when motion details are not needed.",
-        "zh": "Chapter 4 shifts students from force-by-force motion analysis to energy analysis. Work describes energy transfer, kinetic and potential energies describe system states, and conservation of energy solves problems when motion details are not needed."
+        "zh": "第 4 章把学生从逐个力分析运动，引向能量分析。功描述能量转移，动能和势能描述系统状态，而当不需要运动细节时，能量守恒可以高效解决问题。"
       }
     },
     "coreConcepts": [
@@ -2124,7 +2124,7 @@
         },
         "english": {
           "en": "A force does work only through the component parallel to displacement.",
-          "zh": "A force does work only through the component parallel to displacement."
+          "zh": "力只有通过平行于位移的分量才做功。"
         }
       },
       {
@@ -2134,7 +2134,7 @@
         },
         "english": {
           "en": "Work-energy and conservation can solve motion problems efficiently.",
-          "zh": "Work-energy and conservation can solve motion problems efficiently."
+          "zh": "功-能关系和能量守恒可以高效解决运动问题。"
         }
       },
       {
@@ -2144,7 +2144,7 @@
         },
         "english": {
           "en": "Energy conservation depends on what crosses the boundary.",
-          "zh": "Energy conservation depends on what crosses the boundary."
+          "zh": "能量守恒取决于哪些能量跨过系统边界。"
         }
       },
       {
@@ -2154,7 +2154,7 @@
         },
         "english": {
           "en": "Hookes law leads to elastic potential energy and simple harmonic motion.",
-          "zh": "Hookes law leads to elastic potential energy and simple harmonic motion."
+          "zh": "胡克定律引出弹性势能和简谐运动。"
         }
       },
       {
@@ -2164,7 +2164,7 @@
         },
         "english": {
           "en": "Damping and friction transform mechanical energy into other forms.",
-          "zh": "Damping and friction transform mechanical energy into other forms."
+          "zh": "阻尼和摩擦会把机械能转化为其他形式。"
         }
       }
     ],
@@ -2172,51 +2172,51 @@
       {
         "term": {
           "en": "Work",
-          "zh": "Work"
+          "zh": "功"
         },
         "meaning": {
           "en": "Energy transferred by a force acting through a displacement.",
-          "zh": "Energy transferred by a force acting through a displacement."
+          "zh": "力在位移过程中转移的能量。"
         }
       },
       {
         "term": {
           "en": "Joule",
-          "zh": "Joule"
+          "zh": "焦耳"
         },
         "meaning": {
           "en": "The SI unit of work and energy; 1 J = 1 N m.",
-          "zh": "The SI unit of work and energy; 1 J = 1 N m."
+          "zh": "功和能的国际单位；1 J = 1 N m。"
         }
       },
       {
         "term": {
           "en": "Positive work",
-          "zh": "Positive work"
+          "zh": "正功"
         },
         "meaning": {
           "en": "Work that increases energy when force has a component with displacement.",
-          "zh": "Work that increases energy when force has a component with displacement."
+          "zh": "当力在位移方向上有分量并使能量增加时所做的功。"
         }
       },
       {
         "term": {
           "en": "Negative work",
-          "zh": "Negative work"
+          "zh": "负功"
         },
         "meaning": {
           "en": "Work that removes energy when force has a component opposite displacement.",
-          "zh": "Work that removes energy when force has a component opposite displacement."
+          "zh": "当力在位移反方向上有分量并使能量减少时所做的功。"
         }
       },
       {
         "term": {
           "en": "Zero work",
-          "zh": "Zero work"
+          "zh": "零功"
         },
         "meaning": {
           "en": "Work equal to zero when there is no displacement or no force component along displacement.",
-          "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+          "zh": "没有位移，或力在位移方向没有分量时，功为零。"
         }
       },
       {
@@ -2226,7 +2226,7 @@
         },
         "meaning": {
           "en": "Energy an object has because of motion.",
-          "zh": "Energy an object has because of motion."
+          "zh": "物体由于运动而具有的能量。"
         }
       },
       {
@@ -2236,7 +2236,7 @@
         },
         "meaning": {
           "en": "The net work done on an object equals its change in kinetic energy.",
-          "zh": "The net work done on an object equals its change in kinetic energy."
+          "zh": "物体所受净功等于其动能变化。"
         }
       },
       {
@@ -2246,7 +2246,7 @@
         },
         "meaning": {
           "en": "Stored energy that can be converted into another form.",
-          "zh": "Stored energy that can be converted into another form."
+          "zh": "可以转化为其他形式的储存能量。"
         }
       },
       {
@@ -2256,7 +2256,7 @@
         },
         "meaning": {
           "en": "Energy associated with height in a gravitational field near Earth.",
-          "zh": "Energy associated with height in a gravitational field near Earth."
+          "zh": "近地重力场中与高度有关的能量。"
         }
       },
       {
@@ -2266,7 +2266,7 @@
         },
         "meaning": {
           "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
-          "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+          "zh": "动能、重力势能和弹性势能的总和。"
         }
       },
       {
@@ -2276,37 +2276,37 @@
         },
         "meaning": {
           "en": "A system with no energy transfer across its boundary.",
-          "zh": "A system with no energy transfer across its boundary."
+          "zh": "边界没有能量交换的系统。"
         }
       },
       {
         "term": {
           "en": "Open system",
-          "zh": "Open system"
+          "zh": "开放系统"
         },
         "meaning": {
           "en": "A system that exchanges energy with its surroundings.",
-          "zh": "A system that exchanges energy with its surroundings."
+          "zh": "会与周围环境交换能量的系统。"
         }
       },
       {
         "term": {
           "en": "Power",
-          "zh": "Power"
+          "zh": "功率"
         },
         "meaning": {
           "en": "The rate at which work is done or energy is transferred.",
-          "zh": "The rate at which work is done or energy is transferred."
+          "zh": "做功或能量转移的速率。"
         }
       },
       {
         "term": {
           "en": "Hookes law",
-          "zh": "Hookes law"
+          "zh": "胡克定律"
         },
         "meaning": {
           "en": "The spring force is proportional to displacement and opposite in direction.",
-          "zh": "The spring force is proportional to displacement and opposite in direction."
+          "zh": "弹簧力与位移成正比，方向相反。"
         }
       },
       {
@@ -2326,7 +2326,7 @@
         },
         "meaning": {
           "en": "Energy stored when an elastic object is stretched or compressed.",
-          "zh": "Energy stored when an elastic object is stretched or compressed."
+          "zh": "弹性物体被拉伸或压缩时储存的能量。"
         }
       },
       {
@@ -2336,7 +2336,7 @@
         },
         "meaning": {
           "en": "Repeating motion caused by a restoring force proportional to displacement.",
-          "zh": "Repeating motion caused by a restoring force proportional to displacement."
+          "zh": "由与位移成正比的回复力引起的周期性往复运动。"
         }
       },
       {
@@ -2346,7 +2346,7 @@
         },
         "meaning": {
           "en": "Oscillation that loses mechanical energy over time.",
-          "zh": "Oscillation that loses mechanical energy over time."
+          "zh": "机械能随时间减少的振动。"
         }
       }
     ],
@@ -2354,11 +2354,11 @@
       {
         "from": {
           "en": "Work",
-          "zh": "Work"
+          "zh": "功"
         },
         "to": {
           "en": "Kinetic Energy",
-          "zh": "Kinetic Energy"
+          "zh": "动能"
         },
         "english": {
           "en": "Net work changes kinetic energy.",
@@ -2368,15 +2368,15 @@
       {
         "from": {
           "en": "Height",
-          "zh": "Height"
+          "zh": "高度"
         },
         "to": {
           "en": "Gravitational Potential Energy",
-          "zh": "Gravitational Potential Energy"
+          "zh": "重力势能"
         },
         "english": {
           "en": "Changing vertical position changes energy in the Earth-object system.",
-          "zh": "Changing vertical position changes energy in the Earth-object system."
+          "zh": "改变竖直位置会改变地球-物体系统中的能量。"
         }
       },
       {
@@ -2390,13 +2390,13 @@
         },
         "english": {
           "en": "Closed systems let students track internal energy transformations.",
-          "zh": "Closed systems let students track internal energy transformations."
+          "zh": "封闭系统让学生能够跟踪内部能量转化。"
         }
       },
       {
         "from": {
           "en": "Hookes Law",
-          "zh": "Hookes Law"
+          "zh": "胡克定律"
         },
         "to": {
           "en": "Elastic Potential Energy",
@@ -2404,13 +2404,13 @@
         },
         "english": {
           "en": "A linear spring force stores energy proportional to x squared.",
-          "zh": "A linear spring force stores energy proportional to x squared."
+          "zh": "线性弹簧力储存的能量与 x 的平方成正比。"
         }
       },
       {
         "from": {
           "en": "Damping",
-          "zh": "Damping"
+          "zh": "阻尼"
         },
         "to": {
           "en": "Energy Transformation",
@@ -2418,7 +2418,7 @@
         },
         "english": {
           "en": "Mechanical energy decreases when it becomes thermal energy or sound.",
-          "zh": "Mechanical energy decreases when it becomes thermal energy or sound."
+          "zh": "当机械能转化为热能或声音时，机械能会减少。"
         }
       }
     ],
@@ -2430,17 +2430,17 @@
         },
         "meaning": {
           "en": "Selects the force component along displacement.",
-          "zh": "Selects the force component along displacement."
+          "zh": "选取沿位移方向的力分量。"
         }
       },
       {
         "idea": {
           "en": "speed squared",
-          "zh": "speed squared"
+          "zh": "速率的平方"
         },
         "meaning": {
           "en": "Explains why kinetic energy rises rapidly with speed.",
-          "zh": "Explains why kinetic energy rises rapidly with speed."
+          "zh": "解释为什么动能会随速率快速增加。"
         }
       },
       {
@@ -2450,13 +2450,13 @@
         },
         "meaning": {
           "en": "Explains elastic potential energy for a spring.",
-          "zh": "Explains elastic potential energy for a spring."
+          "zh": "解释弹簧的弹性势能。"
         }
       },
       {
         "idea": {
           "en": "rate",
-          "zh": "rate"
+          "zh": "速率"
         },
         "meaning": {
           "en": "Power is energy per unit time.",
@@ -2468,25 +2468,25 @@
       {
         "english": {
           "en": "A force can be large and still do zero work if it is perpendicular to displacement.",
-          "zh": "A force can be large and still do zero work if it is perpendicular to displacement."
+          "zh": "如果力垂直于位移，即使力很大也可能做零功。"
         }
       },
       {
         "english": {
           "en": "Choosing a different zero height changes E_g values but not energy changes.",
-          "zh": "Choosing a different zero height changes E_g values but not energy changes."
+          "zh": "选择不同的零高度会改变 E_g 的数值，但不会改变能量变化量。"
         }
       },
       {
         "english": {
           "en": "Energy conservation depends on defining the system and accounting for transfers.",
-          "zh": "Energy conservation depends on defining the system and accounting for transfers."
+          "zh": "能量守恒取决于系统定义以及对能量转移的完整记录。"
         }
       },
       {
         "english": {
           "en": "A spring at maximum compression or stretch may have maximum elastic energy and zero speed.",
-          "zh": "A spring at maximum compression or stretch may have maximum elastic energy and zero speed."
+          "zh": "弹簧在最大压缩或最大拉伸时可能具有最大弹性势能且速率为零。"
         }
       }
     ],
@@ -2505,11 +2505,11 @@
             },
             "whenToUse": {
               "en": "Use when force, displacement, and angle are known.",
-              "zh": "Use when force, displacement, and angle are known."
+              "zh": "已知力、位移和夹角时使用。"
             },
             "use": {
               "en": "Use when force, displacement, and angle are known.",
-              "zh": "Use when force, displacement, and angle are known."
+              "zh": "已知力、位移和夹角时使用。"
             }
           },
           {
@@ -2584,7 +2584,7 @@
             "formula": "Delta E_g = m g Delta y",
             "meaning": {
               "en": "Change in gravitational potential energy.",
-              "zh": "Change in gravitational potential energy."
+              "zh": "重力势能的变化。"
             },
             "whenToUse": {
               "en": "Use near Earth for height changes.",
@@ -2671,11 +2671,11 @@
             },
             "whenToUse": {
               "en": "Use when spring, gravity, and motion exchange energy.",
-              "zh": "Use when spring, gravity, and motion exchange energy."
+              "zh": "当弹簧、重力和运动之间交换能量时使用。"
             },
             "use": {
               "en": "Use when spring, gravity, and motion exchange energy.",
-              "zh": "Use when spring, gravity, and motion exchange energy."
+              "zh": "当弹簧、重力和运动之间交换能量时使用。"
             }
           },
           {
@@ -2686,11 +2686,11 @@
             },
             "whenToUse": {
               "en": "Use as an extension for simple harmonic motion.",
-              "zh": "Use as an extension for simple harmonic motion."
+              "zh": "作为简谐运动的拓展使用。"
             },
             "use": {
               "en": "Use as an extension for simple harmonic motion.",
-              "zh": "Use as an extension for simple harmonic motion."
+              "zh": "作为简谐运动的拓展使用。"
             }
           }
         ]
@@ -2700,11 +2700,11 @@
       {
         "type": {
           "en": "Work sign",
-          "zh": "Work sign"
+          "zh": "功的正负"
         },
         "strategy": {
           "en": "Classify work by the angle between force and displacement.",
-          "zh": "Classify work by the angle between force and displacement."
+          "zh": "根据力和位移的夹角判断功的类型。"
         }
       },
       {
@@ -2714,7 +2714,7 @@
         },
         "strategy": {
           "en": "Use net work to find final speed or stopping distance.",
-          "zh": "Use net work to find final speed or stopping distance."
+          "zh": "用净功求末速率或停止距离。"
         }
       },
       {
@@ -2724,7 +2724,7 @@
         },
         "strategy": {
           "en": "Use height changes and reference levels consistently.",
-          "zh": "Use height changes and reference levels consistently."
+          "zh": "一致地使用高度变化和参考面。"
         }
       },
       {
@@ -2734,17 +2734,17 @@
         },
         "strategy": {
           "en": "Set initial total mechanical energy equal to final total mechanical energy.",
-          "zh": "Set initial total mechanical energy equal to final total mechanical energy."
+          "zh": "令初始总机械能等于末总机械能。"
         }
       },
       {
         "type": {
           "en": "Spring energy",
-          "zh": "Spring energy"
+          "zh": "弹簧能量"
         },
         "strategy": {
           "en": "Convert elastic potential energy to kinetic or gravitational potential energy.",
-          "zh": "Convert elastic potential energy to kinetic or gravitational potential energy."
+          "zh": "把弹性势能转化为动能或重力势能。"
         }
       }
     ],
@@ -2756,7 +2756,7 @@
         },
         "teacherResponse": {
           "en": "Require force, displacement, and a parallel component.",
-          "zh": "Require force, displacement, and a parallel component."
+          "zh": "需要力、位移以及平行分量。"
         }
       },
       {
@@ -2766,7 +2766,7 @@
         },
         "teacherResponse": {
           "en": "Forces cause interactions; energy tracks transfer or storage.",
-          "zh": "Forces cause interactions; energy tracks transfer or storage."
+          "zh": "力描述相互作用；能量跟踪转移或储存。"
         }
       },
       {
@@ -2776,7 +2776,7 @@
         },
         "teacherResponse": {
           "en": "The theorem uses the sum of work by all forces.",
-          "zh": "The theorem uses the sum of work by all forces."
+          "zh": "该定理使用所有力所做功的总和。"
         }
       },
       {
@@ -2786,7 +2786,7 @@
         },
         "teacherResponse": {
           "en": "Mechanical energy becomes thermal energy or sound.",
-          "zh": "Mechanical energy becomes thermal energy or sound."
+          "zh": "机械能会转化为热能或声音。"
         }
       },
       {
@@ -2796,7 +2796,7 @@
         },
         "teacherResponse": {
           "en": "Ideal spring equations apply only where force is proportional to displacement.",
-          "zh": "Ideal spring equations apply only where force is proportional to displacement."
+          "zh": "理想弹簧方程只适用于力与位移成正比的范围。"
         }
       }
     ],
@@ -2804,7 +2804,7 @@
       {
         "question": {
           "en": "When does carrying a backpack count as zero work by the upward hand force?",
-          "zh": "When does carrying a backpack count as zero work by the upward hand force?"
+          "zh": "什么时候搬运书包时，手向上的力做功为零？"
         },
         "purpose": {
           "en": "Check angle.",
@@ -2814,7 +2814,7 @@
       {
         "question": {
           "en": "Why does doubling speed matter for collisions?",
-          "zh": "Why does doubling speed matter for collisions?"
+          "zh": "为什么速率加倍会显著影响碰撞？"
         },
         "purpose": {
           "en": "Use kinetic energy proportional to v squared.",
@@ -2824,7 +2824,7 @@
       {
         "question": {
           "en": "What system would you choose for a falling-object problem?",
-          "zh": "What system would you choose for a falling-object problem?"
+          "zh": "在下落物体问题中，你会选择什么系统？"
         },
         "purpose": {
           "en": "Develop system-boundary habits.",
@@ -2834,11 +2834,11 @@
       {
         "question": {
           "en": "Where is energy stored in a compressed spring?",
-          "zh": "Where is energy stored in a compressed spring?"
+          "zh": "压缩弹簧中的能量储存在哪里？"
         },
         "purpose": {
           "en": "Connect force, displacement, and elastic energy.",
-          "zh": "Connect force, displacement, and elastic energy."
+          "zh": "把力、位移和弹性势能联系起来。"
         }
       }
     ],
@@ -2851,24 +2851,24 @@
         "materials": [
           {
             "en": "cart",
-            "zh": "cart"
+            "zh": "小车"
           },
           {
             "en": "spring scale",
-            "zh": "spring scale"
+            "zh": "弹簧秤"
           },
           {
             "en": "string",
-            "zh": "string"
+            "zh": "细绳"
           }
         ],
         "procedure": {
           "en": "Pull at different angles and compare forward motion.",
-          "zh": "Pull at different angles and compare forward motion."
+          "zh": "以不同角度拉动物体，并比较向前运动效果。"
         },
         "lookFor": {
           "en": "Students see why only the parallel component does work.",
-          "zh": "Students see why only the parallel component does work."
+          "zh": "学生看出为什么只有平行分量做功。"
         }
       },
       {
@@ -2879,24 +2879,24 @@
         "materials": [
           {
             "en": "spring",
-            "zh": "spring"
+            "zh": "弹簧"
           },
           {
             "en": "cart",
-            "zh": "cart"
+            "zh": "小车"
           },
           {
             "en": "meter stick",
-            "zh": "meter stick"
+            "zh": "米尺"
           }
         ],
         "procedure": {
           "en": "Compress a spring by different amounts and compare launch distance.",
-          "zh": "Compress a spring by different amounts and compare launch distance."
+          "zh": "以不同程度压缩弹簧，并比较发射距离。"
         },
         "lookFor": {
           "en": "Students notice the squared effect of compression.",
-          "zh": "Students notice the squared effect of compression."
+          "zh": "学生注意到压缩量的平方效应。"
         }
       }
     ],
@@ -2904,19 +2904,19 @@
       {
         "english": {
           "en": "Use hydroelectric generation as an energy-system case study.",
-          "zh": "Use hydroelectric generation as an energy-system case study."
+          "zh": "把水力发电作为能量系统案例。"
         }
       },
       {
         "english": {
           "en": "Compare car stopping distance using work-energy reasoning.",
-          "zh": "Compare car stopping distance using work-energy reasoning."
+          "zh": "用功-能推理比较汽车停止距离。"
         }
       },
       {
         "english": {
           "en": "Model damped oscillation with energy bar charts over time.",
-          "zh": "Model damped oscillation with energy bar charts over time."
+          "zh": "用随时间变化的能量条形图建立阻尼振动模型。"
         }
       }
     ],
@@ -2928,7 +2928,7 @@
         },
         "prompt": {
           "en": "Classify three forces as positive, negative, or zero work.",
-          "zh": "Classify three forces as positive, negative, or zero work."
+          "zh": "把三个力分类为做正功、负功或零功。"
         }
       },
       {
@@ -2938,7 +2938,7 @@
         },
         "prompt": {
           "en": "Solve one conservation problem and one spring-energy problem.",
-          "zh": "Solve one conservation problem and one spring-energy problem."
+          "zh": "完成一道能量守恒题和一道弹簧能量题。"
         }
       },
       {
@@ -2948,7 +2948,7 @@
         },
         "prompt": {
           "en": "Defend an energy-generation choice using physics evidence.",
-          "zh": "Defend an energy-generation choice using physics evidence."
+          "zh": "用物理证据支持一种发电选择。"
         }
       }
     ]
@@ -2956,7 +2956,7 @@
   "studentVersion": {
     "chapterBigQuestion": {
       "en": "How can energy explain motion without tracking every force during every instant?",
-      "zh": "How can energy explain motion without tracking every force during every instant?"
+      "zh": "能量如何在不逐瞬追踪每一个力的情况下解释运动？"
     },
     "knowledgeTree": [
       {
@@ -2992,51 +2992,51 @@
       {
         "term": {
           "en": "Work",
-          "zh": "Work"
+          "zh": "功"
         },
         "meaning": {
           "en": "Energy transferred by a force acting through a displacement.",
-          "zh": "Energy transferred by a force acting through a displacement."
+          "zh": "力在位移过程中转移的能量。"
         }
       },
       {
         "term": {
           "en": "Joule",
-          "zh": "Joule"
+          "zh": "焦耳"
         },
         "meaning": {
           "en": "The SI unit of work and energy; 1 J = 1 N m.",
-          "zh": "The SI unit of work and energy; 1 J = 1 N m."
+          "zh": "功和能的国际单位；1 J = 1 N m。"
         }
       },
       {
         "term": {
           "en": "Positive work",
-          "zh": "Positive work"
+          "zh": "正功"
         },
         "meaning": {
           "en": "Work that increases energy when force has a component with displacement.",
-          "zh": "Work that increases energy when force has a component with displacement."
+          "zh": "当力在位移方向上有分量并使能量增加时所做的功。"
         }
       },
       {
         "term": {
           "en": "Negative work",
-          "zh": "Negative work"
+          "zh": "负功"
         },
         "meaning": {
           "en": "Work that removes energy when force has a component opposite displacement.",
-          "zh": "Work that removes energy when force has a component opposite displacement."
+          "zh": "当力在位移反方向上有分量并使能量减少时所做的功。"
         }
       },
       {
         "term": {
           "en": "Zero work",
-          "zh": "Zero work"
+          "zh": "零功"
         },
         "meaning": {
           "en": "Work equal to zero when there is no displacement or no force component along displacement.",
-          "zh": "Work equal to zero when there is no displacement or no force component along displacement."
+          "zh": "没有位移，或力在位移方向没有分量时，功为零。"
         }
       },
       {
@@ -3046,7 +3046,7 @@
         },
         "meaning": {
           "en": "Energy an object has because of motion.",
-          "zh": "Energy an object has because of motion."
+          "zh": "物体由于运动而具有的能量。"
         }
       },
       {
@@ -3056,7 +3056,7 @@
         },
         "meaning": {
           "en": "The net work done on an object equals its change in kinetic energy.",
-          "zh": "The net work done on an object equals its change in kinetic energy."
+          "zh": "物体所受净功等于其动能变化。"
         }
       },
       {
@@ -3066,7 +3066,7 @@
         },
         "meaning": {
           "en": "Stored energy that can be converted into another form.",
-          "zh": "Stored energy that can be converted into another form."
+          "zh": "可以转化为其他形式的储存能量。"
         }
       },
       {
@@ -3076,7 +3076,7 @@
         },
         "meaning": {
           "en": "Energy associated with height in a gravitational field near Earth.",
-          "zh": "Energy associated with height in a gravitational field near Earth."
+          "zh": "近地重力场中与高度有关的能量。"
         }
       },
       {
@@ -3086,7 +3086,7 @@
         },
         "meaning": {
           "en": "The sum of kinetic, gravitational potential, and elastic potential energy.",
-          "zh": "The sum of kinetic, gravitational potential, and elastic potential energy."
+          "zh": "动能、重力势能和弹性势能的总和。"
         }
       },
       {
@@ -3096,37 +3096,37 @@
         },
         "meaning": {
           "en": "A system with no energy transfer across its boundary.",
-          "zh": "A system with no energy transfer across its boundary."
+          "zh": "边界没有能量交换的系统。"
         }
       },
       {
         "term": {
           "en": "Open system",
-          "zh": "Open system"
+          "zh": "开放系统"
         },
         "meaning": {
           "en": "A system that exchanges energy with its surroundings.",
-          "zh": "A system that exchanges energy with its surroundings."
+          "zh": "会与周围环境交换能量的系统。"
         }
       },
       {
         "term": {
           "en": "Power",
-          "zh": "Power"
+          "zh": "功率"
         },
         "meaning": {
           "en": "The rate at which work is done or energy is transferred.",
-          "zh": "The rate at which work is done or energy is transferred."
+          "zh": "做功或能量转移的速率。"
         }
       },
       {
         "term": {
           "en": "Hookes law",
-          "zh": "Hookes law"
+          "zh": "胡克定律"
         },
         "meaning": {
           "en": "The spring force is proportional to displacement and opposite in direction.",
-          "zh": "The spring force is proportional to displacement and opposite in direction."
+          "zh": "弹簧力与位移成正比，方向相反。"
         }
       },
       {
@@ -3146,7 +3146,7 @@
         },
         "meaning": {
           "en": "Energy stored when an elastic object is stretched or compressed.",
-          "zh": "Energy stored when an elastic object is stretched or compressed."
+          "zh": "弹性物体被拉伸或压缩时储存的能量。"
         }
       },
       {
@@ -3156,7 +3156,7 @@
         },
         "meaning": {
           "en": "Repeating motion caused by a restoring force proportional to displacement.",
-          "zh": "Repeating motion caused by a restoring force proportional to displacement."
+          "zh": "由与位移成正比的回复力引起的周期性往复运动。"
         }
       },
       {
@@ -3166,7 +3166,7 @@
         },
         "meaning": {
           "en": "Oscillation that loses mechanical energy over time.",
-          "zh": "Oscillation that loses mechanical energy over time."
+          "zh": "机械能随时间减少的振动。"
         }
       }
     ],
@@ -3185,11 +3185,11 @@
             },
             "whenToUse": {
               "en": "Use when force, displacement, and angle are known.",
-              "zh": "Use when force, displacement, and angle are known."
+              "zh": "已知力、位移和夹角时使用。"
             },
             "use": {
               "en": "Use when force, displacement, and angle are known.",
-              "zh": "Use when force, displacement, and angle are known."
+              "zh": "已知力、位移和夹角时使用。"
             }
           },
           {
@@ -3264,7 +3264,7 @@
             "formula": "Delta E_g = m g Delta y",
             "meaning": {
               "en": "Change in gravitational potential energy.",
-              "zh": "Change in gravitational potential energy."
+              "zh": "重力势能的变化。"
             },
             "whenToUse": {
               "en": "Use near Earth for height changes.",
@@ -3351,11 +3351,11 @@
             },
             "whenToUse": {
               "en": "Use when spring, gravity, and motion exchange energy.",
-              "zh": "Use when spring, gravity, and motion exchange energy."
+              "zh": "当弹簧、重力和运动之间交换能量时使用。"
             },
             "use": {
               "en": "Use when spring, gravity, and motion exchange energy.",
-              "zh": "Use when spring, gravity, and motion exchange energy."
+              "zh": "当弹簧、重力和运动之间交换能量时使用。"
             }
           },
           {
@@ -3366,11 +3366,11 @@
             },
             "whenToUse": {
               "en": "Use as an extension for simple harmonic motion.",
-              "zh": "Use as an extension for simple harmonic motion."
+              "zh": "作为简谐运动的拓展使用。"
             },
             "use": {
               "en": "Use as an extension for simple harmonic motion.",
-              "zh": "Use as an extension for simple harmonic motion."
+              "zh": "作为简谐运动的拓展使用。"
             }
           }
         ]
@@ -3379,53 +3379,53 @@
     "coreIdeas": [
       {
         "en": "Work is done when a force has a component in the direction of displacement.",
-        "zh": "Work is done when a force has a component in the direction of displacement."
+        "zh": "当力在位移方向有分量时，就会做功。"
       },
       {
         "en": "Kinetic energy depends on mass and speed squared.",
-        "zh": "Kinetic energy depends on mass and speed squared."
+        "zh": "动能取决于质量和速率平方。"
       },
       {
         "en": "Gravitational potential energy depends on height relative to a chosen zero level.",
-        "zh": "Gravitational potential energy depends on height relative to a chosen zero level."
+        "zh": "重力势能取决于相对于所选零势能面的高度。"
       },
       {
         "en": "Energy is conserved in an isolated system, but mechanical energy can transform into other forms.",
-        "zh": "Energy is conserved in an isolated system, but mechanical energy can transform into other forms."
+        "zh": "孤立系统中能量守恒，但机械能可以转化为其他形式。"
       },
       {
         "en": "Power measures how quickly energy is transferred.",
-        "zh": "Power measures how quickly energy is transferred."
+        "zh": "功率衡量能量转移的快慢。"
       },
       {
         "en": "Hookes law describes ideal springs, and spring energy depends on x squared.",
-        "zh": "Hookes law describes ideal springs, and spring energy depends on x squared."
+        "zh": "胡克定律描述理想弹簧，弹簧能量取决于 x 的平方。"
       },
       {
         "en": "Damped motion loses mechanical energy to thermal energy, sound, or internal energy.",
-        "zh": "Damped motion loses mechanical energy to thermal energy, sound, or internal energy."
+        "zh": "阻尼运动会把机械能转化为热能、声音或内部能。"
       }
     ],
     "howToChooseFormula": [
       {
         "en": "For work, start with the angle between force and displacement.",
-        "zh": "For work, start with the angle between force and displacement."
+        "zh": "分析功时，从力和位移之间的夹角开始。"
       },
       {
         "en": "For speed changes caused by work, use W_net = Delta E_k.",
-        "zh": "For speed changes caused by work, use W_net = Delta E_k."
+        "zh": "由做功引起速率变化时，使用 W_net = Delta E_k。"
       },
       {
         "en": "For height changes, use Delta E_g = mg Delta y.",
-        "zh": "For height changes, use Delta E_g = mg Delta y."
+        "zh": "分析高度变化时，使用 Delta E_g = mg Delta y。"
       },
       {
         "en": "For ideal conservation problems, write total initial energy equals total final energy.",
-        "zh": "For ideal conservation problems, write total initial energy equals total final energy."
+        "zh": "理想守恒问题中，写出初始总能量等于末总能量。"
       },
       {
         "en": "For springs, include E_el = 1/2kx^2 along with E_k and E_g.",
-        "zh": "For springs, include E_el = 1/2kx^2 along with E_k and E_g."
+        "zh": "弹簧问题中，除 E_k 和 E_g 外，还要包括 E_el = 1/2kx^2。"
       }
     ],
     "commonMistakes": [
@@ -3439,37 +3439,37 @@
       },
       {
         "en": "The zero level for gravitational potential energy is chosen.",
-        "zh": "The zero level for gravitational potential energy is chosen."
+        "zh": "重力势能的零势能面是人为选择的。"
       },
       {
         "en": "Energy is not lost when friction acts; it changes into less organized forms.",
-        "zh": "Energy is not lost when friction acts; it changes into less organized forms."
+        "zh": "摩擦作用时能量没有消失，而是转化为较不集中的形式。"
       },
       {
         "en": "Hookes law only applies to ideal elastic behavior.",
-        "zh": "Hookes law only applies to ideal elastic behavior."
+        "zh": "胡克定律只适用于理想弹性行为。"
       }
     ],
     "miniPracticeQuestions": [
       {
         "en": "A 35 N force pulls a box 4.0 m at 25 degrees. Find the work.",
-        "zh": "A 35 N force pulls a box 4.0 m at 25 degrees. Find the work."
+        "zh": "一个 35 N 的力以 25 度角拉箱子移动 4.0 m，求做功。"
       },
       {
         "en": "A 3.0 kg object speeds up from 2.0 m/s to 6.0 m/s. Find the net work.",
-        "zh": "A 3.0 kg object speeds up from 2.0 m/s to 6.0 m/s. Find the net work."
+        "zh": "一个 3.0 kg 的物体从 2.0 m/s 加速到 6.0 m/s，求净功。"
       },
       {
         "en": "A 0.80 kg ball drops 1.5 m. Find the loss in gravitational potential energy.",
-        "zh": "A 0.80 kg ball drops 1.5 m. Find the loss in gravitational potential energy."
+        "zh": "一个 0.80 kg 的球下落 1.5 m，求重力势能减少量。"
       },
       {
         "en": "A 150 N/m spring is compressed 0.20 m. Find stored elastic energy.",
-        "zh": "A 150 N/m spring is compressed 0.20 m. Find stored elastic energy."
+        "zh": "一个劲度系数 150 N/m 的弹簧被压缩 0.20 m，求储存的弹性势能。"
       },
       {
         "en": "A motor transfers 9000 J in 30 s. Find average power.",
-        "zh": "A motor transfers 9000 J in 30 s. Find average power."
+        "zh": "电动机在 30 s 内转移 9000 J 能量，求平均功率。"
       }
     ]
   },
@@ -3483,21 +3483,21 @@
     "diagnosticPlan": [
       {
         "en": "Ask for everyday work examples and test whether physics work is done.",
-        "zh": "Ask for everyday work examples and test whether physics work is done."
+        "zh": "请学生举日常“做功”例子，并判断是否真的做了物理意义上的功。"
       },
       {
         "en": "Check that kinetic energy depends on speed squared.",
-        "zh": "Check that kinetic energy depends on speed squared."
+        "zh": "检查学生是否理解动能取决于速率平方。"
       },
       {
         "en": "Have students identify system boundaries in a falling-object example.",
-        "zh": "Have students identify system boundaries in a falling-object example."
+        "zh": "让学生在下落物体例子中识别系统边界。"
       }
     ],
     "openingQuestions": [
       {
         "en": "Can you get tired while doing zero physics work?",
-        "zh": "Can you get tired while doing zero physics work?"
+        "zh": "有没有可能很累，但物理意义上的功为零？"
       },
       {
         "en": "Why are high-speed crashes so serious?",
@@ -3505,7 +3505,7 @@
       },
       {
         "en": "Where does energy go when a bouncing ball stops bouncing?",
-        "zh": "Where does energy go when a bouncing ball stops bouncing?"
+        "zh": "弹跳的球最终停下时，能量去了哪里？"
       }
     ],
     "boardWritingSequence": [
@@ -3562,7 +3562,7 @@
       {
         "teacherMove": {
           "en": "Use energy bar charts for falling objects and coasters.",
-          "zh": "Use energy bar charts for falling objects and coasters."
+          "zh": "用能量条形图分析下落物体和过山车。"
         },
         "studentGoal": {
           "en": "Students visualize conservation.",
@@ -3576,7 +3576,7 @@
         },
         "studentGoal": {
           "en": "Students include elastic energy and real losses.",
-          "zh": "Students include elastic energy and real losses."
+          "zh": "学生能包含弹性势能和真实能量损失。"
         }
       }
     ],
@@ -3626,7 +3626,7 @@
       {
         "problem": {
           "en": "A 60 N force pulls a sled 8.0 m at 20 degrees. Find work.",
-          "zh": "A 60 N force pulls a sled 8.0 m at 20 degrees. Find work."
+          "zh": "一个 60 N 的力以 20 度角拉雪橇移动 8.0 m，求做功。"
         },
         "solutionStrategy": {
           "en": "Use W=Fdcos theta.",
@@ -3640,7 +3640,7 @@
       {
         "problem": {
           "en": "A 0.40 kg cart is launched by a 300 N/m spring compressed 0.12 m. Find speed.",
-          "zh": "A 0.40 kg cart is launched by a 300 N/m spring compressed 0.12 m. Find speed."
+          "zh": "一个 0.40 kg 小车由劲度系数 300 N/m、压缩 0.12 m 的弹簧发射，求速率。"
         },
         "solutionStrategy": {
           "en": "Set spring energy equal to kinetic energy.",
@@ -3655,7 +3655,7 @@
     "exitTicket": [
       {
         "en": "Give one example each of positive, negative, and zero work.",
-        "zh": "Give one example each of positive, negative, and zero work."
+        "zh": "分别举一个正功、负功和零功的例子。"
       },
       {
         "en": "State the work-energy theorem.",
@@ -3663,17 +3663,17 @@
       },
       {
         "en": "Name the three mechanical energy terms used in spring problems.",
-        "zh": "Name the three mechanical energy terms used in spring problems."
+        "zh": "说出弹簧问题中使用的三种机械能形式。"
       }
     ],
     "homework": [
       {
         "en": "Complete mixed practice on work angle, conservation, power, and spring energy.",
-        "zh": "Complete mixed practice on work angle, conservation, power, and spring energy."
+        "zh": "完成关于做功夹角、能量守恒、功率和弹簧能量的综合练习。"
       },
       {
         "en": "Write how a hydroelectric dam uses gravitational potential energy.",
-        "zh": "Write how a hydroelectric dam uses gravitational potential energy."
+        "zh": "写出水电站大坝如何利用重力势能。"
       }
     ]
   },
@@ -3686,7 +3686,7 @@
       },
       "shortDefinition": {
         "en": "Energy transfer calculated from the force component along displacement.",
-        "zh": "Energy transfer calculated from the force component along displacement."
+        "zh": "由沿位移方向的力分量计算出的能量转移。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -3699,22 +3699,22 @@
       },
       "category": {
         "en": "energy-transfer",
-        "zh": "energy-transfer"
+        "zh": "能量转移"
       },
       "teachingNote": {
         "en": "Check the angle between force and displacement.",
-        "zh": "Check the angle between force and displacement."
+        "zh": "检查力和位移之间的夹角。"
       }
     },
     {
       "id": "PHY-ENE-002",
       "title": {
         "en": "Joule",
-        "zh": "Joule"
+        "zh": "焦耳"
       },
       "shortDefinition": {
         "en": "The SI unit shared by work and energy.",
-        "zh": "The SI unit shared by work and energy."
+        "zh": "功和能共用的国际单位。"
       },
       "dependsOn": [
         "PHY-ENE-001"
@@ -3726,11 +3726,11 @@
       },
       "category": {
         "en": "unit",
-        "zh": "unit"
+        "zh": "单位"
       },
       "teachingNote": {
         "en": "Use unit analysis to connect N m and kg m^2/s^2.",
-        "zh": "Use unit analysis to connect N m and kg m^2/s^2."
+        "zh": "用单位分析连接 N m 和 kg m^2/s^2。"
       }
     },
     {
@@ -3741,7 +3741,7 @@
       },
       "shortDefinition": {
         "en": "The sign of work depends on the angle between force and displacement.",
-        "zh": "The sign of work depends on the angle between force and displacement."
+        "zh": "功的正负取决于力与位移之间的夹角。"
       },
       "dependsOn": [
         "PHY-ENE-001"
@@ -3755,7 +3755,7 @@
       },
       "category": {
         "en": "conceptual-tool",
-        "zh": "conceptual-tool"
+        "zh": "概念工具"
       },
       "teachingNote": {
         "en": "Use pushing, braking, and carrying examples.",
@@ -3766,11 +3766,11 @@
       "id": "PHY-ENE-004",
       "title": {
         "en": "Kinetic Energy",
-        "zh": "Kinetic Energy"
+        "zh": "动能"
       },
       "shortDefinition": {
         "en": "Energy due to motion, proportional to mass and speed squared.",
-        "zh": "Energy due to motion, proportional to mass and speed squared."
+        "zh": "由运动产生的能量，与质量和速率平方成正比。"
       },
       "dependsOn": [
         "PHY-ENE-001"
@@ -3785,7 +3785,7 @@
       },
       "category": {
         "en": "energy",
-        "zh": "energy"
+        "zh": "能量"
       },
       "teachingNote": {
         "en": "Emphasize speed squared, not direction.",
@@ -3800,7 +3800,7 @@
       },
       "shortDefinition": {
         "en": "The net work done on an object equals its change in kinetic energy.",
-        "zh": "The net work done on an object equals its change in kinetic energy."
+        "zh": "物体所受净功等于其动能变化。"
       },
       "dependsOn": [
         "PHY-ENE-001",
@@ -3815,7 +3815,7 @@
       },
       "category": {
         "en": "principle",
-        "zh": "principle"
+        "zh": "原理"
       },
       "teachingNote": {
         "en": "Net work includes all forces.",
@@ -3826,11 +3826,11 @@
       "id": "PHY-ENE-006",
       "title": {
         "en": "Gravitational Potential Energy",
-        "zh": "Gravitational Potential Energy"
+        "zh": "重力势能"
       },
       "shortDefinition": {
         "en": "Stored energy associated with height in the Earth-object system.",
-        "zh": "Stored energy associated with height in the Earth-object system."
+        "zh": "地球-物体系统中与高度有关的储存能量。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -3843,7 +3843,7 @@
       },
       "category": {
         "en": "energy",
-        "zh": "energy"
+        "zh": "能量"
       },
       "teachingNote": {
         "en": "Stress reference level and change in height.",
@@ -3854,11 +3854,11 @@
       "id": "PHY-ENE-007",
       "title": {
         "en": "Power",
-        "zh": "Power"
+        "zh": "功率"
       },
       "shortDefinition": {
         "en": "Rate of doing work or transferring energy.",
-        "zh": "Rate of doing work or transferring energy."
+        "zh": "做功或转移能量的快慢。"
       },
       "dependsOn": [
         "PHY-ENE-001"
@@ -3870,22 +3870,22 @@
       },
       "category": {
         "en": "rate",
-        "zh": "rate"
+        "zh": "速率"
       },
       "teachingNote": {
         "en": "Separate total energy from how quickly it is transferred.",
-        "zh": "Separate total energy from how quickly it is transferred."
+        "zh": "区分能量总量和能量转移快慢。"
       }
     },
     {
       "id": "PHY-ENE-008",
       "title": {
         "en": "Conservation of Energy",
-        "zh": "Conservation of Energy"
+        "zh": "能量守恒"
       },
       "shortDefinition": {
         "en": "Energy changes form but is not created or destroyed.",
-        "zh": "Energy changes form but is not created or destroyed."
+        "zh": "能量会改变形式，但不会凭空产生或消失。"
       },
       "dependsOn": [
         "PHY-ENE-004",
@@ -3901,11 +3901,11 @@
       },
       "category": {
         "en": "principle",
-        "zh": "principle"
+        "zh": "原理"
       },
       "teachingNote": {
         "en": "Start with isolated systems, then add transfers.",
-        "zh": "Start with isolated systems, then add transfers."
+        "zh": "先从孤立系统开始，再加入能量转移。"
       }
     },
     {
@@ -3916,7 +3916,7 @@
       },
       "shortDefinition": {
         "en": "The sum of kinetic and potential energies in a mechanical system.",
-        "zh": "The sum of kinetic and potential energies in a mechanical system."
+        "zh": "机械系统中动能和势能的总和。"
       },
       "dependsOn": [
         "PHY-ENE-004",
@@ -3932,11 +3932,11 @@
       },
       "category": {
         "en": "energy",
-        "zh": "energy"
+        "zh": "能量"
       },
       "teachingNote": {
         "en": "Track E_k, E_g, and E_el as parts of one total.",
-        "zh": "Track E_k, E_g, and E_el as parts of one total."
+        "zh": "把 E_k、E_g 和 E_el 作为总能量的组成部分来跟踪。"
       }
     },
     {
@@ -3947,7 +3947,7 @@
       },
       "shortDefinition": {
         "en": "System boundaries determine whether energy is conserved within the chosen system.",
-        "zh": "System boundaries determine whether energy is conserved within the chosen system."
+        "zh": "系统边界决定所选系统内的能量是否守恒。"
       },
       "dependsOn": [
         "PHY-ENE-008"
@@ -3959,7 +3959,7 @@
       },
       "category": {
         "en": "system-model",
-        "zh": "system-model"
+        "zh": "系统模型"
       },
       "teachingNote": {
         "en": "Draw the system boundary before solving.",
@@ -3970,11 +3970,11 @@
       "id": "PHY-ENE-011",
       "title": {
         "en": "Hookes Law",
-        "zh": "Hookes Law"
+        "zh": "胡克定律"
       },
       "shortDefinition": {
         "en": "Ideal spring force is proportional to displacement and opposite its direction.",
-        "zh": "Ideal spring force is proportional to displacement and opposite its direction."
+        "zh": "理想弹簧力与位移成正比，方向与位移相反。"
       },
       "dependsOn": [],
       "usedBy": [
@@ -3987,11 +3987,11 @@
       },
       "category": {
         "en": "spring",
-        "zh": "spring"
+        "zh": "弹簧"
       },
       "teachingNote": {
         "en": "The minus sign gives direction, not negative magnitude.",
-        "zh": "The minus sign gives direction, not negative magnitude."
+        "zh": "负号表示方向，而不是大小为负。"
       }
     },
     {
@@ -4002,7 +4002,7 @@
       },
       "shortDefinition": {
         "en": "A stiffness value k measured in N/m.",
-        "zh": "A stiffness value k measured in N/m."
+        "zh": "用 N/m 表示的弹簧劲度系数 k。"
       },
       "dependsOn": [
         "PHY-ENE-011"
@@ -4016,11 +4016,11 @@
       },
       "category": {
         "en": "measurement",
-        "zh": "measurement"
+        "zh": "测量"
       },
       "teachingNote": {
         "en": "Higher k means more force for the same stretch.",
-        "zh": "Higher k means more force for the same stretch."
+        "zh": "k 越大，相同伸长量所需的力越大。"
       }
     },
     {
@@ -4031,7 +4031,7 @@
       },
       "shortDefinition": {
         "en": "Energy stored in a stretched or compressed elastic object.",
-        "zh": "Energy stored in a stretched or compressed elastic object."
+        "zh": "弹性物体被拉伸或压缩时储存的能量。"
       },
       "dependsOn": [
         "PHY-ENE-011",
@@ -4047,22 +4047,22 @@
       },
       "category": {
         "en": "energy",
-        "zh": "energy"
+        "zh": "能量"
       },
       "teachingNote": {
         "en": "Use area under the F-x graph to justify the 1/2 factor.",
-        "zh": "Use area under the F-x graph to justify the 1/2 factor."
+        "zh": "用 F-x 图像下方的面积解释 1/2 系数。"
       }
     },
     {
       "id": "PHY-ENE-014",
       "title": {
         "en": "Springs and Conservation of Energy",
-        "zh": "Springs and Conservation of Energy"
+        "zh": "弹簧与能量守恒"
       },
       "shortDefinition": {
         "en": "Mechanical energy can transform among kinetic, gravitational, and elastic forms.",
-        "zh": "Mechanical energy can transform among kinetic, gravitational, and elastic forms."
+        "zh": "机械能可以在动能、重力势能和弹性势能之间转化。"
       },
       "dependsOn": [
         "PHY-ENE-008",
@@ -4076,11 +4076,11 @@
       },
       "category": {
         "en": "application",
-        "zh": "application"
+        "zh": "应用"
       },
       "teachingNote": {
         "en": "Choose zero levels and spring equilibrium carefully.",
-        "zh": "Choose zero levels and spring equilibrium carefully."
+        "zh": "谨慎选择零势能面和弹簧平衡位置。"
       }
     },
     {
@@ -4091,7 +4091,7 @@
       },
       "shortDefinition": {
         "en": "Oscillation from a restoring force, with damping when energy is dissipated.",
-        "zh": "Oscillation from a restoring force, with damping when energy is dissipated."
+        "zh": "由回复力产生的振动；当能量耗散时会出现阻尼。"
       },
       "dependsOn": [
         "PHY-ENE-011",
@@ -4104,11 +4104,11 @@
       },
       "category": {
         "en": "motion",
-        "zh": "motion"
+        "zh": "运动"
       },
       "teachingNote": {
         "en": "Use energy charts to show why amplitude decreases.",
-        "zh": "Use energy charts to show why amplitude decreases."
+        "zh": "用能量图说明振幅为什么会减小。"
       }
     }
   ],
@@ -4122,18 +4122,18 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-002",
         "label": {
           "en": "Joule",
-          "zh": "Joule"
+          "zh": "焦耳"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4144,18 +4144,18 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-004",
         "label": {
           "en": "Kinetic Energy",
-          "zh": "Kinetic Energy"
+          "zh": "动能"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4166,40 +4166,40 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-006",
         "label": {
           "en": "Gravitational Potential Energy",
-          "zh": "Gravitational Potential Energy"
+          "zh": "重力势能"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-007",
         "label": {
           "en": "Power",
-          "zh": "Power"
+          "zh": "功率"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-008",
         "label": {
           "en": "Conservation of Energy",
-          "zh": "Conservation of Energy"
+          "zh": "能量守恒"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4210,7 +4210,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4221,18 +4221,18 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-011",
         "label": {
           "en": "Hookes Law",
-          "zh": "Hookes Law"
+          "zh": "胡克定律"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4243,7 +4243,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4254,18 +4254,18 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
         "id": "PHY-ENE-014",
         "label": {
           "en": "Springs and Conservation of Energy",
-          "zh": "Springs and Conservation of Energy"
+          "zh": "弹簧与能量守恒"
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       },
       {
@@ -4276,7 +4276,7 @@
         },
         "type": {
           "en": "concept",
-          "zh": "concept"
+          "zh": "概念"
         }
       }
     ],
